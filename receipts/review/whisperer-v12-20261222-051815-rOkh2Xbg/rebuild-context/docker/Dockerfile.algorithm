@@ -1,0 +1,33 @@
+# syntax=docker/dockerfile:1
+FROM python:3.11.13-slim-bookworm
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp \
+    HF_HOME=/opt/models/huggingface HF_HUB_OFFLINE=1 \
+    TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+WORKDIR /app
+COPY docker/requirements.algorithm.txt /tmp/requirements.algorithm.txt
+RUN python -m pip install --no-cache-dir -r /tmp/requirements.algorithm.txt && python -m pip check
+# The kit's two-container verify command also exercises Dense Static.
+RUN HF_HUB_OFFLINE=0 HF_HUB_DISABLE_XET=1 python - <<'PY'
+from huggingface_hub import snapshot_download
+from pathlib import Path
+import shutil
+files = ['onnx/model.onnx', 'tokenizer.json']
+snapshot_download('BAAI/bge-small-en-v1.5', revision='5c38ec7c405ec4b44b94cc5a9bb96e735b38267a',
+                  allow_patterns=files)
+root = Path('/opt/models/bge-base-en-v1.5')
+snapshot_download('BAAI/bge-base-en-v1.5', revision='a5beb1e3e68b9ab74eb54cfd186867f64f240e1a',
+                  allow_patterns=files, local_dir=root)
+shutil.rmtree(root / '.cache', ignore_errors=True)
+PY
+RUN echo "9bc579acdba21c253c62a9bf866891355a63ffa3442b52c8a37d75b2ccb91848  /opt/models/bge-base-en-v1.5/onnx/model.onnx" | sha256sum -c - \
+    && useradd --uid 10002 --create-home participant && chmod -R a+rX /opt/models
+COPY algorithms/ algorithms/
+USER 10002:10002
+RUN --network=none python - <<'PY'
+from algorithms.methods.whisperer import BGE, MODEL_DIR
+from algorithms.methods.whisperer_v11 import create_algorithm
+for domain in ("alfworld", "webshop", "hotpotqa"):
+    assert create_algorithm({"domain":domain, "options":{}}).mode == "hybrid"
+assert BGE(MODEL_DIR, 2, 1).encode(["offline encoder check", "short"]).shape == (2, 768)
+PY
+CMD ["python", "-m", "algorithms.service"]

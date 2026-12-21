@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "container_id": "4ab61e0ebc268077966c214ac12f8869315bdaae7259dd17223ea7395324538f",
+  "read_only": true,
+  "privileged": false,
+  "host_ports": false,
+  "external_network": false
+}

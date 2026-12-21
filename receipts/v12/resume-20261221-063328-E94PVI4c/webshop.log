@@ -1,0 +1,109 @@
+Disposable configuration label unconfined_u:object_r:container_file_t:s0
+llama.cpp devices Available devices:
+  Vulkan0: AMD Radeon 760M Graphics (RADV PHOENIX) (8142 MiB, 6114 MiB free)
+2026-12-21T06:37:52+08:00 Qwen ready on loopback, no generation preflight
+2026-12-21T06:37:53+08:00 webshop --smoke 1 preparing 1000 references, max 20 local calls
+{"at": "2026-12-21T06:45:32+08:00", "domain": "webshop", "event": "request", "call": 1, "sha256": "8e66b92aef5d275083b9237936d7d40a6ab68de8161d7f366770486bd01b93c7", "messages": 2, "guidance": "", "retrieved_ids": [], "previous_action": null}
+{"at": "2026-12-21T06:45:43+08:00", "domain": "webshop", "event": "response", "call": 1, "http_status": 200, "seconds": 10.991, "usage": {"completion_tokens": 44, "prompt_tokens": 818, "total_tokens": 862, "prompt_tokens_details": {"cached_tokens": 0}}, "sha256": "1cd8415f3eecad5f7d099cff202279c3188d67bb16759b2a629045caf58ec904", "halt": null}
+{"at": "2026-12-21T06:45:44+08:00", "domain": "webshop", "event": "request", "call": 2, "sha256": "892130082606ec15e24475cdde33d3d73262d9fce950c3e059eff03d21df4d6f", "messages": 4, "guidance": "", "retrieved_ids": [], "previous_action": "search[spa gift set dry skin not tested on animals under 60 dollars]"}
+{"at": "2026-12-21T06:46:16+08:00", "domain": "webshop", "event": "response", "call": 2, "http_status": 200, "seconds": 32.274, "usage": {"completion_tokens": 198, "prompt_tokens": 1727, "total_tokens": 1925, "prompt_tokens_details": {"cached_tokens": 861}}, "sha256": "0f6d424e42591c565e8c2580551511b70b4b970caa78c41fb12af1fc1a2d562e", "halt": null}
+{"at": "2026-12-21T06:46:16+08:00", "domain": "webshop", "event": "request", "call": 3, "sha256": "7e92ba774c69cb3ace56a4c58e961218c20a4d6638f3915cec22cac9caccdcbc", "messages": 6, "guidance": "", "retrieved_ids": [], "previous_action": "click[b08c2mp6x7]"}
+{"at": "2026-12-21T06:46:36+08:00", "domain": "webshop", "event": "response", "call": 3, "http_status": 200, "seconds": 19.862, "usage": {"completion_tokens": 136, "prompt_tokens": 2190, "total_tokens": 2326, "prompt_tokens_details": {"cached_tokens": 1924}}, "sha256": "e861da72c784467351640bd5d5a0d177823c047c7ba548d31bff74d13bb6b7ca", "halt": null}
+{"at": "2026-12-21T06:46:36+08:00", "domain": "webshop", "event": "request", "call": 4, "sha256": "c3f0d02a1eef573d62783aa4ee72735c730a7c08f13989fa054a0593effe3226", "messages": 8, "guidance": "", "retrieved_ids": [], "previous_action": "click[description]"}
+{"at": "2026-12-21T06:47:01+08:00", "domain": "webshop", "event": "response", "call": 4, "http_status": 200, "seconds": 24.444, "usage": {"completion_tokens": 144, "prompt_tokens": 2851, "total_tokens": 2995, "prompt_tokens_details": {"cached_tokens": 2325}}, "sha256": "ea0ce9904a50f0954fbcc9eaa892ca45572668a387962a17969e6d24cc1d2b76", "halt": null}
+{"at": "2026-12-21T06:47:01+08:00", "domain": "webshop", "event": "request", "call": 5, "sha256": "3495274fd5b21063a396837560cbdb1330c92957f330076bdb753e0b3a8d2f39", "messages": 10, "guidance": "Failed. Check another listing against the requested features and price.", "retrieved_ids": [], "previous_action": "click[features]"}
+{"at": "2026-12-21T06:47:47+08:00", "domain": "webshop", "event": "response", "call": 5, "http_status": 200, "seconds": 46.083, "usage": {"completion_tokens": 149, "prompt_tokens": 3544, "total_tokens": 3693, "prompt_tokens_details": {"cached_tokens": 0}}, "sha256": "349460131a1a096611b68381d5aab6063590f46f733b54dbb3b2879d5472cf69", "halt": null}
+{"at": "2026-12-21T06:47:47+08:00", "domain": "webshop", "event": "request", "call": 6, "sha256": "96b3557c17815965af83f82d7ab948f023fe98cd992d52cb963a0c6766cc6394", "messages": 12, "guidance": "", "retrieved_ids": [], "previous_action": "click[back to search]"}
+{"at": "2026-12-21T06:48:25+08:00", "domain": "webshop", "event": "response", "call": 6, "http_status": 200, "seconds": 37.978, "usage": {"completion_tokens": 80, "prompt_tokens": 3836, "total_tokens": 3916, "prompt_tokens_details": {"cached_tokens": 0}}, "sha256": "52e0ff82400decdce99b0d5c1185d3cd5c7359603d3d936e3dc708ca705e7b85", "halt": null}
+{"at": "2026-12-21T06:48:25+08:00", "domain": "webshop", "event": "request", "call": 7, "sha256": "16860204d4692914b58705e817c1087158fcc56d60494985c45c14cdeb7d2fb9", "messages": 14, "guidance": "", "retrieved_ids": [], "previous_action": "search[spa gift set dry skin not tested on animals cruelty free under 60]"}
+{"at": "2026-12-21T06:48:59+08:00", "domain": "webshop", "event": "response", "call": 7, "http_status": 200, "seconds": 33.419, "usage": {"completion_tokens": 173, "prompt_tokens": 4924, "total_tokens": 5097, "prompt_tokens_details": {"cached_tokens": 3915}}, "sha256": "a8c046e59ecccaab0524d4c6ef2412e83c047b18af327af1d790cb6b2bb52199", "halt": null}
+{"at": "2026-12-21T06:48:59+08:00", "domain": "webshop", "event": "request", "call": 8, "sha256": "8686bce030460a0771e2bef0bc1911c11f68dc258c3eaa8a42d3e0f3fa1c7e92", "messages": 16, "guidance": "", "retrieved_ids": [], "previous_action": "click[b091g2yt9p]"}
+{"at": "2026-12-21T06:49:20+08:00", "domain": "webshop", "event": "response", "call": 8, "http_status": 200, "seconds": 20.953, "usage": {"completion_tokens": 119, "prompt_tokens": 5365, "total_tokens": 5484, "prompt_tokens_details": {"cached_tokens": 5096}}, "sha256": "bfb0cbba4685df0b9aa9c1ae14d33003d280f8d8de647d07ffb13a167fc53adb", "halt": null}
+{"at": "2026-12-21T06:49:20+08:00", "domain": "webshop", "event": "request", "call": 9, "sha256": "3a50e591ea7d71232572598f669baa2fac2a313e2c7c70a8230e92b76c54c2ac", "messages": 18, "guidance": "", "retrieved_ids": [], "previous_action": "click[description]"}
+{"at": "2026-12-21T06:50:30+08:00", "domain": "webshop", "event": "response", "call": 9, "http_status": 200, "seconds": 70.064, "usage": {"completion_tokens": 414, "prompt_tokens": 5963, "total_tokens": 6377, "prompt_tokens_details": {"cached_tokens": 5483}}, "sha256": "a70aec6dc8c2f7e5a9567043d9b2a81ce7e1f16c846af50df572c3f9d841356e", "halt": null}
+{"at": "2026-12-21T06:50:30+08:00", "domain": "webshop", "event": "request", "call": 10, "sha256": "4106e682eeeb9a68cb2663e1322591bf870d4d87ba6692acb49cd37156a80919", "messages": 20, "guidance": "Failed. Check another listing against the requested features and price.", "retrieved_ids": [], "previous_action": "click[buy now]"}
+{"at": "2026-12-21T06:52:28+08:00", "domain": "webshop", "event": "response", "call": 10, "http_status": 200, "seconds": 117.992, "usage": {"completion_tokens": 442, "prompt_tokens": 6880, "total_tokens": 7322, "prompt_tokens_details": {"cached_tokens": 0}}, "sha256": "0ca50785212e2663576cbdc7cfd33220d288187faea62dd82f99ab67449f7892", "halt": null}
+{"at": "2026-12-21T06:52:28+08:00", "domain": "webshop", "event": "request", "call": 11, "sha256": "4be0f47c43a31822da1778cee925c65bffa6172a56f66215877110c94829f4a4", "messages": 22, "guidance": "", "retrieved_ids": [], "previous_action": "click[< prev]"}
+{"at": "2026-12-21T06:53:29+08:00", "domain": "webshop", "event": "response", "call": 11, "http_status": 200, "seconds": 60.734, "usage": {"completion_tokens": 65, "prompt_tokens": 7578, "total_tokens": 7643, "prompt_tokens_details": {"cached_tokens": 0}}, "sha256": "1dda385e5843e43ee8c983339228566cd26aed1aa365ad4698c345ab2cdde72d", "halt": null}
+{
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "domain": "webshop",
+  "started": "2026-12-21T06:37:45+08:00",
+  "method": "algorithms/methods/whisperer_v12.py",
+  "images": {
+    "algorithm": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "cap": 20,
+  "passed": false,
+  "calls": 11,
+  "paid_calls": 0,
+  "submissions": 0,
+  "rankable": false,
+  "prior_gate_sha256": "7e8a367ced73c173f6ae3f24429f7923d3ef80f0f9b5197fe3319266d6875e99",
+  "official_exit": 0,
+  "server_alive": true,
+  "task_id": "webshop/dev/beauty/00514",
+  "success": false,
+  "status": "failed",
+  "score": 0.3333333333333333,
+  "official_termination": "environment_finished",
+  "error": null,
+  "loop_period": 0,
+  "termination": "environment_finished",
+  "http_status": [
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "actions": [
+    "search[spa gift set dry skin not tested on animals under 60 dollars]",
+    "click[b08c2mp6x7]",
+    "click[description]",
+    "click[features]",
+    "click[back to search]",
+    "search[spa gift set dry skin not tested on animals cruelty free under 60]",
+    "click[b091g2yt9p]",
+    "click[description]",
+    "click[buy now]",
+    "click[< prev]",
+    "click[buy now]"
+  ],
+  "valid_actions": 9,
+  "fallback": false,
+  "invalid_actions": 2,
+  "input_tokens": 45676,
+  "output_tokens": 1964,
+  "reasoning_tokens": 0,
+  "thinking_visible": false,
+  "guidance_nonempty": 2,
+  "guidance_rendered": 2,
+  "official_requests": 11,
+  "official_responses": 11,
+  "attempts": 1,
+  "controls_ok": true,
+  "preparation_seconds": 446.01153912200004,
+  "episode_seconds": 480.9354346130001,
+  "traces_sha256": "c45aa85c8c3e54d6f2ea728c35a021360d2d6e20d3465bb5a115a10873289e74",
+  "official_summary": {
+    "expected_tasks": 1,
+    "attempted_tasks": 1,
+    "complete": true,
+    "primary_metric": "score",
+    "score": 0.3333333333333333,
+    "successful_tasks": 0,
+    "errors": 0,
+    "rankable": false
+  },
+  "guard_stop": null,
+  "blocked_before_qwen": 0,
+  "finished": "2026-12-21T06:53:33+08:00"
+}

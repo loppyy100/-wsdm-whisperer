@@ -1,0 +1,54 @@
+{
+  "scope": "synthetic IPC and retrieval only, no official scores",
+  "mode": "bm25",
+  "command": "/home/tobi/pytorch-env/bin/python -m tools.free_check --mode bm25 --count 1000",
+  "method_sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+  "fixture_script_sha256": "5ce5c6c68a89b14420ae1feaa85ae95467d18a7a496f77089ac3cf374a00f6aa",
+  "python": "3.15.3",
+  "numpy": "2.5.5",
+  "openblas_threads": "1",
+  "domains": {
+    "alfworld": {
+      "episodes_indexed": 1000,
+      "steps_indexed": 7000,
+      "prepare_seconds": 0.0778,
+      "guidance_calls": 50,
+      "duplicate_checks": 50,
+      "median_ms": 0.493,
+      "p95_ms": 0.729,
+      "max_ms": 0.938,
+      "min_max_words": [
+        113,
+        136
+      ]
+    },
+    "webshop": {
+      "episodes_indexed": 1000,
+      "steps_indexed": 7000,
+      "prepare_seconds": 0.0743,
+      "guidance_calls": 50,
+      "duplicate_checks": 50,
+      "median_ms": 0.721,
+      "p95_ms": 1.085,
+      "max_ms": 1.826,
+      "min_max_words": [
+        124,
+        139
+      ]
+    },
+    "hotpotqa": {
+      "episodes_indexed": 1000,
+      "steps_indexed": 7000,
+      "prepare_seconds": 0.0702,
+      "guidance_calls": 50,
+      "duplicate_checks": 50,
+      "median_ms": 0.451,
+      "p95_ms": 0.905,
+      "max_ms": 1.499,
+      "min_max_words": [
+        129,
+        147
+      ]
+    }
+  }
+}

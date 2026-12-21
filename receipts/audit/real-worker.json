@@ -1,0 +1,55 @@
+{
+  "command": "PYTHONPATH=$PWD/downloads/offline-python OPENBLAS_NUM_THREADS=1 /home/tobi/pytorch-env/bin/python -m tools.audit_worker",
+  "domains": {
+    "alfworld": {
+      "official_bm25": {
+        "nonempty": 50,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "source_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      },
+      "whisperer_lexical": {
+        "nonempty": 50,
+        "resets": 50,
+        "stable_duplicates": 50
+      }
+    },
+    "hotpotqa": {
+      "official_bm25": {
+        "nonempty": 50,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "source_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      },
+      "whisperer_lexical": {
+        "nonempty": 19,
+        "resets": 50,
+        "stable_duplicates": 50
+      }
+    },
+    "webshop": {
+      "official_bm25": {
+        "nonempty": 50,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "source_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      },
+      "whisperer_lexical": {
+        "nonempty": 12,
+        "resets": 50,
+        "stable_duplicates": 50
+      }
+    }
+  },
+  "note": "Starter service worker pipe only. ALFWorld goal alone, other initial templates reconstructed.",
+  "worker_sha256": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861"
+}

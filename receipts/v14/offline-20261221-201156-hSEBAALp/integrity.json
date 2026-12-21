@@ -1,0 +1,27 @@
+{
+  "before_sha256": "1ee20fb2ee1e190ca4455c63733fa5d05097be016859abf7a2c364e03850fece",
+  "changed_files": [],
+  "checked_files": 353,
+  "documentation_sha256": "c9081d64ce9ad004edd9a075595725730f4f689dd92c1e5e7c1738b511877eb7",
+  "images": {
+    "agentic-official:cpu": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63",
+    "loop-whisperer:v1.1": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "loop-whisperer:v1.2": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "loop-whisperer:v1.3": "sha256:2336206a9c68f7e1ff35443610acaa5a43592181ae08c9e5533d0941acd5ca55",
+    "loop-whisperer:v1.4": "sha256:feb8128942367b776c07d371cf55dcaac10187f7a02b796d6ced1820cd2122a0"
+  },
+  "manifest_entries": 267,
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "original_receipt_files": 281,
+  "prior_algorithm_sources": 15,
+  "prior_manifests": {
+    "receipts/v12/diagnostics-20261221-071448-JgS9lwdE/SHA256SUMS": 13,
+    "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/SHA256SUMS": 49,
+    "receipts/v12/live-cpu-20261220-1954/SHA256SUMS": 15,
+    "receipts/v12/resume-20261221-063328-E94PVI4c/SHA256SUMS": 58,
+    "receipts/v13/live-20261221-192200-Ts5950Yw/SHA256SUMS": 68,
+    "receipts/v13/offline-20261221-165807-brd18o0N/SHA256SUMS": 64
+  },
+  "tokenizer_sha256": "712076edf65a35a84188df933912d9e735758fa7bdffb9796287adfadf4263a3",
+  "verified": "2026-12-22T05:45:59+08:00"
+}

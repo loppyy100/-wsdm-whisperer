@@ -1,0 +1,209 @@
+{
+  "cases_by_trigger": {
+    "checklist": 33,
+    "navigation": 7,
+    "phrase": 8,
+    "steady": 21
+  },
+  "distinct_renderings": 28,
+  "scope": "Synthetic local advice from WebShop and HotpotQA unit tests, counted with the offline tokenizer. No agent calls.",
+  "token_violations": 0,
+  "variants": [
+    {
+      "bound": 40,
+      "guidance": "$20\u2013$15. Need < $40. Recheck price before buying.",
+      "limit": 72,
+      "token_count": 20,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 40,
+      "guidance": "$31\u2013$42. Need < $40. Recheck price before buying.",
+      "limit": 72,
+      "token_count": 20,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 21,
+      "guidance": "$32 < $40. Check dry skin.",
+      "limit": 30,
+      "token_count": 12,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 51,
+      "guidance": "$32 < $40. Verify cotton before buying. Try click[features].",
+      "limit": 72,
+      "token_count": 18,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 57,
+      "guidance": "$32 < $40. Verify cruelty-free before buying. Try click[features].",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 53,
+      "guidance": "$32 < $40. Verify dry skin before buying. Try click[features].",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 52,
+      "guidance": "$32 < $40. Verify no wool before buying. Try click[features].",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 47,
+      "guidance": "$32 < $40. Verify selected color before buying. Try click[blue].",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 54,
+      "guidance": "$32 < $40. Verify selected color, selected size before buying. Try click[blue].",
+      "limit": 72,
+      "token_count": 22,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 47,
+      "guidance": "$32 < $40. Verify selected scent before buying. Try click[mint].",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 50,
+      "guidance": "$32 < $40. Verify selected scent, dry skin, scent before buying.",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 32,
+      "guidance": "$32 < $40. Verify selected size before buying.",
+      "limit": 72,
+      "token_count": 14,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 45,
+      "guidance": "$32 < $40. Verify selected size before buying. Try click[8.5].",
+      "limit": 72,
+      "token_count": 21,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 47,
+      "guidance": "$35 < $40. Verify selected color before buying. Try click[blue].",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 34,
+      "guidance": "$38. Need < $35. Recheck price before buying.",
+      "limit": 72,
+      "token_count": 16,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 34,
+      "guidance": "$40. Need < $40. Recheck price before buying.",
+      "limit": 72,
+      "token_count": 16,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 38,
+      "guidance": "$40.01. Need <= $40. Recheck price before buying.",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 37,
+      "guidance": "$41. Need < $40. Check price and dry skin before buying.",
+      "limit": 72,
+      "token_count": 18,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 43,
+      "guidance": "$50. Need < $40. Check price and selected color, cotton before buying.",
+      "limit": 72,
+      "token_count": 20,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 44,
+      "guidance": "Price unclear. Need < $35. Recheck price before buying.",
+      "limit": 72,
+      "token_count": 15,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 44,
+      "guidance": "Price unclear. Need < $40. Recheck price before buying.",
+      "limit": 72,
+      "token_count": 15,
+      "trigger": "checklist"
+    },
+    {
+      "bound": 25,
+      "guidance": "Only click[back to search].",
+      "limit": 72,
+      "token_count": 7,
+      "trigger": "navigation"
+    },
+    {
+      "bound": 43,
+      "guidance": "Only navigation. Use click[< Prev] for product controls.",
+      "limit": 72,
+      "token_count": 13,
+      "trigger": "navigation"
+    },
+    {
+      "bound": 66,
+      "guidance": "Only navigation. Use click[< prev] for product controls or click[back to search].",
+      "limit": 72,
+      "token_count": 19,
+      "trigger": "navigation"
+    },
+    {
+      "bound": 23,
+      "guidance": "Use click[< prev] to return to the item.",
+      "limit": 30,
+      "token_count": 12,
+      "trigger": "navigation"
+    },
+    {
+      "bound": 69,
+      "guidance": "Compare both first. In finish, copy the full evidence phrase with modifiers and punctuation.",
+      "limit": 72,
+      "token_count": 17,
+      "trigger": "phrase"
+    },
+    {
+      "bound": 43,
+      "guidance": "Compare. Keep modifiers and punctuation in the exact phrase.",
+      "limit": 48,
+      "token_count": 11,
+      "trigger": "phrase"
+    },
+    {
+      "bound": 26,
+      "guidance": "Compare. Keep the exact phrase intact.",
+      "limit": 30,
+      "token_count": 8,
+      "trigger": "phrase"
+    }
+  ]
+}

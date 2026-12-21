@@ -1,0 +1,28 @@
+{
+  "file": "/home/tobi/workspace/wsdm-cup-2027/checkpoints/20261221-061305-whisperer-v1.2/Whisperer-v1.2.zip",
+  "matches": {
+    ".dockerignore": true,
+    "README.md": true,
+    "algorithms/__init__.py": true,
+    "algorithms/base.py": true,
+    "algorithms/baselines/bm25.py": true,
+    "algorithms/baselines/dense_static.py": true,
+    "algorithms/baselines/no_retrieval.py": true,
+    "algorithms/baselines/random.py": true,
+    "algorithms/methods/example.py": true,
+    "algorithms/methods/shop_v11.py": true,
+    "algorithms/methods/whisperer.py": true,
+    "algorithms/methods/whisperer_v11.py": true,
+    "algorithms/methods/whisperer_v12.py": true,
+    "algorithms/protocol.py": true,
+    "algorithms/service.py": true,
+    "config.yaml": true,
+    "docker/Dockerfile.algorithm": true,
+    "docker/compose.yaml": true,
+    "docker/launch.py": true,
+    "docker/requirements.algorithm.txt": true,
+    "receipts/build.json": true,
+    "run.py": true
+  },
+  "sha256": "2e233bf1fe75a271f20f8911aaca572650110ee8f4a99a619d5fa2e86e2c3190"
+}

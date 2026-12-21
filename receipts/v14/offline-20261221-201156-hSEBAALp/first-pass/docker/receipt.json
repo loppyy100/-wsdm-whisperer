@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "check": {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "docker/launch.py",
+        "check",
+        "--dataset",
+        "all",
+        "--method",
+        "algorithms/methods/whisperer_v14.py",
+        "--algorithm-image",
+        "loop-whisperer:v1.4",
+        "--official-image",
+        "agentic-official:cpu",
+        "--config",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml",
+        "--data",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v14/offline-20261221-201156-hSEBAALp/docker/stage-91rqhzt8/data",
+        "--resources",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v14/offline-20261221-201156-hSEBAALp/docker/stage-91rqhzt8/resources",
+        "--output",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v14/offline-20261221-201156-hSEBAALp/docker/stage-91rqhzt8/results/check"
+      ],
+      "passed": true,
+      "returncode": 0
+    },
+    "verify": {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "docker/launch.py",
+        "verify",
+        "--dataset",
+        "all",
+        "--method",
+        "algorithms/methods/whisperer_v14.py",
+        "--algorithm-image",
+        "loop-whisperer:v1.4",
+        "--official-image",
+        "agentic-official:cpu",
+        "--config",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml",
+        "--data",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v14/offline-20261221-201156-hSEBAALp/docker/stage-91rqhzt8/data",
+        "--resources",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v14/offline-20261221-201156-hSEBAALp/docker/stage-91rqhzt8/resources",
+        "--output",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v14/offline-20261221-201156-hSEBAALp/docker/stage-91rqhzt8/results/verify"
+      ],
+      "passed": true,
+      "returncode": 0
+    }
+  },
+  "complete": true,
+  "dataset": "all",
+  "end": "2026-12-22T05:19:13.105624+08:00",
+  "images": {
+    "algorithm": "sha256:2b7db976a0f37f61781cf476ec04a6f839044c1833d03eea49ab3796fd8c69e8",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "method": "algorithms/methods/whisperer_v14.py",
+  "model_calls": 0,
+  "preserved_images": {
+    "agentic-official:cpu": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63",
+    "loop-whisperer:v1.1": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "loop-whisperer:v1.2": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "loop-whisperer:v1.3": "sha256:2336206a9c68f7e1ff35443610acaa5a43592181ae08c9e5533d0941acd5ca55"
+  },
+  "start": "2026-12-22T05:18:36.839077+08:00"
+}

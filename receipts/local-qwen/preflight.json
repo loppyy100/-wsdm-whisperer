@@ -1,0 +1,19 @@
+{
+  "all_16_candidate_files_match": true,
+  "checked_at": "2026-12-20T14:01:26.655776+08:00",
+  "command": "sg docker -c 'bash ~/workspace/wsdm-cup-2027/site/starter-kit/tools/local_qwen.sh'",
+  "disk_free_bytes": 836569804800,
+  "gguf_present_at_preflight": false,
+  "kind": "offline preflight",
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "model_api_calls_in_preflight": 0,
+  "model_receipt_at_preflight": false,
+  "official_verify_and_check": true,
+  "offline_tests": 63,
+  "restrictions": [
+    "AF_INET socket EPERM",
+    "AF_UNIX socket EPERM",
+    "no /dev/dri in sandbox"
+  ],
+  "task_count_in_preflight": 0
+}

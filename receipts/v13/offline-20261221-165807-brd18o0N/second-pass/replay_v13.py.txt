@@ -1,0 +1,214 @@
+"""Replay the diagnostic planning inputs. No agent, environment steps, gold or tuning."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+from unittest.mock import patch
+
+from algorithms import create_algorithm
+from algorithms.methods import shop_v13, whisperer_v12 as v12
+from algorithms.protocol import guidance_to_json, state_to_json
+from environments import load_trajectories
+from tools.dev import DOMAINS, ROOT, digest, read, write
+from tools.measure import trace_episodes
+from tools.probe_v11 import states
+from tools.replay_v12 import METHOD as OLD, TOKENIZER, MODEL, token_counts
+from tools.verify_v13 import ADDED, METHOD
+
+
+TRACES = {
+    "alfworld": "local-qwen/run-*/alfworld/official/*/traces.jsonl",
+    "webshop": "v12/resume-*/gate2/webshop/official/*/traces.jsonl",
+    "hotpotqa": "v12/hotpotqa-*/gate2/hotpotqa/official/*/traces.jsonl",
+}
+# Expectations belong to the regression fixture only. No call numbers,
+# identifiers or expected answers go to either planner.
+EXPECTED = {"webshop": {4: "navigation", 9: "navigation", 11: "checklist"},
+            "hotpotqa": {5: "phrase"}}
+
+
+def recorded(domain):
+    trace, = (ROOT / "receipts").glob(TRACES[domain])
+    meta = read(trace.with_name("config.json"))
+    result = read(trace.parents[2] / "result.json")
+    rows, _ = load_trajectories(ROOT / "data" / domain)
+    canonical = json.dumps(rows, sort_keys=True, ensure_ascii=False).encode()
+    if (meta["config"]["data"]["dataset"] != domain or result["attempts"] != 1 or
+            digest(trace) != result["traces_sha256"] or
+            hashlib.sha256(canonical).hexdigest() != meta["corpus_sha256"]):
+        raise ValueError(f"{domain} trace or public corpus mismatch")
+    [episode], _ = trace_episodes(trace, meta["selected_tasks"])
+    menu = episode["available_actions"]
+    for event in episode["events"]:
+        if event is not None:
+            # The trace logs errors, while the adapter also records validity.
+            valid = not event.get("error") and (domain != "alfworld" or event["action"] in menu)
+            event.setdefault("valid", bool(valid))
+            menu = event["available_actions"]
+    initial, *calls = states(episode, domain)
+    if len(calls) != result["calls"] or not calls or calls[0] != initial:
+        raise ValueError(f"Incomplete {domain} planning history")
+    if domain == "alfworld":
+        # The 46-call trace predates v1.2. Use its verified v1.2 replay for parity.
+        baseline = read(ROOT / "receipts/v12/replay.json")
+        if baseline["trace_sha256"] != digest(trace) or baseline["method_sha256"] != digest(ROOT / OLD):
+            raise ValueError("Archived v1.2 replay changed")
+        previous = [dict(text=c["text"], retrieved_ids=c["sources"]) for c in baseline["calls"]]
+    else:
+        if meta["config"]["algorithm"]["method"] != OLD:
+            raise ValueError("Expected recorded v1.2 guidance")
+        with trace.open() as stream:
+            previous = [dict(text=r["guidance"], retrieved_ids=r["retrieved_ids"])
+                        for r in map(json.loads, stream) if r["event"] == "planning"]
+    info = dict(trace=str(trace.relative_to(ROOT)), trace_sha256=digest(trace),
+                corpus_sha256=meta["corpus_sha256"], references=len(rows), task=initial.task_id)
+    return rows, calls, previous, info
+
+
+def lexical(domain, rows, calls, method):
+    alg = create_algorithm(ROOT / method, options={"mode": "bm25"}, domain=domain)
+    alg.prepare(rows)
+    alg.reset(calls[0], rows)
+    eligible = alg.memory.allowed & (alg.memory.confidence >= alg.threshold)
+    if domain == "webshop":
+        eligible &= alg.memory.utility > 0
+    results = []
+    with patch.object(alg.memory, "retrieve", wraps=alg.memory.retrieve) as retrieve:
+        for state in calls:
+            before = retrieve.call_count
+            hint = alg.get_guidance(state)
+            if hint != alg.get_guidance(state):
+                raise ValueError("Unstable duplicate")
+            results.append(dict(trigger=alg.trigger, retrieval_calls=retrieve.call_count-before,
+                                guidance=guidance_to_json(hint)))
+    return results, dict(eligible=int(eligible.sum()), threshold=alg.threshold)
+
+
+# Use the image's actual JSON worker. No bind mounts or recorded responses.
+WORKER = """
+import json, sys, time
+from algorithms.service import Runtime
+from algorithms.protocol import VERSION, guidance_from_json
+data = json.load(sys.stdin)
+worker = Runtime()
+def call(op, **payload):
+    reply = worker.call(op, payload)
+    if not reply["ok"]:
+        raise ValueError(reply)
+    return reply["value"]
+try:
+    call("initialize", version=VERSION, method=data["method"], seed=42, domain=data["domain"], options={})
+    start = time.monotonic()
+    call("prepare", corpus=data["rows"])
+    elapsed = time.monotonic() - start
+    call("reset", state=data["states"][0])
+    hints = []
+    for state in data["states"]:
+        hint = call("guidance", state=state)
+        guidance_from_json(hint)
+        if hint != call("guidance", state=state):
+            raise ValueError("Unstable worker duplicate")
+        hints.append(hint)
+    print(json.dumps(dict(hints=hints, prepare_seconds=round(elapsed, 3))))
+finally:
+    worker.stop()
+    if worker.connection:
+        worker.connection.close()
+"""
+
+
+def hybrid(domain, rows, calls, image):
+    if not re.fullmatch("sha256:[a-f0-9]{64}", image):
+        raise ValueError("Expected a pinned local image")
+    cmd = ["docker", "run", "--rm", "--pull=never", "--network=none", "--read-only",
+           "--cap-drop=ALL", "--security-opt=no-new-privileges", "--memory=8g", "--memory-swap=8g",
+           "--cpus=4", "--pids-limit=256", "--tmpfs", "/tmp:rw,noexec,nosuid,size=128m,mode=1777",
+           "-i", image, "python", "-c", WORKER]
+    data = dict(method=METHOD, domain=domain, rows=rows, states=[state_to_json(s) for s in calls])
+    p = subprocess.run(cmd, input=json.dumps(data), text=True, capture_output=True)
+    if p.returncode or "FALLING BACK TO BM25" in p.stderr:
+        raise ValueError(f"{domain} offline worker failed or fell back: {p.stderr[-1500:]}")
+    result = json.loads(p.stdout)
+    return result["hints"], dict(options={}, image=image, fallback=False,
+                                 prepare_seconds=result["prepare_seconds"])
+
+
+def replay(domain, image=None):
+    rows, calls, previous, info = recorded(domain)
+    old, gate = lexical(domain, rows, calls, OLD)
+    new, settings = lexical(domain, rows, calls, METHOD)
+    if gate != settings:
+        raise ValueError(f"{domain} retrieval settings changed")
+    info.update(bm25=settings)
+    if image:
+        worker, info["hybrid"] = hybrid(domain, rows, calls, image)
+    else:
+        worker = [None] * len(calls)
+    valid_ids = {r["task_id"] for r in rows} - {calls[0].task_id}
+    records = []
+    pairs = zip(calls, previous, old, new, worker, strict=True)
+    for i, (state, prior, base, current, remote) in enumerate(pairs, 1):
+        advice = current["guidance"]
+        text, ids = advice["text"], advice["retrieved_ids"]
+        if (not set(ids) <= valid_ids or (not text and ids) or
+                (domain == "webshop" and not shop_v13.safe(text, state)) or
+                (domain == "alfworld" and any(cmd not in state.available_actions
+                                              for cmd in re.findall(r'"([^"]+)"', text)))):
+            raise ValueError(f"Bad provenance or unavailable command on {domain} call {i}")
+        if domain == "alfworld":
+            if current != base or advice != prior:
+                raise ValueError(f"ALFWorld regression on call {i}")
+        elif i in EXPECTED[domain]:
+            if (not text or ids or current["trigger"] != EXPECTED[domain][i]
+                    or current["retrieval_calls"]):
+                raise ValueError(f"Expected independent local guidance on {domain} call {i}")
+        elif text:
+            raise ValueError(f"Unexpected intervention on {domain} call {i}")
+        if remote is not None and remote != advice:
+            raise ValueError(f"Hybrid worker differs on {domain} call {i}: {remote}")
+        records.append(dict(call=i, actions_before=len(state.history), trigger=current["trigger"],
+                            budget=v12.budget(state), bound=v12.token_bound(text), **advice,
+                            retrieval_calls=current["retrieval_calls"], v12=base["guidance"],
+                            matches_prior_v12=prior == base["guidance"]))
+    info.update(calls=records, duplicate_checks=len(records), nonempty=[c["call"] for c in records if c["text"]])
+    if image:
+        info["hybrid"].update(duplicate_checks=len(records), matches_bm25=len(records))
+    return info
+
+
+def main(out, build=None):
+    image = None
+    if build:
+        record = read(build)
+        if any(digest(ROOT / p) != sha for p, sha in record["image_checks"]["files"].items()):
+            raise ValueError("Workspace differs from Docker image manifest")
+        image = record["image_id"]
+    domains = {}
+    with ThreadPoolExecutor(max_workers=3 if image else 1) as pool:
+        jobs = {d: pool.submit(replay, d, image) for d in DOMAINS}
+        for d, job in jobs.items():
+            domains[d] = job.result()
+            print(d, "verified", len(domains[d]["calls"]), "calls", flush=True)
+    results = [c for r in domains.values() for c in r["calls"]]
+    counts = token_counts([v for c in results for v in (c["text"], c["v12"]["text"])], TOKENIZER, MODEL)
+    for c in results:
+        c["tokens"] = counts[c["text"]]
+        c["v12_tokens"] = counts[c["v12"]["text"]]
+        if not c["tokens"] <= c["bound"] <= c["budget"] <= v12.MAX_TOKENS:
+            raise ValueError("Token budget regression")
+    write(out, dict(scope="Fixed planning inputs only. BM25 on host. Optional default hybrid JSON worker "
+                          "in offline Docker. No agent, scoring or execution of recorded actions.",
+                    method=METHOD, sha256={p: digest(ROOT / p) for p in (*ADDED, OLD)},
+                    tokenizer_sha256=digest(TOKENIZER), vocabulary=MODEL.name, model_calls=0,
+                    calls=len(results), budget_violations=0, domains=domains))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--docker-build", type=Path, help="Also check the default worker using this build.json")
+    args = parser.parse_args()
+    main(args.output, args.docker_build)

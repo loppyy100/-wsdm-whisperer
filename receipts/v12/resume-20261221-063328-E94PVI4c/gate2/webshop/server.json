@@ -1,0 +1,84 @@
+{
+  "alias": "qwen3.5-9b-q4_k_m-local",
+  "argv": [
+    "/home/tobi/.local/opt/wsdm-llama-b12000-vulkan/llama-b12000/llama-server",
+    "-m",
+    "/home/tobi/models/wsdm-qwen35-9b-q4km/Qwen3.5-9B-Q4_K_M.gguf",
+    "--alias",
+    "qwen3.5-9b-q4_k_m-local",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18081",
+    "--ctx-size",
+    "16384",
+    "--parallel",
+    "1",
+    "--threads",
+    "6",
+    "--threads-batch",
+    "6",
+    "-b",
+    "512",
+    "-ub",
+    "128",
+    "--cache-ram",
+    "256",
+    "--device",
+    "Vulkan0",
+    "--gpu-layers",
+    "18",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--no-webui",
+    "--timeout",
+    "900"
+  ],
+  "ctx": 16384,
+  "device": "Vulkan0",
+  "end": "2026-12-21T06:53:32+08:00",
+  "install": {
+    "exe": "eafb692bded91ff930c678c4479c9431f687f132fe7712882fc45877d56adb1a",
+    "sha256": "61147712f4001a5fa387078db1e6ede684d89a53477733c439caef63d34f1110",
+    "source": "https://github.com/ggml-org/llama.cpp/releases/download/b12000/llama-b12000-bin-ubuntu-vulkan-x64.tar.gz"
+  },
+  "log_summary": {
+    "generation": {
+      "milliseconds": 296437.17,
+      "samples": 11,
+      "tokens_per_second": 6.625,
+      "tokens_processed": 1964
+    },
+    "offload": [],
+    "prompt": {
+      "milliseconds": 178155.73,
+      "samples": 11,
+      "tokens_per_second": 146.344,
+      "tokens_processed": 26072
+    }
+  },
+  "memory_mib": {
+    "RssAnon": 451.07,
+    "RssFile": 48.39,
+    "VmHWM": 802.21,
+    "VmRSS": 499.46,
+    "VmSwap": 45.38,
+    "system_available_mib": 3661.15
+  },
+  "model": {
+    "bytes": 5680522464,
+    "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+    "path": "/home/tobi/models/wsdm-qwen35-9b-q4km/Qwen3.5-9B-Q4_K_M.gguf",
+    "pointer": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/raw/99a1b2185534379e6e8b5ec869da25d3e7b3f73c/Qwen3.5-9B-Q4_K_M.gguf",
+    "repo": "unsloth/Qwen3.5-9B-GGUF",
+    "revision": "99a1b2185534379e6e8b5ec869da25d3e7b3f73c",
+    "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+    "source": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/99a1b2185534379e6e8b5ec869da25d3e7b3f73c/Qwen3.5-9B-Q4_K_M.gguf"
+  },
+  "model_verified": true,
+  "probe_completions": 0,
+  "ready": true,
+  "started": "2026-12-21T06:37:47+08:00",
+  "stopped": true
+}

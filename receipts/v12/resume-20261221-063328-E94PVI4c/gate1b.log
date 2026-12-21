@@ -1,0 +1,68 @@
+Disposable configuration label unconfined_u:object_r:container_file_t:s0
+2026-12-21T06:34:28+08:00 /usr/bin/python3 -B docker/launch.py verify --dataset all --method algorithms/methods/whisperer_v12.py --algorithm-image loop-whisperer:v1.2 --official-image agentic-official:cpu --config /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml --data /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v12/resume-20261221-063328-E94PVI4c/stage-q72ukyc7/data --resources /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v12/resume-20261221-063328-E94PVI4c/stage-q72ukyc7/resources --output /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v12/resume-20261221-063328-E94PVI4c/stage-q72ukyc7/results/verify
+ Container agentic-c553f145ea-algorithm-1 Creating 
+ Container agentic-c553f145ea-algorithm-1 Created 
+ Container agentic-c553f145ea-algorithm-1 Starting 
+ Container agentic-c553f145ea-algorithm-1 Started 
+ Container agentic-c553f145ea-algorithm-1 Waiting 
+ Container agentic-c553f145ea-algorithm-1 Healthy 
+Algorithm filesystem, identity, capability and egress probes passed.
+ Container agentic-c553f145ea-official-run-ea6cb89610e6 Creating 
+ Container agentic-c553f145ea-official-run-ea6cb89610e6 Created 
+PASS two-container protocol: no_retrieval
+PASS two-container protocol: random
+PASS two-container protocol: bm25
+PASS two-container protocol: dense_static
+ Container agentic-c553f145ea-algorithm-1 Stopping 
+ Container agentic-c553f145ea-algorithm-1 Stopped 
+ Container agentic-c553f145ea-algorithm-1 Recreate 
+ Container agentic-c553f145ea-algorithm-1 Recreated 
+ Container agentic-c553f145ea-algorithm-1 Starting 
+ Container agentic-c553f145ea-algorithm-1 Started 
+ Container agentic-c553f145ea-algorithm-1 Waiting 
+ Container agentic-c553f145ea-algorithm-1 Healthy 
+PASS trusted-host algorithm-container replacement and recovery
+This probe is not a container-escape security audit.
+ Container agentic-c553f145ea-algorithm-1 Stopping 
+ Container agentic-c553f145ea-algorithm-1 Stopped 
+ Container agentic-c553f145ea-algorithm-1 Removing 
+ Container agentic-c553f145ea-algorithm-1 Removed 
+ Network agentic-c553f145ea_algorithm_link Removing 
+ Network agentic-c553f145ea_model_access Removing 
+ Network agentic-c553f145ea_model_access Removed 
+ Network agentic-c553f145ea_algorithm_link Removed 
+
+2026-12-21T06:34:39+08:00 /usr/bin/python3 -B docker/launch.py check --dataset all --method algorithms/methods/whisperer_v12.py --algorithm-image loop-whisperer:v1.2 --official-image agentic-official:cpu --config /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml --data /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v12/resume-20261221-063328-E94PVI4c/stage-q72ukyc7/data --resources /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v12/resume-20261221-063328-E94PVI4c/stage-q72ukyc7/resources --output /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v12/resume-20261221-063328-E94PVI4c/stage-q72ukyc7/results/check
+ Container agentic-5161c57a69-algorithm-1 Creating 
+ Container agentic-5161c57a69-algorithm-1 Created 
+ Container agentic-5161c57a69-algorithm-1 Starting 
+ Container agentic-5161c57a69-algorithm-1 Started 
+ Container agentic-5161c57a69-algorithm-1 Waiting 
+ Container agentic-5161c57a69-algorithm-1 Healthy 
+ Container agentic-5161c57a69-official-run-926376a24114 Creating 
+ Container agentic-5161c57a69-official-run-926376a24114 Created 
+alfworld: 50 tasks; 1000 loaded references; checks passed. No model calls.
+ Container agentic-5161c57a69-official-run-db12a76c5096 Creating 
+ Container agentic-5161c57a69-official-run-db12a76c5096 Created 
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/usr/local/lib/python3.11/site-packages/thefuzz/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Loaded 12087 goals.
+webshop: 50 tasks; 1000 loaded references; checks passed. No model calls.
+ Container agentic-5161c57a69-official-run-99796f51e68e Creating 
+ Container agentic-5161c57a69-official-run-99796f51e68e Created 
+hotpotqa: 50 tasks; 1000 loaded references; checks passed. No model calls.
+Host results: /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v12/resume-20261221-063328-E94PVI4c/stage-q72ukyc7/results/check/containers_279f2e8689
+ Container agentic-5161c57a69-algorithm-1 Stopping 
+ Container agentic-5161c57a69-algorithm-1 Stopped 
+ Container agentic-5161c57a69-algorithm-1 Removing 
+ Container agentic-5161c57a69-algorithm-1 Removed 
+ Network agentic-5161c57a69_algorithm_link Removing 
+ Network agentic-5161c57a69_model_access Removing 
+ Network agentic-5161c57a69_algorithm_link Removed 
+ Network agentic-5161c57a69_model_access Removed 
+
+Official launcher verify and check passed. Pending v1.2 protocol probes.

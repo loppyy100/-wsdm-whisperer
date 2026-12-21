@@ -1,0 +1,107 @@
+{
+  "domains": {
+    "alfworld": {
+      "fallback_parity": true,
+      "guidance_ms": {
+        "max": 38.7377,
+        "p50": 30.6297,
+        "p95": 33.7615
+      },
+      "prepare_seconds": 180.95296,
+      "process_peak_mib": 682.04,
+      "reset_ms": {
+        "max": 30.7203,
+        "p50": 27.9361,
+        "p95": 30.122
+      },
+      "single_goal_encode_mean_ms": 21.1799,
+      "stable_duplicate_pairs": 53,
+      "starts_by_threshold": {
+        "0.14": 50,
+        "0.24": 50,
+        "0.34": 50
+      },
+      "threshold": 0.24,
+      "worker_peak_container_mib": 823.19,
+      "worker_prepare_with_ipc_s": 171.50509,
+      "worker_with_ipc_ms": {
+        "max": 39.7468,
+        "p50": 28.8698,
+        "p95": 34.3597
+      }
+    },
+    "hotpotqa": {
+      "fallback_parity": true,
+      "guidance_ms": {
+        "max": 70.378,
+        "p50": 55.1264,
+        "p95": 67.8861
+      },
+      "prepare_seconds": 338.96721,
+      "process_peak_mib": 686.41,
+      "reset_ms": {
+        "max": 57.178,
+        "p50": 35.772,
+        "p95": 48.792
+      },
+      "single_goal_encode_mean_ms": 29.0321,
+      "stable_duplicate_pairs": 53,
+      "starts_by_threshold": {
+        "0.14": 42,
+        "0.24": 19,
+        "0.34": 5
+      },
+      "threshold": 0.24,
+      "worker_peak_container_mib": 766.91,
+      "worker_prepare_with_ipc_s": 329.80214,
+      "worker_with_ipc_ms": {
+        "max": 67.3119,
+        "p50": 52.4002,
+        "p95": 63.2518
+      }
+    },
+    "webshop": {
+      "fallback_parity": true,
+      "guidance_ms": {
+        "max": 113.1743,
+        "p50": 86.713,
+        "p95": 102.4518
+      },
+      "prepare_seconds": 498.57148,
+      "process_peak_mib": 711.39,
+      "reset_ms": {
+        "max": 66.4109,
+        "p50": 49.1274,
+        "p95": 59.3207
+      },
+      "single_goal_encode_mean_ms": 40.1076,
+      "stable_duplicate_pairs": 56,
+      "starts_by_threshold": {
+        "0.45": 28,
+        "0.55": 13,
+        "0.65": 4
+      },
+      "threshold": 0.55,
+      "worker_peak_container_mib": 786.31,
+      "worker_prepare_with_ipc_s": 483.68641,
+      "worker_with_ipc_ms": {
+        "max": 124.6664,
+        "p50": 90.1472,
+        "p95": 113.2208
+      }
+    }
+  },
+  "files_verified": true,
+  "image": {
+    "bytes": 1447620253,
+    "image_id": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "platform": "linux/amd64",
+    "tag": "loop-whisperer:v1.1"
+  },
+  "image_mib": 1380.56,
+  "revisions": {
+    "base": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "small": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+  },
+  "scope": "Public starts. No dev scores. Check the host log separately for official verify and check."
+}

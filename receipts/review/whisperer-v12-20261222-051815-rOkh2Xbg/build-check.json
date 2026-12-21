@@ -1,0 +1,220 @@
+{
+  "command": [
+    "docker",
+    "build",
+    "--platform",
+    "linux/amd64",
+    "-f",
+    "docker/Dockerfile.algorithm",
+    "-t",
+    "loop-whisperer:v1.2-review-rokh2xbg",
+    "--network=host",
+    "--build-arg",
+    "HTTPS_PROXY",
+    "--build-arg",
+    "HTTP_PROXY",
+    "--build-arg",
+    "NO_PROXY",
+    "."
+  ],
+  "equivalent_config": true,
+  "equivalent_sources": true,
+  "files": {
+    ".dockerignore": "8ac4781a2312c92f8860c36ff31938705473b99c80468386f8201c261c45bdb4",
+    "README.md": "545f138723299ca1f90e665d15b5d1ed68144833a1138110f5fb48d33696ff63",
+    "algorithms/__init__.py": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+    "algorithms/base.py": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+    "algorithms/baselines/bm25.py": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+    "algorithms/baselines/dense_static.py": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+    "algorithms/baselines/no_retrieval.py": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+    "algorithms/baselines/random.py": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+    "algorithms/methods/example.py": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+    "algorithms/methods/shop_v11.py": "0eb66617232c6e9b1ae17832231856d86f47127f21a22939e1a8081854b40279",
+    "algorithms/methods/whisperer.py": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+    "algorithms/methods/whisperer_v11.py": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+    "algorithms/methods/whisperer_v12.py": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+    "algorithms/protocol.py": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+    "algorithms/service.py": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+    "docker/Dockerfile.algorithm": "5a6d8e62c51c46ecef8748bad128e9a06d04effb7431736aff5100f2d578c5a9",
+    "docker/requirements.algorithm.txt": "eb570cdfa91691a267c3b58d14ccdd71b15fd1b59c05d8f46837e3f98b38c927"
+  },
+  "identical_rootfs": true,
+  "original": {
+    "bge_hash_ok": true,
+    "checks": {
+      "files": {
+        "algorithms/__init__.py": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+        "algorithms/base.py": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+        "algorithms/baselines/bm25.py": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+        "algorithms/baselines/dense_static.py": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+        "algorithms/baselines/no_retrieval.py": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+        "algorithms/baselines/random.py": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+        "algorithms/methods/example.py": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+        "algorithms/methods/shop_v11.py": "0eb66617232c6e9b1ae17832231856d86f47127f21a22939e1a8081854b40279",
+        "algorithms/methods/whisperer.py": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+        "algorithms/methods/whisperer_v11.py": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+        "algorithms/methods/whisperer_v12.py": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+        "algorithms/protocol.py": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+        "algorithms/service.py": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861"
+      },
+      "instances": {
+        "alfworld": {
+          "mode": "hybrid",
+          "module": "algorithms.methods.whisperer_v12",
+          "threshold": 0.24
+        },
+        "hotpotqa": {
+          "mode": "hybrid",
+          "module": "algorithms.methods.whisperer_v12",
+          "threshold": 0.24
+        },
+        "webshop": {
+          "mode": "hybrid",
+          "module": "algorithms.methods.whisperer_v12",
+          "threshold": 0.55
+        }
+      }
+    },
+    "config": {
+      "ArgsEscaped": true,
+      "Cmd": [
+        "python",
+        "-m",
+        "algorithms.service"
+      ],
+      "Env": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "LANG=C.UTF-8",
+        "GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+        "PYTHON_VERSION=3.11.13",
+        "PYTHON_SHA256=8fb5f9fbc7609fa822cb31549884575db7fd9657cbffb89510b5d7975963a83a",
+        "PYTHONUNBUFFERED=1",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "HOME=/tmp",
+        "HF_HOME=/opt/models/huggingface",
+        "HF_HUB_OFFLINE=1",
+        "TOKENIZERS_PARALLELISM=false",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1"
+      ],
+      "User": "10002:10002",
+      "WorkingDir": "/app"
+    },
+    "image_bytes": 1447635129,
+    "image_id": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "platform": "linux/amd64",
+    "rootfs": [
+      "sha256:aca83606673032726b42f8e1396ceb979c32bfb26b602732baf699053e46b33e",
+      "sha256:b3a19b5ba9637c600bb37a67b0a30d8349ebc8f7602fc9c46376f7855a9b3c57",
+      "sha256:933d50692269a20734b5e6e54c70c009b27a46d8fdd90c8fbb8a7f3941c97e70",
+      "sha256:ac1568d6117bb1cf7d91e2d4dc47b3b1907c568e1b60b6825599cf5763b1a0a8",
+      "sha256:410d1e2c6da31a5e69e12f8b118fc7c1dae660381ebee303e5a69137ffb76e10",
+      "sha256:11f089cd6787c486a5f242ed2226aeb82873d97fc1dad7ee4179cb4f56d3a225",
+      "sha256:b21563d89aa9a21b6f214bd0c8483da1f3cc82c7bf062cb9a786e28bcd36344f",
+      "sha256:645e0eac4bc89b00e6c455b58cd59b039964f1b6bafca856384cca717591ef0c",
+      "sha256:b7865b848623c9e7e545c5aa3d9c84b8bbb3596e4f0d470eff602b04d38b5c8a",
+      "sha256:ef3b70100dfca29c2d4b170e64bb624093bf1406450014c49082083f39a0de8f",
+      "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    ],
+    "tag": "loop-whisperer:v1.2"
+  },
+  "rebuilt": {
+    "bge_hash_ok": true,
+    "checks": {
+      "files": {
+        "algorithms/__init__.py": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+        "algorithms/base.py": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+        "algorithms/baselines/bm25.py": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+        "algorithms/baselines/dense_static.py": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+        "algorithms/baselines/no_retrieval.py": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+        "algorithms/baselines/random.py": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+        "algorithms/methods/example.py": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+        "algorithms/methods/shop_v11.py": "0eb66617232c6e9b1ae17832231856d86f47127f21a22939e1a8081854b40279",
+        "algorithms/methods/whisperer.py": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+        "algorithms/methods/whisperer_v11.py": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+        "algorithms/methods/whisperer_v12.py": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+        "algorithms/protocol.py": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+        "algorithms/service.py": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861"
+      },
+      "instances": {
+        "alfworld": {
+          "mode": "hybrid",
+          "module": "algorithms.methods.whisperer_v12",
+          "threshold": 0.24
+        },
+        "hotpotqa": {
+          "mode": "hybrid",
+          "module": "algorithms.methods.whisperer_v12",
+          "threshold": 0.24
+        },
+        "webshop": {
+          "mode": "hybrid",
+          "module": "algorithms.methods.whisperer_v12",
+          "threshold": 0.55
+        }
+      }
+    },
+    "config": {
+      "ArgsEscaped": true,
+      "Cmd": [
+        "python",
+        "-m",
+        "algorithms.service"
+      ],
+      "Env": [
+        "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "LANG=C.UTF-8",
+        "GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D",
+        "PYTHON_VERSION=3.11.13",
+        "PYTHON_SHA256=8fb5f9fbc7609fa822cb31549884575db7fd9657cbffb89510b5d7975963a83a",
+        "PYTHONUNBUFFERED=1",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "HOME=/tmp",
+        "HF_HOME=/opt/models/huggingface",
+        "HF_HUB_OFFLINE=1",
+        "TOKENIZERS_PARALLELISM=false",
+        "OMP_NUM_THREADS=1",
+        "OPENBLAS_NUM_THREADS=1"
+      ],
+      "User": "10002:10002",
+      "WorkingDir": "/app"
+    },
+    "image_bytes": 1447635129,
+    "image_id": "sha256:dc7e4a8d7f0d8388bca331c46116aad453eb21a1211274b1faea1c4b15760196",
+    "platform": "linux/amd64",
+    "rootfs": [
+      "sha256:aca83606673032726b42f8e1396ceb979c32bfb26b602732baf699053e46b33e",
+      "sha256:b3a19b5ba9637c600bb37a67b0a30d8349ebc8f7602fc9c46376f7855a9b3c57",
+      "sha256:933d50692269a20734b5e6e54c70c009b27a46d8fdd90c8fbb8a7f3941c97e70",
+      "sha256:ac1568d6117bb1cf7d91e2d4dc47b3b1907c568e1b60b6825599cf5763b1a0a8",
+      "sha256:410d1e2c6da31a5e69e12f8b118fc7c1dae660381ebee303e5a69137ffb76e10",
+      "sha256:11f089cd6787c486a5f242ed2226aeb82873d97fc1dad7ee4179cb4f56d3a225",
+      "sha256:b21563d89aa9a21b6f214bd0c8483da1f3cc82c7bf062cb9a786e28bcd36344f",
+      "sha256:645e0eac4bc89b00e6c455b58cd59b039964f1b6bafca856384cca717591ef0c",
+      "sha256:b7865b848623c9e7e545c5aa3d9c84b8bbb3596e4f0d470eff602b04d38b5c8a",
+      "sha256:ef3b70100dfca29c2d4b170e64bb624093bf1406450014c49082083f39a0de8f",
+      "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    ],
+    "tag": "loop-whisperer:v1.2-review-rokh2xbg"
+  },
+  "recorded": [
+    "docker",
+    "build",
+    "--platform",
+    "linux/amd64",
+    "-f",
+    "docker/Dockerfile.algorithm",
+    "-t",
+    "loop-whisperer:v1.2",
+    "--network=host",
+    "--build-arg",
+    "HTTPS_PROXY",
+    "--build-arg",
+    "HTTP_PROXY",
+    "--build-arg",
+    "NO_PROXY",
+    "."
+  ],
+  "registry_push": false,
+  "verified": true
+}

@@ -1,0 +1,21 @@
+2026-12-20T13:48:25+08:00
+Filesystem         1B-blocks         Used    Available Use% Mounted on
+/dev/nvme0n1p3 1021431513088 183458836480 836582658048  18% /home/tobi
+               total        used        free      shared  buff/cache   available
+Mem:     16002269184  7977803776  3042095104   143925248  4945141760  8024465408
+Swap:     8589930496  3263209472  5326721024
+model name	: AMD Ryzen 5 8640HS w/ Radeon 760M Graphics
+03:00.0 VGA compatible controller [0300]: Advanced Micro Devices, Inc. [AMD/ATI] HawkPoint1 [Radeon 760M / 780M Graphics] [1002:1900] (rev ca)
+	DeviceName: Realtek
+	Subsystem: Hewlett-Packard Company Device [103c:8c69]
+	Kernel driver in use: amdgpu
+	Kernel modules: amdgpu
+vulkan-tools-1.4.363.0-1.fc45.x86_64
+mesa-vulkan-drivers-26.3.2-2.fc45.x86_64
+vulkan-loader-1.4.363.0-1.fc45.x86_64
+ls: cannot access '/dev/dri': No such file or directory
+
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+LOCAL-QUANTIZED-DIRECTIONAL  Free disk 836,582,658,048 bytes. Required 5,680,522,464 bytes.
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+Stopped. Command ['curl', '--disable', '--silent', '--show-error', '--fail', '--location', '--proto', '=https', '--proto-redir', '=https', '--proxy', 'http://127.0.0.1:7890', '--connect-timeout', '15', '--speed-limit', '1024', '--speed-time', '90', '--max-time', '60', '--max-filesize', '4096', 'https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/raw/99a1b2185534379e6e8b5ec869da25d3e7b3f73c/Qwen3.5-9B-Q4_K_M.gguf'] returned non-zero exit status 7.

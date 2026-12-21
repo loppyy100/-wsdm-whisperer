@@ -1,0 +1,63 @@
+domain,planning_request,blocked_in_original,previous_action,trigger,v13_text,v14_text,v13_tokens,v14_tokens,budget,retrieval_calls,retrieved_ids,hybrid_matches
+alfworld,1,False,,start,Find and take the bowl first. Then use the desklamp while holding it.,Find and take the bowl first. Then use the desklamp while holding it.,17,17,72,1,"[""json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-323/trial_T20190908_024036_061391""]",True
+alfworld,2,False,go to desk 1,subgoal,"Try ""take bowl 1 from desk 1"" if still listed. Check the result.","Try ""take bowl 1 from desk 1"" if still listed. Check the result.",19,19,72,1,"[""json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-323/trial_T20190908_024036_061391""]",True
+alfworld,3,False,take bowl 1 from desk 1,subgoal,"Keep bowl 1. Look for the desklamp. Try ""go to dresser 1"". Use the lamp when listed. Checking the object alone cannot turn it on.","Keep bowl 1. Look for the desklamp. Try ""go to dresser 1"". Use the lamp when listed. Checking the object alone cannot turn it on.",35,35,72,1,"[""json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-307/trial_T20190908_204915_583447""]",True
+alfworld,4,False,go to shelf 1,steady,,,0,0,72,0,[],True
+alfworld,5,False,go to desk 1,steady,,,0,0,72,0,[],True
+alfworld,6,False,examine bowl 1,steady,,,0,0,72,0,[],True
+alfworld,7,False,go to shelf 1,steady,,,0,0,72,0,[],True
+alfworld,8,False,go to desk 1,steady,,,0,0,72,0,[],True
+alfworld,9,False,examine bowl 1,loop-3,"Loop. Keep bowl 1. Look for the desklamp. Try ""go to shelf 2"". Use the lamp when listed. Checking the object alone cannot turn it on.","Loop. Keep bowl 1. Look for the desklamp. Try ""go to shelf 2"". Use the lamp when listed. Checking the object alone cannot turn it on.",37,37,72,0,[],True
+alfworld,10,False,go to shelf 1,steady,,,0,0,72,0,[],True
+alfworld,11,False,go to desk 1,steady,,,0,0,72,0,[],True
+alfworld,12,False,examine bowl 1,steady,,,0,0,72,0,[],True
+alfworld,13,False,go to shelf 1,steady,,,0,0,72,0,[],True
+alfworld,14,False,go to desk 1,steady,,,0,0,72,0,[],True
+alfworld,15,False,examine bowl 1,loop-3,"Loop. Keep bowl 1. Look for the desklamp. Try ""go to shelf 3"". Use the lamp when listed. Checking the object alone cannot turn it on.","Loop. Keep bowl 1. Look for the desklamp. Try ""go to shelf 3"". Use the lamp when listed. Checking the object alone cannot turn it on.",37,37,72,0,[],True
+alfworld,16,False,go to shelf 1,steady,,,0,0,72,0,[],True
+alfworld,17,False,go to desk 1,steady,,,0,0,72,0,[],True
+alfworld,18,False,examine bowl 1,steady,,,0,0,72,0,[],True
+alfworld,19,False,go to shelf 1,steady,,,0,0,72,0,[],True
+alfworld,20,False,go to desk 1,steady,,,0,0,72,0,[],True
+alfworld,21,False,examine bowl 1,loop-3,"Loop. Keep bowl 1. Try ""go to shelf 4"" to find the desklamp. Use the lamp when listed.","Loop. Keep bowl 1. Try ""go to shelf 4"" to find the desklamp. Use the lamp when listed.",28,28,48,0,[],True
+alfworld,22,False,go to shelf 1,steady,,,0,0,48,0,[],True
+alfworld,23,False,go to desk 1,steady,,,0,0,48,0,[],True
+alfworld,24,False,examine bowl 1,steady,,,0,0,48,0,[],True
+alfworld,25,False,go to shelf 1,steady,,,0,0,48,0,[],True
+alfworld,26,False,go to desk 1,steady,,,0,0,48,0,[],True
+alfworld,27,False,examine bowl 1,loop-3,"Loop. Keep bowl 1. Try ""go to shelf 5"" to find the desklamp. Use the lamp when listed.","Loop. Keep bowl 1. Try ""go to shelf 5"" to find the desklamp. Use the lamp when listed.",28,28,48,0,[],True
+alfworld,28,False,go to shelf 1,steady,,,0,0,48,0,[],True
+alfworld,29,False,go to desk 1,steady,,,0,0,48,0,[],True
+alfworld,30,False,examine bowl 1,steady,,,0,0,48,0,[],True
+alfworld,31,False,go to shelf 1,steady,,,0,0,48,0,[],True
+alfworld,32,False,go to desk 1,steady,,,0,0,48,0,[],True
+alfworld,33,False,examine bowl 1,loop-3,"Loop. Keep bowl 1. Try ""go to shelf 6"" to find the desklamp. Use the lamp when listed.","Loop. Keep bowl 1. Try ""go to shelf 6"" to find the desklamp. Use the lamp when listed.",28,28,48,0,[],True
+alfworld,34,False,go to shelf 1,steady,,,0,0,48,0,[],True
+alfworld,35,False,go to desk 1,steady,,,0,0,48,0,[],True
+alfworld,36,False,examine bowl 1,steady,,,0,0,48,0,[],True
+alfworld,37,False,go to shelf 1,steady,,,0,0,30,0,[],True
+alfworld,38,False,go to desk 1,steady,,,0,0,30,0,[],True
+alfworld,39,False,examine bowl 1,loop-3,"Loop. Find desklamp. Try ""go to bed 1"".","Loop. Find desklamp. Try ""go to bed 1"".",15,15,30,0,[],True
+alfworld,40,False,go to shelf 1,steady,,,0,0,30,0,[],True
+alfworld,41,False,go to desk 1,steady,,,0,0,30,0,[],True
+alfworld,42,False,examine bowl 1,steady,,,0,0,30,0,[],True
+alfworld,43,False,go to shelf 1,steady,,,0,0,30,0,[],True
+alfworld,44,False,go to desk 1,steady,,,0,0,30,0,[],True
+alfworld,45,False,examine bowl 1,loop-3,Loop. Keep bowl 1. Use the desklamp when listed.,Loop. Keep bowl 1. Use the desklamp when listed.,15,15,30,0,[],True
+alfworld,46,False,go to shelf 1,steady,,,0,0,30,0,[],True
+webshop,1,False,,start,,,0,0,72,1,[],True
+webshop,2,False,search[spa gift set dry skin not tested on animals under 60 dollars],subgoal,,,0,0,72,1,[],True
+webshop,3,False,click[b08c2mp6x7],checklist,,"Before buying, verify dry skin, cruelty-free. No options selected. $28 < $60.",0,22,72,0,[],True
+webshop,4,False,click[description],navigation,Only navigation. Use click[< prev] for product controls or click[back to search].,"STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",19,31,72,0,[],True
+webshop,5,False,click[features],repeat-invalid,,STOP. Do not repeat click[features]. Next use click[< prev].,0,16,72,0,[],True
+webshop,6,False,click[back to search],subgoal,,,0,0,72,1,[],True
+webshop,7,False,search[spa gift set dry skin cruelty free under 60 dollars],subgoal,,,0,0,72,1,[],True
+webshop,8,False,click[b07fndxm8l],checklist,,"Before buying, verify dry skin. No options selected. $35.99 < $60.",0,22,72,0,[],True
+webshop,9,False,click[description],navigation,Only navigation. Use click[< prev] for product controls or click[back to search].,"STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",19,31,72,0,[],True
+webshop,10,False,click[buy now],repeat-invalid,,STOP. Do not repeat click[buy now]. Next use click[< prev].,0,17,72,0,[],True
+webshop,11,True,click[buy now],repeat-invalid,,STOP. Do not repeat click[buy now]. Next use click[< prev].,0,17,48,0,[],True
+hotpotqa,1,False,,start,,,0,0,72,1,[],True
+hotpotqa,2,False,search[Báiki publication],subgoal,,,0,0,72,1,[],True
+hotpotqa,3,False,read[24f04908cfe83817f164a56c],subgoal,,,0,0,72,1,[],True
+hotpotqa,4,False,search[Sick publication],subgoal,,,0,0,72,1,[],True
+hotpotqa,5,False,read[6a9c2bca67c69a4a9f0d177e],phrase,"Compare both first. In finish, copy the full evidence phrase with modifiers and punctuation.","Finish with ONLY the shortest exact evidence phrase copied from the text, including hyphenated modifiers. No sentence, no explanation. Format: finish[<exact phrase>].",17,34,72,0,[],True

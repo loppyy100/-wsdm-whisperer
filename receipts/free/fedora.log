@@ -1,0 +1,37 @@
+2026-12-20T12:10:57+08:00
+docker-cli-29.10.1-1.fc45.x86_64
+moby-engine-29.10.1-1.fc45.x86_64
+docker-buildx-0.39.1-1.fc45.x86_64
+docker-compose-5.8.1-1.fc45.x86_64
+Client:
+ Version:           29.10.1
+ API version:       1.57
+ Go version:        go1.27.4-X:nodwarf5
+ Git commit:        1.fc45
+ Built:             Wed Nov 25 00:00:00 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+github.com/docker/buildx 0.39.1 1.fc45
+Docker Compose version 5.8.1
+ls: cannot access '/run/docker*': No such file or directory
+uid=1000(tobi) gid=1000(tobi) groups=1000(tobi),65534(nobody)
+Failed to connect to system scope bus via local transport: Operation not permitted (consider using --machine=<user>@.host --user to connect to bus of other user)
+ /
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+PermissionError(1, 'Operation not permitted')
+2026-12-20T12:11:28+08:00
+docker:x:967:
+-rw-r--r--. 1 nobody nobody 6 Dec 20 12:11 /run/docker.pid
+srw-rw----. 1 nobody nobody 0 Dec 20 12:11 /run/docker.sock
+ /
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+ERROR: permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+Packaging stopped. Command ['docker', 'build', '--platform', 'linux/amd64', '-f', 'docker/Dockerfile.algorithm', '-t', 'loop-whisperer:v1.1', '--network=host', '--build-arg', 'HTTPS_PROXY', '--build-arg', 'HTTP_PROXY', '--build-arg', 'NO_PROXY', '.'] returned non-zero exit status 1.
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+Free checks stopped. Command ['curl', '--disable', '--fail', '--show-error', '--silent', '--location', '--proto', '=https', '--proto-redir', '=https', '--connect-timeout', '10', '--max-time', '90', '--retry', '1', '--proxy', 'http://127.0.0.1:7890', 'https://huggingface.co/api/models/BAAI/bge-base-en-v1.5/revision/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a?blobs=true'] returned non-zero exit status 7.
+2026-12-20T12:14:57+08:00
+docker:x:967:tobi
+Docker version 29.10.1, build 1.fc45
+lrwxrwxrwx. 1 nobody nobody 38 Dec 20 12:11 /etc/systemd/system/multi-user.target.wants/docker.service -> /usr/lib/systemd/system/docker.service
+srw-rw----. 1 nobody nobody  0 Dec 20 12:11 /run/docker.sock

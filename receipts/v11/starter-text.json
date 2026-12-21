@@ -1,0 +1,188 @@
+{
+  "counts": {
+    "intentional_edit": 5,
+    "match": 24
+  },
+  "files": {
+    ".dockerignore": {
+      "local": "d6d15dc8fcde0b1e6d59d2d2ddbf5f00ba0207ed84e573cb8f8a9db7f3e715fc",
+      "original": "07945c93e517c880f17f333e731145a6735a08a66ec52b6e1f6f24633b21a299",
+      "reference": "07945c93e517c880f17f333e731145a6735a08a66ec52b6e1f6f24633b21a299",
+      "status": "intentional_edit"
+    },
+    ".gitignore": {
+      "local": "8559c7fcffdf1a628884981469dd576b05ae7216f85d26c71e329f9e6692e35a",
+      "original": "8559c7fcffdf1a628884981469dd576b05ae7216f85d26c71e329f9e6692e35a",
+      "reference": "8559c7fcffdf1a628884981469dd576b05ae7216f85d26c71e329f9e6692e35a",
+      "status": "match"
+    },
+    "README.md": {
+      "local": "0b061a0bf657553e38c0cbae8ece1db275b1cdfd56f373c033c8c4d79d960044",
+      "original": "2ddba28a88dd3bdc3c0a09e753ff6674e4f8c969f904b7c0a8ded0db12d6d191",
+      "reference": "2ddba28a88dd3bdc3c0a09e753ff6674e4f8c969f904b7c0a8ded0db12d6d191",
+      "status": "intentional_edit"
+    },
+    "algorithms/__init__.py": {
+      "local": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+      "original": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+      "reference": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+      "status": "match"
+    },
+    "algorithms/base.py": {
+      "local": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+      "original": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+      "reference": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+      "status": "match"
+    },
+    "algorithms/baselines/bm25.py": {
+      "local": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+      "original": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+      "reference": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+      "status": "match"
+    },
+    "algorithms/baselines/dense_static.py": {
+      "local": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+      "original": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+      "reference": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+      "status": "match"
+    },
+    "algorithms/baselines/no_retrieval.py": {
+      "local": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+      "original": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+      "reference": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+      "status": "match"
+    },
+    "algorithms/baselines/random.py": {
+      "local": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+      "original": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+      "reference": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+      "status": "match"
+    },
+    "algorithms/methods/example.py": {
+      "local": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+      "original": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+      "reference": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+      "status": "match"
+    },
+    "algorithms/protocol.py": {
+      "local": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+      "original": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+      "reference": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+      "status": "match"
+    },
+    "algorithms/service.py": {
+      "local": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+      "original": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+      "reference": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+      "status": "match"
+    },
+    "config.yaml": {
+      "local": "8e0d6a4546e8b09a049222136185602dfa76741694c2a90717e4f779b0621396",
+      "original": "0f1f284a0fa097b9dee3af9a22330a5be9849ec17cc534ffc3480b92fa5e49d9",
+      "reference": "0f1f284a0fa097b9dee3af9a22330a5be9849ec17cc534ffc3480b92fa5e49d9",
+      "status": "intentional_edit"
+    },
+    "docker/Dockerfile.algorithm": {
+      "local": "5a6d8e62c51c46ecef8748bad128e9a06d04effb7431736aff5100f2d578c5a9",
+      "original": "681288c9a7a7211c47bbc5932b796fe386cb6c295cd3b8a44b9dd21cd47bbb50",
+      "reference": "681288c9a7a7211c47bbc5932b796fe386cb6c295cd3b8a44b9dd21cd47bbb50",
+      "status": "intentional_edit"
+    },
+    "docker/Dockerfile.official": {
+      "local": "d390b8fe931a868d80b5663ce9fd0bf684f38eee4a632a85c9e0da1c11a81334",
+      "original": "d390b8fe931a868d80b5663ce9fd0bf684f38eee4a632a85c9e0da1c11a81334",
+      "reference": "d390b8fe931a868d80b5663ce9fd0bf684f38eee4a632a85c9e0da1c11a81334",
+      "status": "match"
+    },
+    "docker/compose.yaml": {
+      "local": "0816dd2b54a48ca3f6d56ec1990f2a9b9c7aa81921f522304aaf85fa67575719",
+      "original": "0816dd2b54a48ca3f6d56ec1990f2a9b9c7aa81921f522304aaf85fa67575719",
+      "reference": "0816dd2b54a48ca3f6d56ec1990f2a9b9c7aa81921f522304aaf85fa67575719",
+      "status": "match"
+    },
+    "docker/install_sources.py": {
+      "local": "dc6979dd08c0950245fbb922171c8b3acdc9e6d49e8b56c154d5442baed0c6ed",
+      "original": "dc6979dd08c0950245fbb922171c8b3acdc9e6d49e8b56c154d5442baed0c6ed",
+      "reference": "dc6979dd08c0950245fbb922171c8b3acdc9e6d49e8b56c154d5442baed0c6ed",
+      "status": "match"
+    },
+    "docker/launch.py": {
+      "local": "bb18e651ca41e8e6ad0147480e3a2c5f3c7075d392da92dd7edb4cd5a0e10af4",
+      "original": "bb18e651ca41e8e6ad0147480e3a2c5f3c7075d392da92dd7edb4cd5a0e10af4",
+      "reference": "bb18e651ca41e8e6ad0147480e3a2c5f3c7075d392da92dd7edb4cd5a0e10af4",
+      "status": "match"
+    },
+    "docker/requirements.algorithm.txt": {
+      "local": "eb570cdfa91691a267c3b58d14ccdd71b15fd1b59c05d8f46837e3f98b38c927",
+      "original": "e9fa55737abcd4a6e2c04727127c3210cbc35de6aedd2ba610e657525b705462",
+      "reference": "e9fa55737abcd4a6e2c04727127c3210cbc35de6aedd2ba610e657525b705462",
+      "status": "intentional_edit"
+    },
+    "docker/source-lock.json": {
+      "local": "4b2a84ed071d4404f953ed0e9f6ca653aaa4031dcd2730af7b279eef5c0a26f1",
+      "original": "4b2a84ed071d4404f953ed0e9f6ca653aaa4031dcd2730af7b279eef5c0a26f1",
+      "reference": "4b2a84ed071d4404f953ed0e9f6ca653aaa4031dcd2730af7b279eef5c0a26f1",
+      "status": "match"
+    },
+    "environments/__init__.py": {
+      "local": "6968cbb5ef500c56346901b97eef9d64a66c8693ddee5c5c64d9277ad4bc4d79",
+      "original": "6968cbb5ef500c56346901b97eef9d64a66c8693ddee5c5c64d9277ad4bc4d79",
+      "reference": "6968cbb5ef500c56346901b97eef9d64a66c8693ddee5c5c64d9277ad4bc4d79",
+      "status": "match"
+    },
+    "environments/agent.py": {
+      "local": "f9d79ad8a5718e900e80442f6daa86506249ac20cd8eadc40f6a117427cb328f",
+      "original": "f9d79ad8a5718e900e80442f6daa86506249ac20cd8eadc40f6a117427cb328f",
+      "reference": "f9d79ad8a5718e900e80442f6daa86506249ac20cd8eadc40f6a117427cb328f",
+      "status": "match"
+    },
+    "environments/alfworld.py": {
+      "local": "e5c651ab895829474aa97a23a9d031a766c00ebe679fc91c4290af21a16ab036",
+      "original": "e5c651ab895829474aa97a23a9d031a766c00ebe679fc91c4290af21a16ab036",
+      "reference": "e5c651ab895829474aa97a23a9d031a766c00ebe679fc91c4290af21a16ab036",
+      "status": "match"
+    },
+    "environments/algorithm_client.py": {
+      "local": "cbcc387767cc22c04b5addfbcfa1c9f2b4475f1ae68be60ef153b79d1e8fd155",
+      "original": "cbcc387767cc22c04b5addfbcfa1c9f2b4475f1ae68be60ef153b79d1e8fd155",
+      "reference": "cbcc387767cc22c04b5addfbcfa1c9f2b4475f1ae68be60ef153b79d1e8fd155",
+      "status": "match"
+    },
+    "environments/hotpotqa.py": {
+      "local": "6b35dabfae36b2205c6057b19bb7e1c3be24d90fefa27881da492cc384fa3e0b",
+      "original": "6b35dabfae36b2205c6057b19bb7e1c3be24d90fefa27881da492cc384fa3e0b",
+      "reference": "6b35dabfae36b2205c6057b19bb7e1c3be24d90fefa27881da492cc384fa3e0b",
+      "status": "match"
+    },
+    "environments/webshop.py": {
+      "local": "6975b7addf5ceb1e96960427cee8d074e363067905a7a7dae4d386e24caeb2e9",
+      "original": "6975b7addf5ceb1e96960427cee8d074e363067905a7a7dae4d386e24caeb2e9",
+      "reference": "6975b7addf5ceb1e96960427cee8d074e363067905a7a7dae4d386e24caeb2e9",
+      "status": "match"
+    },
+    "licenses/README.md": {
+      "local": "02d68daa0629eec136bd1d5b4d1ca9794b00ed47c63ad1a9b969d255d8e18785",
+      "original": "02d68daa0629eec136bd1d5b4d1ca9794b00ed47c63ad1a9b969d255d8e18785",
+      "reference": "02d68daa0629eec136bd1d5b4d1ca9794b00ed47c63ad1a9b969d255d8e18785",
+      "status": "match"
+    },
+    "requirements.txt": {
+      "local": "c864b614f08dea4521ca171322ab72e1f4dedba7d8126d7f081986cdc0b51385",
+      "original": "c864b614f08dea4521ca171322ab72e1f4dedba7d8126d7f081986cdc0b51385",
+      "reference": "c864b614f08dea4521ca171322ab72e1f4dedba7d8126d7f081986cdc0b51385",
+      "status": "match"
+    },
+    "run.py": {
+      "local": "decdfb8c317f239825719849817a09c2ab2cec3659910ad64adf1668a49f713f",
+      "original": "decdfb8c317f239825719849817a09c2ab2cec3659910ad64adf1668a49f713f",
+      "reference": "decdfb8c317f239825719849817a09c2ab2cec3659910ad64adf1668a49f713f",
+      "status": "match"
+    }
+  },
+  "reference": {
+    "caveat": "Web view lines reconstructed with LF. Not an independent Git object verification.",
+    "kind": "normalized_web_text",
+    "origin": "https://raw.githubusercontent.com/wsdm2027-cup/wsdm2027-cup.github.io/main/starter-kit/"
+  },
+  "starter_readme_preserved": true
+}

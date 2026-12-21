@@ -1,0 +1,348 @@
+"""Offline v1.3 planning regressions. Only public inputs and synthetic returns."""
+from copy import deepcopy
+from dataclasses import replace
+import json
+from pathlib import Path
+import re
+import unittest
+from unittest.mock import patch
+
+from algorithms import create_algorithm
+from algorithms.base import Guidance, PlanningInput
+from algorithms.methods import shop_v13 as shop, whisperer_v12 as v12, whisperer_v13 as v13
+
+
+METHOD = Path(__file__).resolve().parents[1] / "algorithms/methods/whisperer_v13.py"
+BACK = ("click[back to search]", "click[< prev]")
+MENU = BACK + ("click[description]", "click[features]", "click[reviews]", shop.BUY)
+GOAL = "I want a cream for dry skin that is cruelty free, under $40"
+QUESTION = "Of these two, Áster and Moon, what type of publication appears more frequently?"
+QA = PlanningInput("question", QUESTION, "Search first.", (), (), "hotpotqa")
+
+
+def model(start, *, matched=False):
+    alg = create_algorithm(METHOD, options={"mode": "bm25"}, domain=start.domain)
+    demo = dict(task_id="example", goal=start.goal if matched else "replace a broken wheel",
+                actions=["search[wheel]"], observations=["search", "results"])
+    alg.prepare([demo])
+    alg.reset(start, [demo])
+    return alg
+
+
+def step(s, action, observation=None, menu=None, **flags):
+    obs = s.observation if observation is None else observation
+    actions = s.available_actions if menu is None else menu
+    row = dict(before=s.observation, action=action, observation=obs,
+               available_actions=list(actions), valid=True)
+    row.update(flags)
+    return replace(s, observation=obs, available_actions=actions, history=(*s.history, row))
+
+
+def page(title="Cream", price="$32", goal=GOAL, options=()):
+    fields = ["Instruction:", goal, "Back to Search", "< Prev", *options, title,
+              "Price: " + price, "Description", "Features", "Reviews", "Buy Now"]
+    buttons = tuple(f"click[{p}]" for p in options if p not in {"color", "size", "scent"})
+    return PlanningInput("shop", goal, " [SEP] ".join(fields), MENU + buttons, (), "webshop")
+
+
+def inspect(s, text, control="description", menu=BACK, **flags):
+    body = f"Instruction: [SEP] {s.goal} [SEP] Back to Search [SEP] < Prev [SEP] {text}"
+    return step(s, f"click[{control}]", body, menu, search_available=False, **flags)
+
+
+def back(detail, original):
+    return step(detail, "click[< prev]", original.observation, original.available_actions)
+
+
+def read(s, name="Áster", doc_id="one", text="Áster is a weekly journal.", **flags):
+    obs = json.dumps(dict(title=name, id=doc_id, text=text), ensure_ascii=False)
+    return step(s, f"read[{doc_id}]", obs, **flags)
+
+
+def second(s, **flags):
+    return read(s, "Moon (periodical)", "two",
+                "Moon was a bilingual science-fiction magazine published monthly.", **flags)
+
+
+class LocalTests(unittest.TestCase):
+    def local(self, m, state, trigger):
+        before = deepcopy(state)
+        with patch.object(m.memory, "retrieve", side_effect=AssertionError("local retrieval")):
+            hint = m.get_guidance(state)
+            self.assertEqual(hint, m.get_guidance(deepcopy(state)))
+        self.assertEqual(state, before)
+        self.assertEqual(m.trigger, trigger)
+        self.assertEqual(len(m.history.rows), len(state.history))
+        self.assertFalse(hint.retrieved_ids)
+        self.assertEqual(bool(hint.text), trigger != "steady")
+        self.assertLessEqual(v12.token_bound(hint.text), v12.budget(state))
+        if state.domain == "webshop":
+            self.assertTrue(shop.safe(hint.text, state))
+            self.assertNotIn(shop.BUY, hint.text.casefold())
+        return hint.text
+
+
+class WebShopTests(LocalTests):
+    def test_warn_on_each_transition_and_stay_quiet_on_unchanged_menu(self):
+        for matched in (False, True):
+            s = page()
+            m = model(s, matched=matched)
+            detail = inspect(s, "Cruelty-free.")
+            text = self.local(m, detail, "navigation")
+            self.assertIn("product controls", text)
+            self.assertEqual(set(re.findall(r"click\[.*?\]", text)), set(BACK))
+            for action in ("click[features]", shop.BUY, shop.BUY, shop.BUY):
+                detail = step(detail, action, menu=BACK[::-1], error="unavailable")
+                self.local(m, detail, "steady")
+            returned = back(detail, s)
+            text = self.local(m, returned, "checklist")
+            self.assertIn("dry skin", text)
+            self.assertIn("$32 < $40", text)
+            self.assertIn("click[features]", text)
+            self.assertNotIn("cruelty", text)
+            self.local(m, inspect(returned, "New text.", "features"), "navigation")
+
+    def test_navigation_requires_product_detail_and_only_current_controls(self):
+        s = page()
+        for detail in (inspect(s, "Details", menu=()), inspect(s, "Details", valid=False),
+                       inspect(s, "Details", menu=BACK + ("click[reviews]",)),
+                       inspect(s, "Details", control="attributes"),
+                       step(s, "click[description]", "Details", BACK, search_available=True),
+                       step(s, "click[< prev]", "Results", BACK)):
+            self.assertIsNone(shop.event(detail, s.available_actions))
+        results = replace(s, available_actions=MENU[:-1])
+        self.assertIsNone(shop.event(inspect(results, "Details"), results.available_actions))
+        for controls in (("click[< Prev]",), ("click[back to search]",)):
+            note = self.local(model(s), inspect(s, "Details", menu=controls), "navigation")
+            self.assertIn(controls[0], note)
+        self.assertFalse(shop.safe("Try click[missing].", s))
+        self.assertFalse(shop.safe("Try search[cream].", s))
+
+    def test_inspection_required_and_no_checklist_at_first_product_or_after_exit(self):
+        s = page()
+        m = model(s)
+        self.assertEqual(m.get_guidance(s), Guidance())
+        detail = inspect(s, "Dry skin.")
+        for dest in (step(detail, BACK[0], "Search", (), search_available=True),
+                     step(detail, BACK[1], "Results", ("click[b123456789]",)),
+                     step(detail, BACK[1], "Done", MENU, done=True)):
+            self.assertEqual(m.get_guidance(dest), Guidance())
+
+    def test_evidence_scoped_to_current_item_excludes_instruction_and_reviews(self):
+        s = page()
+        m = model(s)
+        first = back(inspect(s, "Good for dry skin."), s)
+        self.assertIn("cruelty-free", self.local(m, first, "checklist"))
+        complete = back(inspect(first, "Never tested on animals.", "features"), s)
+        self.local(m, complete, "steady")
+        results = step(complete, BACK[1], "Results", ("click[b123456789]",))
+        other = step(results, "click[b123456789]", s.observation, s.available_actions)
+        read_only = back(inspect(other, "Cruelty-free."), other)
+        self.assertIn("dry skin", self.local(m, read_only, "checklist"))
+        review = back(inspect(read_only, "Great for dry skin.", "reviews"), other)
+        self.assertIn("dry skin", self.local(m, review, "checklist"))
+        self.local(m, complete, "steady")  # rewind
+        m.reset(s, [])
+        self.assertIn("cruelty-free", self.local(m, first, "checklist"))
+
+    def test_same_evidence_silent_until_price_or_description_changes(self):
+        s = page()
+        first = back(inspect(s, "Cruelty-free."), s)
+        same = back(inspect(first, "Cruelty-free."), s)
+        m = model(s)
+        self.local(m, same, "steady")  # all intermediate RPCs skipped
+        again = back(inspect(same, "Cruelty-free."), page(price="$41"))
+        self.assertIn("$41", self.local(m, again, "checklist"))
+        changed = back(inspect(same, "For dry skin."), s)
+        self.assertIn("cruelty-free", self.local(m, changed, "checklist"))
+        self.local(m, back(inspect(changed, "Not tested on animals. For dry skin."), s), "steady")
+
+    def test_conflicting_or_negated_evidence_and_unverified_purchase(self):
+        s = page("Cruelty-free cream for dry skin")
+        m = model(s, matched=True)
+        for body in ("Not for dry skin.", "Not suitable for dry skin.", "Avoid dry skin."):
+            self.assertIn("dry skin", self.local(m, back(inspect(s, body), s), "checklist"))
+        conflicts = back(inspect(s, "Tested on animals."), s)
+        self.assertIn("cruelty-free", self.local(m, conflicts, "checklist"))
+        blocked = page("Not cotton hat", goal="cotton hat under $40")
+        self.assertIn("cotton", self.local(model(blocked), back(inspect(blocked, ""), blocked), "checklist"))
+        excluded = page("Hat", goal="hat without wool under $40")
+        self.assertIn("no wool", self.local(model(excluded), back(inspect(excluded, "Wool."), excluded),
+                                            "checklist"))
+        self.local(model(excluded), back(inspect(excluded, "Wool-free."), excluded), "steady")
+
+    def test_options_require_confirmed_exact_clicks_and_can_change_on_identical_pages(self):
+        s = page("Blue cotton hat size 8.5", goal="blue cotton hat size 8.5 under $40",
+                 options=("color", "blue", "red", "size", "8", "8.5"))
+        m = model(s, matched=True)
+        unselected = back(inspect(s, "Blue. Size 8.5."), s)
+        hint = self.local(m, unselected, "checklist")
+        for word in ("color", "size", "$32 < $40"):
+            self.assertIn(word, hint)
+        blue = step(unselected, "click[blue]")
+        self.assertIn("click[8.5]", self.local(m, blue, "checklist"))
+        self.local(m, step(blue, "click[blue]"), "steady")
+        wrong = step(blue, "click[8]")
+        self.assertIn("size", self.local(m, wrong, "checklist"))
+        right = step(wrong, "click[8.5]")
+        self.local(m, right, "steady")
+        self.assertIn("click[blue]", self.local(m, step(right, "click[red]"), "checklist"))
+        failed = step(blue, "click[8.5]", valid=False)
+        self.assertIn("size", self.local(m, back(inspect(failed, "size 8.5"), s), "checklist"))
+
+    def test_variant_change_drops_stale_details_and_no_unlisted_suggestion(self):
+        s = page("Cream", goal="cream for dry skin, mint scent under $40",
+                 options=("scent", "mint", "rose"))
+        m = model(s)
+        inspected = back(inspect(s, "For dry skin."), s)
+        self.assertIn("scent", self.local(m, inspected, "checklist"))
+        mint = step(inspected, "click[mint]")
+        self.assertIn("dry skin", self.local(m, mint, "checklist"))
+        complete = back(inspect(mint, "For dry skin."), s)
+        self.local(m, complete, "steady")
+        no_control = replace(s, available_actions=BACK + ("click[description]", shop.BUY))
+        hint = self.local(m, back(inspect(complete, "Not for dry skin."), no_control), "checklist")
+        self.assertNotIn("click[", hint)
+
+    def test_decimal_price_bounds_range_and_unknown(self):
+        for price, op, issue in (("$39.99", "under", False), ("$40", "under", True),
+                                 ("$40", "at most", False), ("$31 to $42", "below", True),
+                                 ("$29.99 to $39.99", "below", False), ("N.A.", "below", True),
+                                 ("$20 to $15", "under", True), ("$40.01", "at most", True)):
+            with self.subTest(price=price, op=op):
+                s = page("Hat", price, f"hat {op} $40")
+                text = self.local(model(s), back(inspect(s, "Hat."), s), "checklist" if issue else "steady")
+                if issue:
+                    self.assertIn("price", text.casefold())
+                    self.assertIn("<= $40" if op == "at most" else "< $40", text)
+                    self.assertIn("unclear" if price == "N.A." else price.split()[0], text)
+
+    def test_missing_price_and_simultaneous_unresolved_constraints(self):
+        s = page("Hat", "$50", "blue cotton hat under $40", ("color", "red", "blue"))
+        m = model(s)
+        hint = self.local(m, step(s, "click[red]"), "checklist")
+        for requirement in ("$50", "< $40", "cotton", "color"):
+            self.assertIn(requirement, hint)
+        unknown = replace(s, observation=s.observation.replace("Price:", "Unavailable:"))
+        hint = self.local(m, step(s, "click[blue]", unknown.observation), "checklist")
+        self.assertIn("Price unclear", hint)
+        self.assertIn("< $40", hint)
+
+    def test_listing_change_clears_explicit_selections_even_with_identical_title(self):
+        s = page("Hat", "$35", "blue hat under $40", ("color", "red", "blue"))
+        m = model(s)
+        chosen = step(s, "click[blue]")
+        self.local(m, chosen, "steady")
+        results = step(chosen, BACK[1], "Results", ("click[b123456789]",))
+        other = step(results, "click[b123456789]", s.observation, s.available_actions)
+        hint = self.local(m, back(inspect(other, "Blue."), other), "checklist")
+        self.assertIn("click[blue]", hint)
+
+    def test_tight_budget_preserves_complete_controls_and_requirements(self):
+        s = page("Cruelty-free cream")
+        detail = inspect(s, "x" * 33000)
+        m = model(s)
+        self.assertEqual(v12.budget(detail), 30)
+        self.assertIn(BACK[1], self.local(m, detail, "navigation"))
+        self.assertIn("dry skin", self.local(m, back(detail, s), "checklist"))
+
+
+class HotpotTests(LocalTests):
+    def test_compare_first_once_after_two_read_subjects_no_answer_insertion(self):
+        for matched in (False, True):
+            m = model(QA, matched=matched)
+            one = read(QA)
+            query = step(one, "search[Moon]", '[{"title":"Moon","snippet":"a fancy weekly"}]')
+            both = second(query)
+            self.assertFalse(v13.phrase_event(query))
+            text = self.local(m, both, "phrase")
+            self.assertLess(text.index("Compare"), text.index("finish"))
+            for word in ("full", "evidence", "modifiers", "punctuation"):
+                self.assertIn(word, text)
+            self.assertNotRegex(text, r"finish\[|Moon|Áster|science-fiction")
+            self.assertEqual(v13._article(both.history[-1], QUESTION.casefold())[-1],
+                             "bilingual science-fiction magazine")
+            self.assertFalse(v13.phrase_event(second(both)))
+            self.assertFalse(v13.phrase_event(step(both, "search[Áster]", "[]")))
+            self.assertEqual(m.get_guidance(step(both, "finish[example]", "Done", done=True)), Guidance())
+            self.local(m, read(second(QA)), "phrase")  # rewind and reverse read order
+            m.reset(QA, [])
+            self.local(m, both, "phrase")
+
+    def test_no_snippet_invalid_duplicate_unrelated_or_incomplete_evidence(self):
+        one = read(QA)
+        for state in (one, read(one), read(one, doc_id="other"), second(read(QA, doc_id="two")),
+                      second(read(QA, name="Áster City")), second(read(QA, valid=False)),
+                      second(one, error="missing"), second(read(QA, text="No details.")),
+                      second(read(QA, text="Áster is a magazine.")),
+                      second(step(QA, "read[one]", "not JSON")),
+                      second(step(QA, "read[one]", '{"id":"one","title":"Áster","snippet":"weekly"}')),
+                      second(step(QA, "read[wrong]", one.observation)),
+                      second(step(QA, "search[Áster]", one.observation))):
+            self.assertFalse(v13.phrase_event(state), state)
+
+    def test_narrow_question_and_phrase_requirements(self):
+        for goal in ("Which sold more copies, Áster or Moon?", "What type of publication is Áster?",
+                     "What type of article about Moon appeared in Áster?",
+                     "Are Áster and Moon both types of journal?"):
+            self.assertFalse(v13.phrase_event(second(read(replace(QA, goal=goal)))))
+        s = replace(QA, goal="Which kind of publication was created earlier, Áster or Moon?")
+        plain = read(s, text="Áster is a journal founded in 1921.")
+        self.assertFalse(v13.phrase_event(read(plain, "Moon", "two", "Moon was a magazine published in 1910.")))
+        self.assertTrue(v13.phrase_event(read(plain, "Moon", "two", "Moon was a French-language magazine.")))
+        self.assertTrue(v13.phrase_event(second(read(QA, text="Áster appears monthly."))))
+        self.assertFalse(v13.phrase_event(second(read(QA, text="Other was a weekly newspaper."))))
+
+    def test_compare_non_overlapping_subjects_and_keep_source_spelling(self):
+        s = replace(QA, goal="Which kind of journal appeared first, Blue River or Moon?")
+        first = read(s, "Blue River", "one", "Blue River is a French-English, mid-century journal.")
+        self.assertFalse(v13.phrase_event(read(first, "River", "two", "River is a journal.")))
+        self.assertEqual(v13._article(first.history[-1], s.goal.casefold())[-1],
+                         "French-English, mid-century journal")
+        self.assertTrue(v13.phrase_event(second(first)))
+
+    def test_short_hints_and_task_boundary(self):
+        for length, limit in ((16000, 48), (32000, 30)):
+            s = second(read(replace(QA, observation="x" * length)))
+            self.assertEqual(v12.budget(s), limit)
+            self.assertIn("phrase", self.local(model(QA), s, "phrase"))
+        with self.assertRaises(ValueError):
+            model(QA).get_guidance(replace(second(read(QA)), task_id="different"))
+
+
+class PreservationTests(unittest.TestCase):
+    def test_factory_delegates_alfworld_and_retains_default_modes_and_gates(self):
+        for domain, gate in (("alfworld", .24), ("webshop", .55), ("hotpotqa", .24)):
+            alg = create_algorithm(METHOD, domain=domain)
+            self.assertEqual((alg.threshold, alg.mode), (gate, "hybrid"))
+            if domain == "alfworld":
+                self.assertIs(type(alg), v12.Whisperer)
+
+    def test_nonlocal_states_keep_v12_retrieval_and_self_exclusion(self):
+        for s in (QA, replace(page(), observation="WebShop [SEP] Search", available_actions=())):
+            for matched in (False, True):
+                m = model(s, matched=matched)
+                note = m.get_guidance(s)
+                self.assertEqual(note.retrieved_ids, ("example",) if matched else ())
+                other = replace(s, task_id="example")
+                m.reset(other, [])
+                self.assertEqual(m.get_guidance(other), Guidance())
+
+    def test_recorded_planning_regressions_when_available(self):
+        from tools import replay_v13 as replay
+        if not (replay.ROOT / "receipts/v12/replay.json").is_file():
+            self.skipTest("Local diagnostic traces unavailable")
+        alf = replay.replay("alfworld")
+        self.assertEqual(len(alf["calls"]), 46)
+        self.assertEqual([c["call"] for c in alf["calls"] if c["trigger"] == "loop-3"],
+                         [9, 15, 21, 27, 33, 39, 45])
+        shop_run = replay.replay("webshop")
+        self.assertEqual(shop_run["bm25"]["eligible"], 0)
+        self.assertEqual(shop_run["nonempty"], [4, 9, 11])
+        self.assertIn("$30 < $60", shop_run["calls"][-1]["text"])
+        self.assertIn("dry skin", shop_run["calls"][-1]["text"])
+        qa = replay.replay("hotpotqa")
+        self.assertEqual(qa["nonempty"], [5])
+        self.assertIn("modifiers and punctuation", qa["calls"][-1]["text"])
+        for d in (alf, shop_run, qa):
+            self.assertTrue(all(c["matches_prior_v12"] for c in d["calls"]))

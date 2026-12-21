@@ -1,0 +1,125 @@
+{
+  "scope": "Proposed wording on fixed WebShop states. Manual examples, no agent execution.",
+  "tokenizer": "llama-tokenize",
+  "gguf": "Qwen3.5-9B-Q4_K_M.gguf",
+  "qwen_generation_calls": 0,
+  "examples": [
+    {
+      "call": 3,
+      "example": "Under $60. Check dry skin and cruelty-free before buying.",
+      "menu_checked_commands": [],
+      "qwen_tokens": 14,
+      "bound": 43,
+      "limit": 72,
+      "shorter_budget_example": false
+    },
+    {
+      "call": 4,
+      "example": "Only click[< prev] or click[back to search]. Return to check features.",
+      "menu_checked_commands": [
+        "click[< prev]",
+        "click[back to search]"
+      ],
+      "qwen_tokens": 18,
+      "bound": 61,
+      "limit": 72,
+      "shorter_budget_example": false
+    },
+    {
+      "call": 5,
+      "example": "That control is absent. Try click[< prev].",
+      "menu_checked_commands": [
+        "click[< prev]"
+      ],
+      "qwen_tokens": 11,
+      "bound": 37,
+      "limit": 72,
+      "shorter_budget_example": false
+    },
+    {
+      "call": 8,
+      "example": "Under $60. Cruelty-free stated. Verify dry skin before buying.",
+      "menu_checked_commands": [],
+      "qwen_tokens": 17,
+      "bound": 56,
+      "limit": 72,
+      "shorter_budget_example": false
+    },
+    {
+      "call": 9,
+      "example": "Dry skin unverified. Use click[< prev] before more checks.",
+      "menu_checked_commands": [
+        "click[< prev]"
+      ],
+      "qwen_tokens": 15,
+      "bound": 49,
+      "limit": 72,
+      "shorter_budget_example": false
+    },
+    {
+      "call": 10,
+      "example": "Use click[< prev] to return. Dry skin still unverified.",
+      "menu_checked_commands": [
+        "click[< prev]"
+      ],
+      "qwen_tokens": 15,
+      "bound": 42,
+      "limit": 72,
+      "shorter_budget_example": false
+    },
+    {
+      "call": 11,
+      "example": "$30 under $60. Cruelty-free stated. Dry skin unclear. Try click[features].",
+      "menu_checked_commands": [
+        "click[features]"
+      ],
+      "qwen_tokens": 23,
+      "bound": 66,
+      "limit": 72,
+      "shorter_budget_example": false
+    },
+    {
+      "call": 4,
+      "example": "Only click[< prev] or click[back to search].",
+      "menu_checked_commands": [
+        "click[< prev]",
+        "click[back to search]"
+      ],
+      "qwen_tokens": 13,
+      "bound": 42,
+      "limit": 48,
+      "shorter_budget_example": true
+    },
+    {
+      "call": 9,
+      "example": "Try click[< prev].",
+      "menu_checked_commands": [
+        "click[< prev]"
+      ],
+      "qwen_tokens": 6,
+      "bound": 18,
+      "limit": 30,
+      "shorter_budget_example": true
+    },
+    {
+      "call": 11,
+      "example": "Hold off. Check dry skin with click[features].",
+      "menu_checked_commands": [
+        "click[features]"
+      ],
+      "qwen_tokens": 11,
+      "bound": 37,
+      "limit": 48,
+      "shorter_budget_example": true
+    },
+    {
+      "call": 11,
+      "example": "Hold off. Verify dry skin.",
+      "menu_checked_commands": [],
+      "qwen_tokens": 7,
+      "bound": 26,
+      "limit": 30,
+      "shorter_budget_example": true
+    }
+  ]
+}

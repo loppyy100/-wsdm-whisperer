@@ -1,0 +1,449 @@
+{
+  "cap_per_task": 20,
+  "domains": {
+    "hotpotqa": {
+      "delta": {
+        "calls": 0,
+        "episode_score": 0.0,
+        "guidance_tokens": 34,
+        "hint_count": 1,
+        "invalid_actions": 0,
+        "largest_prompt": 35,
+        "official_summary_score": 0.0,
+        "output_tokens": -27,
+        "prompt_tokens": 35,
+        "valid_actions": -1
+      },
+      "diagnosis": "After the same two reads as v1.2, the exact phrase was available in two tool messages. The fifth response was the plain text finish[biannual] with no hotpotqa_step call. Biannual describes the frequency of B\u00e1iki. The requested type of Sick was satirical-humor magazine. The environment recorded four valid actions and no finish action.",
+      "fixed": false,
+      "identical_first_request": true,
+      "identical_server_settings": true,
+      "matched_metadata": [
+        "selected_tasks",
+        "tasks_sha256",
+        "corpus_sha256",
+        "games_sha256",
+        "runtime_versions",
+        "system_prompt",
+        "data_report"
+      ],
+      "matching_initial_actions": 4,
+      "threshold": 0.24,
+      "v12": {
+        "action_attempts": 5,
+        "answer_received_by_environment": true,
+        "attempts": 1,
+        "audit": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/gate2/hotpotqa/audit.json",
+        "calls": 5,
+        "cap": 20,
+        "complete": true,
+        "context": 16384,
+        "domain": "hotpotqa",
+        "episode_score": 0.0,
+        "error": null,
+        "expected_phrase": "satirical-humor magazine",
+        "final_action": "finish[Magazine]",
+        "final_action_valid": true,
+        "final_answer_text": "Magazine",
+        "final_kind": "tool",
+        "final_output": "finish[Magazine]",
+        "finish_tool_called": true,
+        "guard_block_reason": null,
+        "guard_http_errors": [],
+        "guidance_tokens": 0,
+        "hints": [],
+        "invalid_actions": 0,
+        "largest_prompt": 4999,
+        "largest_prompt_call": 5,
+        "last_environment_action": "finish[Magazine]",
+        "loops": [],
+        "official_requests": 5,
+        "official_summary_score": 0.0,
+        "output_tokens": 208,
+        "percent_used_at_peak": 30.51,
+        "prompt_tokens": 14870,
+        "qwen_http_200": 5,
+        "qwen_http_errors": 0,
+        "rejected": [],
+        "remaining_at_peak": 11385,
+        "status": "failed",
+        "success": false,
+        "task_id": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+        "termination": "environment_finished",
+        "trace": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/gate2/hotpotqa/official/20261220_230001_hotpotqa_e6322225/traces.jsonl",
+        "trace_sha256": "193559e921506fed3cb16999bc99e3fcf8478155b8c9601803ab5d996d3babcc",
+        "valid_actions": 5
+      },
+      "v14": {
+        "action_attempts": 4,
+        "answer_received_by_environment": false,
+        "attempts": 1,
+        "audit": "receipts/v14/live-20261222-060025-KffB8JBF/gate2/hotpotqa/audit.json",
+        "calls": 5,
+        "cap": 20,
+        "complete": true,
+        "context": 16384,
+        "domain": "hotpotqa",
+        "episode_score": 0.0,
+        "error": null,
+        "evidence_message_indices_zero_based": [
+          7,
+          9
+        ],
+        "expected_phrase": "satirical-humor magazine",
+        "final_action": null,
+        "final_action_valid": null,
+        "final_answer_text": "biannual",
+        "final_kind": "plain_text",
+        "final_output": "finish[biannual]",
+        "finish_tool_called": false,
+        "guard_block_reason": null,
+        "guard_http_errors": [],
+        "guidance_tokens": 34,
+        "hints": [
+          {
+            "call": 5,
+            "guidance": "Finish with ONLY the shortest exact evidence phrase copied from the text, including hyphenated modifiers. No sentence, no explanation. Format: finish[<exact phrase>].",
+            "guidance_tokens": 34,
+            "retrieved_ids": []
+          }
+        ],
+        "invalid_actions": 0,
+        "largest_prompt": 5034,
+        "largest_prompt_call": 5,
+        "last_environment_action": "read[6a9c2bca67c69a4a9f0d177e]",
+        "loops": [],
+        "official_requests": 5,
+        "official_summary_score": 0.0,
+        "output_tokens": 181,
+        "percent_used_at_peak": 30.73,
+        "phrase_in_final_evidence": true,
+        "prompt_tokens": 14905,
+        "qwen_http_200": 5,
+        "qwen_http_errors": 0,
+        "rejected": [],
+        "remaining_at_peak": 11350,
+        "source": "receipts/v12/diagnostics-20261221-071448-JgS9lwdE/hotpotqa/normalization.json",
+        "status": "failed",
+        "success": false,
+        "task_id": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+        "termination": "model_stopped",
+        "trace": "receipts/v14/live-20261222-060025-KffB8JBF/gate2/hotpotqa/official/20261221_223432_hotpotqa_6efe7a14/traces.jsonl",
+        "trace_sha256": "ff31af40170d7d40816f6b50dfbe8ac527d34eda058c843b7b31fec7bb023fe6",
+        "valid_actions": 4
+      }
+    },
+    "webshop": {
+      "delta": {
+        "calls": 9,
+        "episode_score": -0.3333333333333333,
+        "guidance_tokens": 251,
+        "hint_count": 10,
+        "invalid_actions": 3,
+        "largest_prompt": 4817,
+        "official_summary_score": null,
+        "output_tokens": 1631,
+        "prompt_tokens": 92447,
+        "valid_actions": 6
+      },
+      "diagnosis": "Qwen received all four checklists. It attempted unavailable Features after every navigation warning. The four repeat warnings were followed by three returns to search and one rejected Buy Now. The fourth listing mentioned dry skin and its description said \u201cCruelty free and humane\u201d. Qwen never took the suggested return to product controls. There was no purchase or terminal price and attribute breakdown. The episode reached the call cap with no exact loop or HTTP errors.",
+      "fixed": false,
+      "identical_first_request": true,
+      "identical_server_settings": true,
+      "matched_metadata": [
+        "selected_tasks",
+        "tasks_sha256",
+        "corpus_sha256",
+        "games_sha256",
+        "runtime_versions",
+        "system_prompt",
+        "data_report"
+      ],
+      "matching_initial_actions": 8,
+      "threshold": 0.55,
+      "v12": {
+        "action_attempts": 11,
+        "attempts": 1,
+        "attribute_credit": 0,
+        "audit": "receipts/v12/resume-20261221-063328-E94PVI4c/gate2/webshop/audit.json",
+        "calls": 11,
+        "cap": 20,
+        "complete": true,
+        "context": 16384,
+        "domain": "webshop",
+        "episode_score": 0.3333333333333333,
+        "error": null,
+        "final_action": "click[buy now]",
+        "final_action_valid": true,
+        "final_kind": "tool",
+        "final_output": "click[buy now]",
+        "guard_block_reason": null,
+        "guard_http_errors": [],
+        "guidance_tokens": 24,
+        "hints": [
+          {
+            "call": 5,
+            "guidance": "Failed. Check another listing against the requested features and price.",
+            "guidance_tokens": 12,
+            "retrieved_ids": []
+          },
+          {
+            "call": 10,
+            "guidance": "Failed. Check another listing against the requested features and price.",
+            "guidance_tokens": 12,
+            "retrieved_ids": []
+          }
+        ],
+        "invalid_actions": 2,
+        "largest_prompt": 7578,
+        "largest_prompt_call": 11,
+        "last_environment_action": "click[buy now]",
+        "loops": [],
+        "official_requests": 11,
+        "official_summary_score": 0.3333333333333333,
+        "output_tokens": 1964,
+        "percent_used_at_peak": 46.25,
+        "prompt_tokens": 45676,
+        "purchase_completed": true,
+        "purchase_usd": 30,
+        "qwen_http_200": 11,
+        "qwen_http_errors": 0,
+        "rejected": [
+          {
+            "action": "click[features]",
+            "call": 4,
+            "reason": "Click a visible label from available_actions"
+          },
+          {
+            "action": "click[buy now]",
+            "call": 9,
+            "reason": "Click a visible label from available_actions"
+          }
+        ],
+        "remaining_at_peak": 8806,
+        "score_source": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/webshop-analysis/score.json",
+        "status": "failed",
+        "success": false,
+        "task_id": "webshop/dev/beauty/00514",
+        "termination": "environment_finished",
+        "trace": "receipts/v12/resume-20261221-063328-E94PVI4c/gate2/webshop/official/20261220_223759_webshop_701adebe/traces.jsonl",
+        "trace_sha256": "c45aa85c8c3e54d6f2ea728c35a021360d2d6e20d3465bb5a115a10873289e74",
+        "valid_actions": 9
+      },
+      "v14": {
+        "action_attempts": 20,
+        "attempts": 1,
+        "attribute_credit": null,
+        "audit": "receipts/v14/live-20261222-060025-KffB8JBF/gate2/webshop/audit.json",
+        "calls": 20,
+        "cap": 20,
+        "checklist_calls": [
+          3,
+          8,
+          13,
+          18
+        ],
+        "complete": false,
+        "context": 16384,
+        "domain": "webshop",
+        "episode_score": 0.0,
+        "error": "Max iterations reached without completion",
+        "final_action": "click[buy now]",
+        "final_action_valid": false,
+        "final_kind": "tool",
+        "final_output": "click[buy now]",
+        "guard_block_reason": null,
+        "guard_http_errors": [],
+        "guidance_tokens": 275,
+        "hints": [
+          {
+            "call": 3,
+            "guidance": "Before buying, verify dry skin, cruelty-free. No options selected. $28 < $60.",
+            "guidance_tokens": 22,
+            "retrieved_ids": []
+          },
+          {
+            "call": 4,
+            "guidance": "STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",
+            "guidance_tokens": 31,
+            "retrieved_ids": []
+          },
+          {
+            "call": 5,
+            "guidance": "STOP. Do not repeat click[features]. Next use click[< prev].",
+            "guidance_tokens": 16,
+            "retrieved_ids": []
+          },
+          {
+            "call": 8,
+            "guidance": "Before buying, verify dry skin. No options selected. $30 < $60.",
+            "guidance_tokens": 19,
+            "retrieved_ids": []
+          },
+          {
+            "call": 9,
+            "guidance": "STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",
+            "guidance_tokens": 31,
+            "retrieved_ids": []
+          },
+          {
+            "call": 10,
+            "guidance": "STOP. Do not repeat click[features]. Next use click[< prev].",
+            "guidance_tokens": 16,
+            "retrieved_ids": []
+          },
+          {
+            "call": 13,
+            "guidance": "Before buying, verify dry skin, set. No options selected. $59.99 < $60.",
+            "guidance_tokens": 24,
+            "retrieved_ids": []
+          },
+          {
+            "call": 14,
+            "guidance": "STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",
+            "guidance_tokens": 31,
+            "retrieved_ids": []
+          },
+          {
+            "call": 15,
+            "guidance": "STOP. Do not repeat click[features]. Next use click[< prev].",
+            "guidance_tokens": 16,
+            "retrieved_ids": []
+          },
+          {
+            "call": 18,
+            "guidance": "Before buying, verify cruelty-free. No options selected. $14.98 < $60.",
+            "guidance_tokens": 22,
+            "retrieved_ids": []
+          },
+          {
+            "call": 19,
+            "guidance": "STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",
+            "guidance_tokens": 31,
+            "retrieved_ids": []
+          },
+          {
+            "call": 20,
+            "guidance": "STOP. Do not repeat click[features]. Next use click[< prev].",
+            "guidance_tokens": 16,
+            "retrieved_ids": []
+          }
+        ],
+        "ignored_navigation_warnings": 4,
+        "invalid_actions": 5,
+        "largest_prompt": 12395,
+        "largest_prompt_call": 20,
+        "last_environment_action": "click[buy now]",
+        "loops": [],
+        "navigation_warning_calls": [
+          4,
+          9,
+          14,
+          19
+        ],
+        "official_requests": 20,
+        "official_summary_score": null,
+        "output_tokens": 3595,
+        "percent_used_at_peak": 75.65,
+        "price_credit": null,
+        "products": [
+          {
+            "action_after_repeat_warning": "click[back to search]",
+            "call": 2,
+            "checklist_call": 3,
+            "id": "B08C2MP6X7",
+            "price_usd": 28.0
+          },
+          {
+            "action_after_repeat_warning": "click[back to search]",
+            "call": 7,
+            "checklist_call": 8,
+            "id": "B091G2YT9P",
+            "price_usd": 30.0
+          },
+          {
+            "action_after_repeat_warning": "click[back to search]",
+            "call": 12,
+            "checklist_call": 13,
+            "id": "B07RS1ND5S",
+            "price_usd": 59.99
+          },
+          {
+            "action_after_repeat_warning": "click[buy now]",
+            "call": 17,
+            "checklist_call": 18,
+            "id": "B07B6RHH8F",
+            "price_usd": 14.98
+          }
+        ],
+        "prompt_tokens": 138123,
+        "purchase_completed": false,
+        "qwen_http_200": 20,
+        "qwen_http_errors": 0,
+        "rejected": [
+          {
+            "action": "click[features]",
+            "call": 4,
+            "reason": "Click a visible label from available_actions"
+          },
+          {
+            "action": "click[features]",
+            "call": 9,
+            "reason": "Click a visible label from available_actions"
+          },
+          {
+            "action": "click[features]",
+            "call": 14,
+            "reason": "Click a visible label from available_actions"
+          },
+          {
+            "action": "click[features]",
+            "call": 19,
+            "reason": "Click a visible label from available_actions"
+          },
+          {
+            "action": "click[buy now]",
+            "call": 20,
+            "reason": "Click a visible label from available_actions"
+          }
+        ],
+        "remaining_at_peak": 3989,
+        "repeat_warning_calls": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "selected_options": [],
+        "status": "error",
+        "success": false,
+        "task_id": "webshop/dev/beauty/00514",
+        "termination": "model_call_limit",
+        "trace": "receipts/v14/live-20261222-060025-KffB8JBF/gate2/webshop/official/20261221_220117_webshop_98678650/traces.jsonl",
+        "trace_sha256": "5d3f604263d184d2f4d5b300456866c02b08e742288dad18ad2d5aedafeb1eeb",
+        "valid_actions": 15
+      }
+    }
+  },
+  "images": {
+    "algorithm": "sha256:feb8128942367b776c07d371cf55dcaac10187f7a02b796d6ced1820cd2122a0",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "live_attempts": 2,
+  "local_only": true,
+  "method": "algorithms/methods/whisperer_v14.py",
+  "model": "Qwen3.5-9B Q4_K_M",
+  "model_deletions": 0,
+  "overall_fixed": false,
+  "paid_calls": 0,
+  "probe_completions": 0,
+  "rankable": false,
+  "seed": 42,
+  "stopped": true,
+  "submissions": 0,
+  "thinking": false,
+  "threshold_changes": 0,
+  "total_guard_blocks": 0,
+  "total_local_generations": 25
+}

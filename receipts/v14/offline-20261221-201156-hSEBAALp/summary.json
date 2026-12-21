@@ -1,0 +1,102 @@
+{
+  "alfworld_successful_path_calls": 4,
+  "budget_violations": 0,
+  "complete": true,
+  "docker_check_all": true,
+  "docker_verify": true,
+  "domains": {
+    "alfworld": {
+      "changed": [],
+      "duplicate_checks_per_mode": 46,
+      "gate": 0.24,
+      "hybrid_fallback": false,
+      "hybrid_verified": 46,
+      "inputs": 46,
+      "nonempty": [
+        1,
+        2,
+        3,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39,
+        45
+      ],
+      "peak_tokens": 37,
+      "task": "json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274",
+      "v13_tokens": 259,
+      "v14_excluding_blocked": 259,
+      "v14_tokens": 259
+    },
+    "hotpotqa": {
+      "changed": [
+        5
+      ],
+      "duplicate_checks_per_mode": 5,
+      "gate": 0.24,
+      "hybrid_fallback": false,
+      "hybrid_verified": 5,
+      "inputs": 5,
+      "nonempty": [
+        5
+      ],
+      "peak_tokens": 34,
+      "task": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+      "v13_tokens": 17,
+      "v14_excluding_blocked": 34,
+      "v14_tokens": 34
+    },
+    "webshop": {
+      "changed": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "duplicate_checks_per_mode": 11,
+      "gate": 0.55,
+      "hybrid_fallback": false,
+      "hybrid_verified": 11,
+      "inputs": 11,
+      "nonempty": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "peak_tokens": 31,
+      "task": "webshop/dev/beauty/00514",
+      "v13_tokens": 38,
+      "v14_excluding_blocked": 139,
+      "v14_tokens": 156
+    }
+  },
+  "image": "loop-whisperer:v1.4",
+  "image_id": "sha256:feb8128942367b776c07d371cf55dcaac10187f7a02b796d6ced1820cd2122a0",
+  "live_episodes": 0,
+  "method": "algorithms/methods/whisperer_v14.py",
+  "model_deletions": 0,
+  "offline_tests": {
+    "excluded_nondefault_thresholds": 4,
+    "new": 19,
+    "passed": 108
+  },
+  "paid_calls": 0,
+  "protected_files": 353,
+  "public_pre_action_states": 18798,
+  "qwen_generations": 0,
+  "scope": "Offline fixed planning inputs only",
+  "submissions": 0,
+  "synthetic_unique": 31,
+  "threshold_changes": 0,
+  "threshold_sweeps": 0,
+  "verified": "2026-12-22T05:45:59+08:00"
+}

@@ -1,0 +1,25 @@
+2026-12-20T06:08:37+08:00
+Environment probes. No agent inference requested.
+docker unavailable
+hf unavailable
+/usr/bin/podman
+Docker sockets
+ls: cannot access '/var/run/docker.sock': No such file or directory
+ls: cannot access '/run/codex-docker/docker.sock': No such file or directory
+Public Git HEAD
+fatal: unable to access 'https://github.com/wsdm2027-cup/wsdm2027-cup.github.io.git/': Failed to connect to github.com:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+Python dependency availability
+{'numpy': True, 'yaml': True, 'onnxruntime': False, 'tokenizers': False, 'huggingface_hub': False}
+Hugging Face model file availability
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+000
+$ python3 -m tools.prepare_data
+Data setup stopped. [Errno 2] No such file or directory: '/home/tobi/Downloads/SHA256SUMS'
+$ ~/pytorch-env/bin/python -m tools.distill mine
+Distillation stopped. [Errno 2] No such file or directory: '/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/data/alfworld/trajectories.jsonl'
+$ python3 -m tools.package build
+Packaging stopped. [Errno 2] No such file or directory: 'docker'
+$ python3 -m tools.dev check
+No score reported. Docker Engine and Compose v2 are required by the official launcher.
+$ python3 -m tools.dev run
+No score reported. Stopped before model access. Model calls can incur fees. Review cost and get Tobi's approval before using --allow-model-calls.

@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "check": {
+      "command": [
+        "/usr/bin/python3",
+        "docker/launch.py",
+        "check",
+        "--dataset",
+        "all",
+        "--method",
+        "algorithms/methods/whisperer_v11.py",
+        "--algorithm-image",
+        "loop-whisperer:v1.1",
+        "--config",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml",
+        "--data",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/free/scratch-hpte65gm/data",
+        "--resources",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/free/scratch-hpte65gm/resources",
+        "--output",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/free/scratch-hpte65gm/results/check"
+      ],
+      "returncode": 0
+    },
+    "verify": {
+      "command": [
+        "/usr/bin/python3",
+        "docker/launch.py",
+        "verify",
+        "--dataset",
+        "all",
+        "--method",
+        "algorithms/methods/whisperer_v11.py",
+        "--algorithm-image",
+        "loop-whisperer:v1.1",
+        "--config",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml",
+        "--data",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/free/scratch-hpte65gm/data",
+        "--resources",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/free/scratch-hpte65gm/resources",
+        "--output",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/free/scratch-hpte65gm/results/verify"
+      ],
+      "returncode": 0
+    }
+  },
+  "complete": true,
+  "compose_sha256": "0816dd2b54a48ca3f6d56ec1990f2a9b9c7aa81921f522304aaf85fa67575719",
+  "config_sha256": "8e0d6a4546e8b09a049222136185602dfa76741694c2a90717e4f779b0621396",
+  "image_id": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+  "launcher_sha256": "bb18e651ca41e8e6ad0147480e3a2c5f3c7075d392da92dd7edb4cd5a0e10af4"
+}

@@ -1,0 +1,121 @@
+{
+  "checks": {
+    "check": {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "docker/launch.py",
+        "check",
+        "--dataset",
+        "all",
+        "--method",
+        "algorithms/methods/whisperer_v12.py",
+        "--algorithm-image",
+        "loop-whisperer:v1.2",
+        "--official-image",
+        "agentic-official:cpu",
+        "--config",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml",
+        "--data",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/review/whisperer-v12-20261222-051815-rOkh2Xbg/stage-esonld_l/data",
+        "--resources",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/review/whisperer-v12-20261222-051815-rOkh2Xbg/stage-esonld_l/resources",
+        "--output",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/review/whisperer-v12-20261222-051815-rOkh2Xbg/stage-esonld_l/results/check"
+      ],
+      "end": "2026-12-22T05:20:37+08:00",
+      "passed": true,
+      "returncode": 0,
+      "start": "2026-12-22T05:20:07+08:00"
+    },
+    "verify": {
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "docker/launch.py",
+        "verify",
+        "--dataset",
+        "all",
+        "--method",
+        "algorithms/methods/whisperer_v12.py",
+        "--algorithm-image",
+        "loop-whisperer:v1.2",
+        "--official-image",
+        "agentic-official:cpu",
+        "--config",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml",
+        "--data",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/review/whisperer-v12-20261222-051815-rOkh2Xbg/stage-esonld_l/data",
+        "--resources",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/review/whisperer-v12-20261222-051815-rOkh2Xbg/stage-esonld_l/resources",
+        "--output",
+        "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/review/whisperer-v12-20261222-051815-rOkh2Xbg/stage-esonld_l/results/verify"
+      ],
+      "end": "2026-12-22T05:20:07+08:00",
+      "passed": true,
+      "returncode": 0,
+      "start": "2026-12-22T05:19:46+08:00"
+    }
+  },
+  "complete": true,
+  "dataset": "all",
+  "domains": {
+    "alfworld": {
+      "check": true,
+      "loaded_references": 1000,
+      "protocol": {
+        "domain": "alfworld",
+        "initial_guidance": "Find and take the alarmclock first. Then use the desklamp while holding it.",
+        "method": "algorithms/methods/whisperer_v12.py",
+        "options": {},
+        "passed": true,
+        "references_prepared": 4,
+        "stable_repeats": true,
+        "synthetic_invalid_action_guidance": "Failed. Next, locate alarmclock."
+      },
+      "tasks": 50
+    },
+    "hotpotqa": {
+      "check": true,
+      "loaded_references": 1000,
+      "protocol": {
+        "domain": "hotpotqa",
+        "initial_guidance": "",
+        "method": "algorithms/methods/whisperer_v12.py",
+        "options": {},
+        "passed": true,
+        "references_prepared": 4,
+        "stable_repeats": true,
+        "synthetic_invalid_action_guidance": "Failed. Search for a different entity from the question or read new evidence."
+      },
+      "tasks": 50
+    },
+    "webshop": {
+      "check": true,
+      "loaded_references": 1000,
+      "protocol": {
+        "domain": "webshop",
+        "initial_guidance": "",
+        "method": "algorithms/methods/whisperer_v12.py",
+        "options": {},
+        "passed": true,
+        "references_prepared": 4,
+        "stable_repeats": true,
+        "synthetic_invalid_action_guidance": "Failed. Check another listing against the requested features and price."
+      },
+      "tasks": 50
+    }
+  },
+  "end": "2026-12-22T05:21:13+08:00",
+  "fallback": false,
+  "images": {
+    "algorithm": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "method": "algorithms/methods/whisperer_v12.py",
+  "method_sha256": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+  "model_calls": 0,
+  "official_end": "2026-12-22T05:20:39+08:00",
+  "official_passed": true,
+  "start": "2026-12-22T05:19:42+08:00"
+}

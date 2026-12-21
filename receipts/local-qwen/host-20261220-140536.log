@@ -1,0 +1,129 @@
+2026-12-20T14:05:36+08:00
+LOCAL-QUANTIZED-DIRECTIONAL
+29.10.1
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p3  952G  171G  780G  18% /home
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       7.3Gi       2.0Gi       122Mi       5.4Gi       7.6Gi
+Swap:          8.0Gi       3.0Gi       5.0Gi
+LOCAL-QUANTIZED-DIRECTIONAL  Free disk 836,569,722,880 bytes. Required 5,680,522,464 bytes.
+Pointer verified at 99a1b2185534379e6e8b5ec869da25d3e7b3f73c. Downloading only Qwen3.5-9B-Q4_K_M.gguf.
+Verifying local SHA-256.
+Verified /home/tobi/models/wsdm-qwen35-9b-q4km/Qwen3.5-9B-Q4_K_M.gguf 5680522464 03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8
+LOCAL-QUANTIZED-DIRECTIONAL /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/local-qwen/run-x2i1h8s3
+Disposable configuration label unconfined_u:object_r:container_file_t:s0
+Fetching the pinned official llama.cpp Vulkan release.
+llama.cpp devices Available devices:
+  Vulkan0: AMD Radeon 760M Graphics (RADV PHOENIX) (8142 MiB, 5782 MiB free)
+Launching localhost-only llama-server with device Vulkan0
+Non-streaming tool probe passed {'cache_n': 0, 'prompt_n': 289, 'prompt_ms': 3729.099, 'prompt_per_token_ms': 12.903456747404844, 'prompt_per_second': 77.49861293572523, 'predicted_n': 27, 'predicted_ms': 4485.16, 'predicted_per_token_ms': 172.50615384615384, 'predicted_per_second': 5.796894648128495}
+alfworld · first public task · v1.1 · preparing 1,000 references
+{
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "domain": "alfworld",
+  "task_id": "json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274",
+  "method": "algorithms/methods/whisperer_v11.py",
+  "attempts": 1,
+  "status": "error",
+  "success": false,
+  "score": 0.0,
+  "rankable": false,
+  "termination": "error",
+  "error": "Model request failed: [{\"kind\": \"configuration\", \"http_status\": 400, \"exception\": \"BadRequestError\"}]",
+  "controls_match": true,
+  "valid": 45,
+  "invalid": 0,
+  "invalid_actions": [],
+  "actions": [
+    "go to desk 1",
+    "take bowl 1 from desk 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1",
+    "go to shelf 1"
+  ],
+  "calls": 46,
+  "request_traces": 46,
+  "response_traces": 46,
+  "model_failures": [
+    {
+      "kind": "configuration",
+      "http_status": 400,
+      "exception": "BadRequestError"
+    }
+  ],
+  "guidance_calls": 46,
+  "guidance_nonempty": 46,
+  "guidance_in_api_messages": 46,
+  "with_reference": 46,
+  "episode_seconds": 2957.009,
+  "prepare_seconds": 175.336,
+  "api_seconds": 2949.619,
+  "guidance_seconds": 2.3656,
+  "input_tokens": 384617,
+  "output_tokens": 1443,
+  "reasoning_tokens": 0,
+  "thinking_visible": false,
+  "usage_missing_calls": 2,
+  "passed": false,
+  "traces_sha256": "dff2e1d6810f605465b974778e532c134f8200492c131ece8bf0b0c97b116d5f",
+  "official_exit": 1,
+  "wall_seconds": 3138.313,
+  "fallback": false,
+  "server_mib": {
+    "VmHWM": 648.78,
+    "VmRSS": 417.3,
+    "RssAnon": 402.25,
+    "RssFile": 15.05,
+    "VmSwap": 364.76,
+    "system_available_mib": 1991.34
+  }
+}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 201, in _run_module_as_main
+  File "<frozen runpy>", line 87, in _run_code
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/local_smoke.py", line 381, in <module>
+    run()
+    ~~~^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/local_smoke.py", line 355, in run
+    raise ValueError("First-task gate failed. Holding the other two domains.")
+ValueError: First-task gate failed. Holding the other two domains.

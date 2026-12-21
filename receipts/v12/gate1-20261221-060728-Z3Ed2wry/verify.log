@@ -1,0 +1,9 @@
+Gate 1 official Docker verification
+Start 2026-12-21T06:07:28+08:00
+Directory /home/tobi/workspace/wsdm-cup-2027/site/starter-kit
+sg docker -c 'python3 -B docker/launch.py verify --dataset all --method algorithms/methods/whisperer_v12.py --algorithm-image loop-whisperer:v1.2 --official-image agentic-official:cpu --output "$GATE_RECEIPT/verify"'
+f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb  algorithms/methods/whisperer_v12.py
+bb18e651ca41e8e6ad0147480e3a2c5f3c7075d392da92dd7edb4cd5a0e10af4  docker/launch.py
+Cannot open audit interface - aborting.
+Exit 1
+End 2026-12-21T06:07:28+08:00

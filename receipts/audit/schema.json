@@ -1,0 +1,346 @@
+{
+  "audit_sha256": "ed45a1d2e3e88a349446016424a99b5cd4fb233d87719d149237b6ff91027e77",
+  "command": "/home/tobi/pytorch-env/bin/python -m tools.audit_v1 schema",
+  "docker_image": null,
+  "domains": {
+    "alfworld": {
+      "dev_fields": {
+        "domain": 50,
+        "goal": 50,
+        "task_id": 50
+      },
+      "dev_goals_also_in_corpus": 36,
+      "dev_tasks": 50,
+      "diagnostics": {
+        "action_types": {
+          "clean": 167,
+          "cool": 167,
+          "go": 2722,
+          "heat": 167,
+          "open": 367,
+          "place": 979,
+          "take": 1166,
+          "use": 166
+        },
+        "mined_candidates_unvalidated": [
+          {
+            "rule": {
+              "kind": "workflow",
+              "ops": [
+                "go",
+                "take",
+                "go"
+              ]
+            },
+            "support": {
+              "changing_episodes": 818
+            }
+          },
+          {
+            "rule": {
+              "kind": "pitfall",
+              "ops": [
+                "take",
+                "go"
+              ]
+            },
+            "support": {
+              "changing_episodes": 914,
+              "stalled_episodes": 8
+            }
+          }
+        ],
+        "trace_order": {
+          "clean_without_explicit_placement": 1,
+          "cool_without_explicit_placement": 10,
+          "heat_without_explicit_placement": 10,
+          "take_before_use": 83,
+          "use_before_take": 83
+        },
+        "v1_dev_goal_types": {
+          "clean": 10,
+          "cool": 10,
+          "heat": 8,
+          "lamp": 10,
+          "place": 6,
+          "two": 6
+        },
+        "v1_failure_marker_steps": 0
+      },
+      "distinct_goals": 574,
+      "id_overlap": 0,
+      "loaded_fields": {
+        "actions": 1000,
+        "goal": 1000,
+        "initial_observation": 1000,
+        "observations": 1000,
+        "steps": 1000,
+        "task_id": 1000
+      },
+      "max_steps": 10,
+      "over_50": 0,
+      "prepare_payload_bytes": 2535091,
+      "protocol_history_allowlist": [
+        "action",
+        "action_attempts",
+        "action_instructions",
+        "available_actions",
+        "before",
+        "done",
+        "environment_steps",
+        "error",
+        "observation",
+        "score",
+        "search_available",
+        "success",
+        "valid"
+      ],
+      "protocol_limit_bytes": 67108864,
+      "resources": {
+        "game_files_validated": 50
+      },
+      "source_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      },
+      "step_fields": {
+        "action": 5901,
+        "observation": 5901
+      },
+      "steps": 5901,
+      "trajectories": 1000,
+      "trajectory_fields": {
+        "goal": 1000,
+        "initial_observation": 1000,
+        "steps": 1000,
+        "task_id": 1000
+      }
+    },
+    "hotpotqa": {
+      "dev_fields": {
+        "domain": 50,
+        "goal": 50,
+        "task_id": 50
+      },
+      "dev_goals_also_in_corpus": 0,
+      "dev_tasks": 50,
+      "diagnostics": {
+        "action_types": {
+          "finish": 1000,
+          "read": 440,
+          "search": 1991
+        },
+        "mined_candidates_unvalidated": [
+          {
+            "rule": {
+              "kind": "workflow",
+              "ops": [
+                "search",
+                "read",
+                "search"
+              ]
+            },
+            "support": {
+              "changing_episodes": 192
+            }
+          }
+        ],
+        "terminal_submission_acknowledgements": 1000,
+        "trajectories_without_read": 614,
+        "v1_dev_goal_types": {
+          "bridge": 32,
+          "compare": 18
+        },
+        "v1_failure_marker_steps": 0
+      },
+      "distinct_goals": 1000,
+      "id_overlap": 0,
+      "loaded_fields": {
+        "actions": 1000,
+        "goal": 1000,
+        "initial_observation": 1000,
+        "observations": 1000,
+        "steps": 1000,
+        "task_id": 1000
+      },
+      "max_steps": 18,
+      "over_50": 0,
+      "prepare_payload_bytes": 15018148,
+      "protocol_history_allowlist": [
+        "action",
+        "action_attempts",
+        "action_instructions",
+        "available_actions",
+        "before",
+        "done",
+        "environment_steps",
+        "error",
+        "observation",
+        "score",
+        "search_available",
+        "success",
+        "valid"
+      ],
+      "protocol_limit_bytes": 67108864,
+      "resources": {
+        "documents": 507494,
+        "task_instructions_matched": 50
+      },
+      "source_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      },
+      "step_fields": {
+        "action": 3431,
+        "observation": 3431
+      },
+      "steps": 3431,
+      "trajectories": 1000,
+      "trajectory_fields": {
+        "goal": 1000,
+        "initial_observation": 1000,
+        "steps": 1000,
+        "task_id": 1000
+      }
+    },
+    "webshop": {
+      "dev_fields": {
+        "domain": 50,
+        "goal": 50,
+        "task_id": 50
+      },
+      "dev_goals_also_in_corpus": 0,
+      "dev_tasks": 50,
+      "diagnostics": {
+        "action_types": {
+          "buy": 1000,
+          "details": 859,
+          "inspect": 2020,
+          "option": 1409,
+          "page": 2860,
+          "search": 1318
+        },
+        "changed_text": {
+          "buy": 1000,
+          "details": 859,
+          "inspect": 2015,
+          "page": 2860,
+          "search": 1318
+        },
+        "full": 646,
+        "identical_text": {
+          "inspect": 5,
+          "option": 1409
+        },
+        "identical_text_in_full_reward": {
+          "inspect": 2,
+          "option": 936
+        },
+        "initial_template_exact": 1000,
+        "mean_historical_reward": 0.8321928571428572,
+        "mined_candidates_unvalidated": [
+          {
+            "rule": {
+              "kind": "workflow",
+              "ops": [
+                "inspect",
+                "details",
+                "page"
+              ]
+            },
+            "support": {
+              "changing_episodes": 249
+            }
+          },
+          {
+            "rule": {
+              "kind": "pitfall",
+              "ops": [
+                "inspect",
+                "option"
+              ]
+            },
+            "support": {
+              "changing_episodes": 0,
+              "stalled_episodes": 608
+            }
+          },
+          {
+            "rule": {
+              "kind": "contrast",
+              "ops": [
+                "inspect",
+                "details",
+                "option"
+              ]
+            },
+            "support": {
+              "change_rate_gap": 0.9880952380952381,
+              "changing_episodes": 249,
+              "stalled_episodes": 608
+            }
+          }
+        ],
+        "partial": 341,
+        "terminal_rewards": 1000,
+        "v1_dev_goal_types": {
+          "shop": 50
+        },
+        "v1_failure_marker_steps": 0,
+        "zero": 13
+      },
+      "distinct_goals": 993,
+      "id_overlap": 0,
+      "loaded_fields": {
+        "actions": 1000,
+        "goal": 1000,
+        "initial_observation": 1000,
+        "observations": 1000,
+        "steps": 1000,
+        "task_id": 1000
+      },
+      "max_steps": 113,
+      "over_50": 10,
+      "prepare_payload_bytes": 21837032,
+      "protocol_history_allowlist": [
+        "action",
+        "action_attempts",
+        "action_instructions",
+        "available_actions",
+        "before",
+        "done",
+        "environment_steps",
+        "error",
+        "observation",
+        "score",
+        "search_available",
+        "success",
+        "valid"
+      ],
+      "protocol_limit_bytes": 67108864,
+      "resources": {
+        "products": 1181430,
+        "task_instructions_matched": 50
+      },
+      "source_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      },
+      "step_fields": {
+        "action": 9466,
+        "observation": 9466
+      },
+      "steps": 9466,
+      "trajectories": 1000,
+      "trajectory_fields": {
+        "goal": 1000,
+        "initial_observation": 1000,
+        "steps": 1000,
+        "task_id": 1000
+      }
+    }
+  },
+  "method_sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+  "note": "No agent calls or dev scores. Prefixes are from the public library, with the query row excluded.",
+  "probe_sha256": "d704adc3cecd816a21ee5f067d120434c0c02a1065560b8b9632fbf78ec8fa7d"
+}

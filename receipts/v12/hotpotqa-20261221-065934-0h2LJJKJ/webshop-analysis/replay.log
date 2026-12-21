@@ -1,0 +1,31 @@
+2026-12-20 23:06:47,847 main ERROR Could not determine local host name java.net.UnknownHostException: eb1cedefb388: eb1cedefb388: Temporary failure in name resolution
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1670)
+	at org.apache.logging.log4j.core.util.NetUtils.getLocalHostname(NetUtils.java:54)
+	at org.apache.logging.log4j.core.LoggerContext.lambda$setConfiguration$0(LoggerContext.java:620)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1705)
+	at org.apache.logging.log4j.core.LoggerContext.setConfiguration(LoggerContext.java:620)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:699)
+	at org.apache.logging.log4j.core.LoggerContext.reconfigure(LoggerContext.java:716)
+	at org.apache.logging.log4j.core.LoggerContext.start(LoggerContext.java:270)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:155)
+	at org.apache.logging.log4j.core.impl.Log4jContextFactory.getContext(Log4jContextFactory.java:47)
+	at org.apache.logging.log4j.LogManager.getContext(LogManager.java:196)
+	at org.apache.logging.log4j.LogManager.getLogger(LogManager.java:599)
+	at io.anserini.index.generator.TweetGenerator.<clinit>(TweetGenerator.java:49)
+Caused by: java.net.UnknownHostException: eb1cedefb388: Temporary failure in name resolution
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:930)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:848)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+	at java.base/java.net.InetAddress.getLocalHost(InetAddress.java:1665)
+	... 12 more
+
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/usr/local/lib/python3.11/site-packages/thefuzz/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Loaded 12087 goals.
+SCORE_AUDIT {"checked_reset": true, "steps": [{"call": 1, "identical": true, "valid": true}, {"call": 2, "identical": true, "valid": true}, {"call": 3, "identical": true, "valid": true}, {"call": 4, "identical": true, "valid": false}, {"call": 5, "identical": true, "valid": true}, {"call": 6, "identical": true, "valid": true}, {"call": 7, "identical": true, "valid": true}, {"call": 8, "identical": true, "valid": true}, {"call": 9, "identical": true, "valid": false}, {"call": 10, "identical": true, "valid": true}, {"call": 11, "identical": true, "valid": true}], "task_id": "webshop/dev/beauty/00514", "score": 0.3333333333333333, "success": false, "components": {"r_type": 1.0, "r_att": 0.0, "r_price": true, "w_att": 0.6666666666666666, "w_price": 0.3333333333333333}, "reconstructed_score": 0.3333333333333333, "terminal_score_only": true, "model_calls": 0, "network": "none", "submitted_externally": false}

@@ -1,0 +1,166 @@
+{
+  "audit_sha256": "ed45a1d2e3e88a349446016424a99b5cd4fb233d87719d149237b6ff91027e77",
+  "command": "/home/tobi/pytorch-env/bin/python -m tools.audit_v1 bm25",
+  "docker_image": null,
+  "domains": {
+    "alfworld": {
+      "after_prepare": {
+        "VmHWM": 42.08,
+        "VmRSS": 42.08
+      },
+      "before_prepare": {
+        "VmHWM": 37.97,
+        "VmRSS": 36.05
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "guidance_ms": {
+          "max": 0.0008,
+          "min": 0.0001,
+          "p50": 0.0001,
+          "p95": 0.0002
+        },
+        "initial_observation": "goal only, no TextWorld",
+        "n": 50,
+        "nonempty": 50,
+        "nonempty_words": {
+          "max": 504.0,
+          "min": 193.0,
+          "p50": 300.5,
+          "p95": 375.3
+        },
+        "reset_ms": {
+          "max": 1.2793,
+          "min": 0.6703,
+          "p50": 0.8277,
+          "p95": 1.0353
+        },
+        "unique_sources": 39
+      },
+      "end": {
+        "VmHWM": 43.39,
+        "VmRSS": 43.39
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/baselines/bm25.py",
+      "method_file_sha256": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "options": {},
+      "prepare_seconds": 0.03463,
+      "python": "3.15.3",
+      "rank_bm25_sha256": "846214d1c8e7f23d7f20bc08d6274b5c3f423c67e9ee4fef28bb0ac92abcb825",
+      "source_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      }
+    },
+    "hotpotqa": {
+      "after_prepare": {
+        "VmHWM": 72.24,
+        "VmRSS": 62.61
+      },
+      "before_prepare": {
+        "VmHWM": 72.24,
+        "VmRSS": 58.54
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "guidance_ms": {
+          "max": 0.0006,
+          "min": 0.0001,
+          "p50": 0.0002,
+          "p95": 0.0006
+        },
+        "initial_observation": "reconstructed starter template",
+        "n": 50,
+        "nonempty": 50,
+        "nonempty_words": {
+          "max": 719.0,
+          "min": 210.0,
+          "p50": 401.0,
+          "p95": 631.95
+        },
+        "reset_ms": {
+          "max": 5.3251,
+          "min": 2.0237,
+          "p50": 2.8458,
+          "p95": 4.776
+        },
+        "unique_sources": 48
+      },
+      "end": {
+        "VmHWM": 72.24,
+        "VmRSS": 64.34
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/baselines/bm25.py",
+      "method_file_sha256": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "options": {},
+      "prepare_seconds": 0.01953,
+      "python": "3.15.3",
+      "rank_bm25_sha256": "846214d1c8e7f23d7f20bc08d6274b5c3f423c67e9ee4fef28bb0ac92abcb825",
+      "source_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      }
+    },
+    "webshop": {
+      "after_prepare": {
+        "VmHWM": 80.52,
+        "VmRSS": 65.45
+      },
+      "before_prepare": {
+        "VmHWM": 80.52,
+        "VmRSS": 60.98
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "guidance_ms": {
+          "max": 0.0009,
+          "min": 0.0001,
+          "p50": 0.0002,
+          "p95": 0.0006
+        },
+        "initial_observation": "reconstructed starter template",
+        "n": 50,
+        "nonempty": 50,
+        "nonempty_words": {
+          "max": 1407.0,
+          "min": 431.0,
+          "p50": 886.5,
+          "p95": 1303.1
+        },
+        "reset_ms": {
+          "max": 6.7142,
+          "min": 3.1715,
+          "p50": 4.5761,
+          "p95": 5.9541
+        },
+        "unique_sources": 47
+      },
+      "end": {
+        "VmHWM": 80.52,
+        "VmRSS": 67.09
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/baselines/bm25.py",
+      "method_file_sha256": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "options": {},
+      "prepare_seconds": 0.02194,
+      "python": "3.15.3",
+      "rank_bm25_sha256": "846214d1c8e7f23d7f20bc08d6274b5c3f423c67e9ee4fef28bb0ac92abcb825",
+      "source_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      }
+    }
+  },
+  "method_sha256": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+  "note": "No agent calls or dev scores. Prefixes are from the public library, with the query row excluded.",
+  "probe_sha256": "d704adc3cecd816a21ee5f067d120434c0c02a1065560b8b9632fbf78ec8fa7d"
+}

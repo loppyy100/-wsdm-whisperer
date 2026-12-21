@@ -1,0 +1,110 @@
+{
+  "alfworld_success_path_unchanged": 4,
+  "complete": true,
+  "docker_checks": {
+    "check": true,
+    "verify": true
+  },
+  "fixed_history_replay": {
+    "alfworld": {
+      "bm25_eligible": 166,
+      "calls": 46,
+      "changed_calls": [],
+      "hybrid_fallback": false,
+      "hybrid_matches_bm25": 46,
+      "local_events": {},
+      "local_retrieval_calls": 0,
+      "nonempty_calls": [
+        1,
+        2,
+        3,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39,
+        45
+      ],
+      "peak_v13_tokens": 37,
+      "references": 1000,
+      "stable_duplicates_per_mode": 46,
+      "unchanged_threshold": 0.24,
+      "v12_tokens": 259,
+      "v13_tokens": 259
+    },
+    "hotpotqa": {
+      "bm25_eligible": 0,
+      "calls": 5,
+      "changed_calls": [
+        5
+      ],
+      "hybrid_fallback": false,
+      "hybrid_matches_bm25": 5,
+      "local_events": {
+        "5": "phrase"
+      },
+      "local_retrieval_calls": 0,
+      "nonempty_calls": [
+        5
+      ],
+      "peak_v13_tokens": 17,
+      "references": 1000,
+      "stable_duplicates_per_mode": 5,
+      "unchanged_threshold": 0.24,
+      "v12_tokens": 0,
+      "v13_tokens": 17
+    },
+    "webshop": {
+      "bm25_eligible": 0,
+      "calls": 11,
+      "changed_calls": [
+        4,
+        5,
+        9,
+        10,
+        11
+      ],
+      "hybrid_fallback": false,
+      "hybrid_matches_bm25": 11,
+      "local_events": {
+        "4": "navigation",
+        "9": "navigation",
+        "11": "checklist"
+      },
+      "local_retrieval_calls": 0,
+      "nonempty_calls": [
+        4,
+        9,
+        11
+      ],
+      "peak_v13_tokens": 19,
+      "references": 1000,
+      "stable_duplicates_per_mode": 11,
+      "unchanged_threshold": 0.55,
+      "v12_tokens": 24,
+      "v13_tokens": 57
+    }
+  },
+  "image": "loop-whisperer:v1.3",
+  "image_id": "sha256:2336206a9c68f7e1ff35443610acaa5a43592181ae08c9e5533d0941acd5ca55",
+  "live_reruns": 0,
+  "method": "algorithms/methods/whisperer_v13.py",
+  "models_deleted": 0,
+  "paid_calls": 0,
+  "protected_files_unchanged": 208,
+  "public_budget_violations": 0,
+  "public_pre_action_inputs": 18798,
+  "qwen_generations": 0,
+  "scope": "Offline only. Fixed histories, no new scores.",
+  "submissions": 0,
+  "tests": {
+    "failed": 0,
+    "legacy_non_default_threshold_excluded": 4,
+    "new": 21,
+    "passed": 89
+  },
+  "threshold_changes": 0,
+  "threshold_sweeps": 0,
+  "verified": "2026-12-21T19:16:36.959721+08:00"
+}

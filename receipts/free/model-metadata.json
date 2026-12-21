@@ -1,0 +1,28 @@
+{
+  "expected": {
+    "base": {
+      "onnx/model.onnx": {
+        "bytes": 435811539,
+        "sha256": "9bc579acdba21c253c62a9bf866891355a63ffa3442b52c8a37d75b2ccb91848"
+      },
+      "tokenizer.json": {
+        "bytes": 711396,
+        "git_blob": "688882a79f44442ddc1f60d70334a7ff5df0fb47"
+      }
+    },
+    "small": {
+      "onnx/model.onnx": {
+        "bytes": 133093490,
+        "sha256": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35"
+      },
+      "tokenizer.json": {
+        "bytes": 711396,
+        "git_blob": "688882a79f44442ddc1f60d70334a7ff5df0fb47"
+      }
+    }
+  },
+  "revisions": {
+    "base": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "small": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+  }
+}

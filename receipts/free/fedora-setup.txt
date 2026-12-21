@@ -1,0 +1,15 @@
+2026-12-20T12:18:34+08:00
+VERSION_ID=45
+PRETTY_NAME="Fedora Linux 45 (KDE Plasma Desktop Edition)"
+moby-engine-29.10.1-1.fc45.x86_64
+docker-cli-29.10.1-1.fc45.x86_64
+docker-compose-5.8.1-1.fc45.x86_64
+docker-buildx-0.39.1-1.fc45.x86_64
+x86_64
+model name	: AMD Ryzen 5 8640HS w/ Radeon 760M Graphics
+docker:x:967:tobi
+lrwxrwxrwx. 1 nobody nobody 38 Dec 20 12:11 /etc/systemd/system/multi-user.target.wants/docker.service -> /usr/lib/systemd/system/docker.service
+/etc/systemd/system/docker.service.d/http-proxy.conf 2026-12-20 12:14:36.778118143 +0800
+/run/docker.pid 2026-12-20 12:14:37.212537932 +0800
+4f43ec5cb43a94ea6b1ff6ca832e51a587b9bc96a065067ca69b9eb5df74b081  /etc/systemd/system/docker.service.d/http-proxy.conf
+SELinux enforcement flag = 1

@@ -1,0 +1,20 @@
+Archive:  submission.zip
+    testing: .dockerignore            OK
+    testing: README.md                OK
+    testing: algorithm-image.tar      OK
+    testing: algorithms/__init__.py   OK
+    testing: algorithms/base.py       OK
+    testing: algorithms/baselines/bm25.py   OK
+    testing: algorithms/baselines/dense_static.py   OK
+    testing: algorithms/baselines/no_retrieval.py   OK
+    testing: algorithms/baselines/random.py   OK
+    testing: algorithms/methods/example.py   OK
+    testing: algorithms/methods/shop_v11.py   OK
+    testing: algorithms/methods/whisperer.py   OK
+    testing: algorithms/methods/whisperer_v11.py   OK
+    testing: algorithms/methods/whisperer_v12.py   OK
+    testing: algorithms/protocol.py   OK
+    testing: algorithms/service.py    OK
+    testing: docker/Dockerfile.algorithm   OK
+    testing: docker/requirements.algorithm.txt   OK
+No errors detected in compressed data of submission.zip.

@@ -1,0 +1,33 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 180B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/loop-whisperer:v1.2
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 18.80kB done
+#4 DONE 0.0s
+
+#5 [1/2] FROM docker.io/library/loop-whisperer:v1.2@sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd
+#5 resolve docker.io/library/loop-whisperer:v1.2@sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd 0.0s done
+#5 CACHED
+
+#6 [2/2] COPY whisperer_v13.py shop_v13.py /app/algorithms/methods/
+#6 DONE 0.1s
+
+#7 exporting to image
+#7 exporting layers 0.1s done
+#7 exporting manifest sha256:778d0b211c1c4384ed86808a240b8d56b8f2d1fb80c7d43a4a5ea1219edf5a5d 0.0s done
+#7 exporting config sha256:e80effc5b8707a1592e8b97b896756cc29441aa67ec75c5357b466d4003fd5c0 0.0s done
+#7 exporting attestation manifest sha256:95fb8699f577b1327172581f8fe53d566b2ae3c7d5d09713ed5a747282d6c21b 0.0s done
+#7 exporting manifest list sha256:c120b0aab1963db310e33a077a074303b9b521774e0548278bd715338fffe5af 0.0s done
+#7 naming to docker.io/library/loop-whisperer:v1.3 done
+#7 unpacking to docker.io/library/loop-whisperer:v1.3 0.0s done
+#7 DONE 0.2s

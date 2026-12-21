@@ -1,0 +1,31 @@
+ Container agentic-09277422e5-algorithm-1 Creating 
+ Container agentic-09277422e5-algorithm-1 Created 
+ Container agentic-09277422e5-algorithm-1 Starting 
+ Container agentic-09277422e5-algorithm-1 Started 
+ Container agentic-09277422e5-algorithm-1 Waiting 
+ Container agentic-09277422e5-algorithm-1 Healthy 
+Algorithm filesystem, identity, capability and egress probes passed.
+ Container agentic-09277422e5-official-run-57007f5fb9ff Creating 
+ Container agentic-09277422e5-official-run-57007f5fb9ff Created 
+PASS two-container protocol: no_retrieval
+PASS two-container protocol: random
+PASS two-container protocol: bm25
+PASS two-container protocol: dense_static
+ Container agentic-09277422e5-algorithm-1 Stopping 
+ Container agentic-09277422e5-algorithm-1 Stopped 
+ Container agentic-09277422e5-algorithm-1 Recreate 
+ Container agentic-09277422e5-algorithm-1 Recreated 
+ Container agentic-09277422e5-algorithm-1 Starting 
+ Container agentic-09277422e5-algorithm-1 Started 
+ Container agentic-09277422e5-algorithm-1 Waiting 
+ Container agentic-09277422e5-algorithm-1 Healthy 
+PASS trusted-host algorithm-container replacement and recovery
+This probe is not a container-escape security audit.
+ Container agentic-09277422e5-algorithm-1 Stopping 
+ Container agentic-09277422e5-algorithm-1 Stopped 
+ Container agentic-09277422e5-algorithm-1 Removing 
+ Container agentic-09277422e5-algorithm-1 Removed 
+ Network agentic-09277422e5_model_access Removing 
+ Network agentic-09277422e5_algorithm_link Removing 
+ Network agentic-09277422e5_model_access Removed 
+ Network agentic-09277422e5_algorithm_link Removed 

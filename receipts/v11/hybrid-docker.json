@@ -1,0 +1,235 @@
+{
+  "command": "/usr/bin/python3 -m tools.measure --docker --require-dense",
+  "docker": {
+    "bytes": 1447620253,
+    "image_id": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "tag": "loop-whisperer:v1.1"
+  },
+  "domains": {
+    "alfworld": {
+      "after_prepare_mib": {
+        "VmHWM": 680.62,
+        "VmRSS": 680.62
+      },
+      "before_prepare_mib": {
+        "VmHWM": 39.3,
+        "VmRSS": 39.3
+      },
+      "default_guidance_ms": {
+        "max": 38.7377,
+        "p50": 30.6297,
+        "p95": 33.7615
+      },
+      "default_reset_ms": {
+        "max": 30.7203,
+        "p50": 27.9361,
+        "p95": 30.122
+      },
+      "domain": "alfworld",
+      "effective_mode": "hybrid",
+      "end_mib": {
+        "VmHWM": 682.04,
+        "VmRSS": 682.04
+      },
+      "fallback": null,
+      "input_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      },
+      "method": "algorithms/methods/whisperer_v11.py",
+      "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+      "numpy": "2.4.6",
+      "openblas_threads": "1",
+      "prepare_seconds": 180.95296,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "python": "3.11.13",
+      "requested_mode": "hybrid",
+      "sensitivity": {
+        "0.14": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "89b431f63d3c7d1cc2800cd5021c9055f7cc76a5c3b3e491561f4fb3c0af1292",
+          "holding_before_pickup": 0,
+          "nonempty": 50,
+          "starts": 50,
+          "with_reference": 50
+        },
+        "0.24": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "89b431f63d3c7d1cc2800cd5021c9055f7cc76a5c3b3e491561f4fb3c0af1292",
+          "holding_before_pickup": 0,
+          "nonempty": 50,
+          "starts": 50,
+          "with_reference": 50
+        },
+        "0.34": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "89b431f63d3c7d1cc2800cd5021c9055f7cc76a5c3b3e491561f4fb3c0af1292",
+          "holding_before_pickup": 0,
+          "nonempty": 50,
+          "starts": 50,
+          "with_reference": 50
+        }
+      },
+      "single_goal_encode_mean_ms": 21.1799,
+      "start_source_rewards": {},
+      "threshold": 0.24
+    },
+    "hotpotqa": {
+      "after_prepare_mib": {
+        "VmHWM": 685.34,
+        "VmRSS": 685.34
+      },
+      "before_prepare_mib": {
+        "VmHWM": 71.84,
+        "VmRSS": 62.49
+      },
+      "default_guidance_ms": {
+        "max": 70.378,
+        "p50": 55.1264,
+        "p95": 67.8861
+      },
+      "default_reset_ms": {
+        "max": 57.178,
+        "p50": 35.772,
+        "p95": 48.792
+      },
+      "domain": "hotpotqa",
+      "effective_mode": "hybrid",
+      "end_mib": {
+        "VmHWM": 686.41,
+        "VmRSS": 686.41
+      },
+      "fallback": null,
+      "input_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      },
+      "method": "algorithms/methods/whisperer_v11.py",
+      "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+      "numpy": "2.4.6",
+      "openblas_threads": "1",
+      "prepare_seconds": 338.96721,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "python": "3.11.13",
+      "requested_mode": "hybrid",
+      "sensitivity": {
+        "0.14": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "5434dc1aea93710f85a0a9b723d18784360fb0a863dd1f99f46a6802167b694f",
+          "nonempty": 42,
+          "starts": 42,
+          "with_reference": 42
+        },
+        "0.24": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "fef2fe012dbe71ccadd416b44f2e4c83ff2f0d40dacbe1d91c0748882e95aae0",
+          "nonempty": 19,
+          "starts": 19,
+          "with_reference": 19
+        },
+        "0.34": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "64bd03705820a1c737cb19d75eecf1b2693016864d5f71b69ca6b6212a50ad0c",
+          "nonempty": 5,
+          "starts": 5,
+          "with_reference": 5
+        }
+      },
+      "single_goal_encode_mean_ms": 29.0321,
+      "start_source_rewards": {},
+      "threshold": 0.24
+    },
+    "webshop": {
+      "after_prepare_mib": {
+        "VmHWM": 710.18,
+        "VmRSS": 710.18
+      },
+      "before_prepare_mib": {
+        "VmHWM": 81.18,
+        "VmRSS": 64.82
+      },
+      "default_guidance_ms": {
+        "max": 113.1743,
+        "p50": 86.713,
+        "p95": 102.4518
+      },
+      "default_reset_ms": {
+        "max": 66.4109,
+        "p50": 49.1274,
+        "p95": 59.3207
+      },
+      "domain": "webshop",
+      "effective_mode": "hybrid",
+      "end_mib": {
+        "VmHWM": 711.39,
+        "VmRSS": 711.39
+      },
+      "fallback": null,
+      "input_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      },
+      "method": "algorithms/methods/whisperer_v11.py",
+      "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+      "numpy": "2.4.6",
+      "openblas_threads": "1",
+      "prepare_seconds": 498.57148,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "python": "3.11.13",
+      "requested_mode": "hybrid",
+      "sensitivity": {
+        "0.45": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "62d42826aef4c97483b2c42a9b6520fc22152df2e99fc5eab1c30c94624e9754",
+          "nonempty": 28,
+          "starts": 28,
+          "with_reference": 28
+        },
+        "0.55": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "abff257418663b3ca27bb08ee1f5fd0200377cda13ff89a25ead01c9940b436e",
+          "nonempty": 13,
+          "starts": 13,
+          "with_reference": 13
+        },
+        "0.65": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "c5c0c72bf82ecde315eaec391d0899e2348bc00b8d1f6235cfba7336cd2d1920",
+          "nonempty": 4,
+          "starts": 4,
+          "with_reference": 4
+        }
+      },
+      "single_goal_encode_mean_ms": 40.1076,
+      "start_source_rewards": {
+        "below_full": 5,
+        "full": 8
+      },
+      "terminal_rewards": {
+        "full": 646,
+        "partial": 341,
+        "zero": 13
+      },
+      "threshold": 0.55
+    }
+  },
+  "options": {},
+  "probe_sha256": "c87e1714490f184c3e2f6d01e4fc958cdaf96ac6dddd30644845fc743da6b36c",
+  "scope": "Free CPU diagnostics. ALFWorld goal only, other start templates reconstructed. Replay has no valid flags or ALFWorld/WebShop menus. Timings exclude transport and repeats.",
+  "script_sha256": "b434d6c62efec906ab2b56110f97cdb03fa95c06b56fbbda08b540068131d2c1"
+}

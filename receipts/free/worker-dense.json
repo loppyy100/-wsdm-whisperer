@@ -1,0 +1,91 @@
+{
+  "command": "/usr/bin/python3 -m tools.docker_checks",
+  "complete": true,
+  "domains": {
+    "alfworld": {
+      "default": {
+        "container_memory_bytes": {
+          "current": 863174656,
+          "limit": 8589934592,
+          "peak": 863174656
+        },
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "6525da7d1e1b940c42ba0a10db2b1a81275f0c010d00ca970b2adf70f213a97a",
+        "nonempty_starts": 50,
+        "prepare_with_ipc_s": 171.50509,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 39.7468,
+          "p50": 28.8698,
+          "p95": 34.3597
+        }
+      },
+      "mode": "dense",
+      "source_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      }
+    },
+    "hotpotqa": {
+      "default": {
+        "container_memory_bytes": {
+          "current": 803065856,
+          "limit": 8589934592,
+          "peak": 804167680
+        },
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "707b5923b4b3981e5505c4e25a91cbc2ead8144914cdefd705c1411005cebbf4",
+        "nonempty_starts": 19,
+        "prepare_with_ipc_s": 329.80214,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 67.3119,
+          "p50": 52.4002,
+          "p95": 63.2518
+        }
+      },
+      "mode": "dense",
+      "source_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      }
+    },
+    "webshop": {
+      "default": {
+        "container_memory_bytes": {
+          "current": 823713792,
+          "limit": 8589934592,
+          "peak": 824504320
+        },
+        "demonstration_states": 6,
+        "dev_starts": 50,
+        "guidance_sha256": "b78e872f0365ab22c3dece9f4ad77f58b8726e8384a8a8914d0fe85da35a9221",
+        "nonempty_starts": 13,
+        "prepare_with_ipc_s": 483.68641,
+        "stable_duplicates": 56,
+        "start_guidance_with_ipc_ms": {
+          "max": 124.6664,
+          "p50": 90.1472,
+          "p95": 113.2208
+        }
+      },
+      "mode": "dense",
+      "source_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      }
+    }
+  },
+  "image": {
+    "bytes": 1447620253,
+    "image_id": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "platform": "linux/amd64",
+    "tag": "loop-whisperer:v1.1"
+  },
+  "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+  "probe_sha256": "ddfff62a88b1c1e51966ce366b8024c7bc095ade0dae69b6a3e0f04818bd31c5",
+  "scope": "Starter JSON worker. First corpus episode and 50 starts per domain. ALFWorld goal only. Other initial templates reconstructed. No agent calls or scores.",
+  "script_sha256": "e3d9c6d330437b51f68384a80fa1dfe609216364b8f88b5c97e9bc339e18b345"
+}

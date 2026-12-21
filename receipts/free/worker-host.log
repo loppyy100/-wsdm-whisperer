@@ -1,0 +1,7 @@
+BGE UNAVAILABLE [alfworld] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+alfworld host_missing {'prepare_with_ipc_s': 0.1294, 'dev_starts': 50, 'nonempty_starts': 50, 'demonstration_states': 3, 'stable_duplicates': 53, 'guidance_sha256': '3e36e347b988b329a5c12722eb67c63375a129fbb1c9e72cc120ca2a0db564e0', 'start_guidance_with_ipc_ms': {'p50': 0.2054, 'p95': 0.4295, 'max': 1.0636}}
+BGE UNAVAILABLE [webshop] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+webshop host_missing {'prepare_with_ipc_s': 0.53165, 'dev_starts': 50, 'nonempty_starts': 12, 'demonstration_states': 6, 'stable_duplicates': 56, 'guidance_sha256': 'cb81ddee8c278df8f11de883079e4aaeb4174aad601adf5a9509b4aedd48902e', 'start_guidance_with_ipc_ms': {'p50': 0.4283, 'p95': 0.5924, 'max': 0.9565}}
+BGE UNAVAILABLE [hotpotqa] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+hotpotqa host_missing {'prepare_with_ipc_s': 0.34036, 'dev_starts': 50, 'nonempty_starts': 19, 'demonstration_states': 3, 'stable_duplicates': 53, 'guidance_sha256': '40088c04f950f77db03ff9447148450bc052ffee7fadd5c558760a6c6c205040', 'start_guidance_with_ipc_ms': {'p50': 0.2152, 'p95': 0.3254, 'max': 0.5812}}
+/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/free/worker-host_missing.json

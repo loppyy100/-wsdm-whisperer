@@ -1,0 +1,31 @@
+ Container agentic-a9510e9440-algorithm-1 Creating 
+ Container agentic-a9510e9440-algorithm-1 Created 
+ Container agentic-a9510e9440-algorithm-1 Starting 
+ Container agentic-a9510e9440-algorithm-1 Started 
+ Container agentic-a9510e9440-algorithm-1 Waiting 
+ Container agentic-a9510e9440-algorithm-1 Healthy 
+Algorithm filesystem, identity, capability and egress probes passed.
+ Container agentic-a9510e9440-official-run-fe23aa24691a Creating 
+ Container agentic-a9510e9440-official-run-fe23aa24691a Created 
+PASS two-container protocol: no_retrieval
+PASS two-container protocol: random
+PASS two-container protocol: bm25
+PASS two-container protocol: dense_static
+ Container agentic-a9510e9440-algorithm-1 Stopping 
+ Container agentic-a9510e9440-algorithm-1 Stopped 
+ Container agentic-a9510e9440-algorithm-1 Recreate 
+ Container agentic-a9510e9440-algorithm-1 Recreated 
+ Container agentic-a9510e9440-algorithm-1 Starting 
+ Container agentic-a9510e9440-algorithm-1 Started 
+ Container agentic-a9510e9440-algorithm-1 Waiting 
+ Container agentic-a9510e9440-algorithm-1 Healthy 
+PASS trusted-host algorithm-container replacement and recovery
+This probe is not a container-escape security audit.
+ Container agentic-a9510e9440-algorithm-1 Stopping 
+ Container agentic-a9510e9440-algorithm-1 Stopped 
+ Container agentic-a9510e9440-algorithm-1 Removing 
+ Container agentic-a9510e9440-algorithm-1 Removed 
+ Network agentic-a9510e9440_model_access Removing 
+ Network agentic-a9510e9440_algorithm_link Removing 
+ Network agentic-a9510e9440_model_access Removed 
+ Network agentic-a9510e9440_algorithm_link Removed 

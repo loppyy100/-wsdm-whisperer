@@ -1,0 +1,86 @@
+{
+  "checked_reset": true,
+  "steps": [
+    {
+      "call": 1,
+      "identical": true,
+      "valid": true
+    },
+    {
+      "call": 2,
+      "identical": true,
+      "valid": true
+    },
+    {
+      "call": 3,
+      "identical": true,
+      "valid": true
+    },
+    {
+      "call": 4,
+      "identical": true,
+      "valid": false
+    },
+    {
+      "call": 5,
+      "identical": true,
+      "valid": true
+    },
+    {
+      "call": 6,
+      "identical": true,
+      "valid": true
+    },
+    {
+      "call": 7,
+      "identical": true,
+      "valid": true
+    },
+    {
+      "call": 8,
+      "identical": true,
+      "valid": true
+    },
+    {
+      "call": 9,
+      "identical": true,
+      "valid": false
+    },
+    {
+      "call": 10,
+      "identical": true,
+      "valid": true
+    },
+    {
+      "call": 11,
+      "identical": true,
+      "valid": true
+    }
+  ],
+  "task_id": "webshop/dev/beauty/00514",
+  "score": 0.3333333333333333,
+  "success": false,
+  "components": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "r_price": true,
+    "w_att": 0.6666666666666666,
+    "w_price": 0.3333333333333333
+  },
+  "reconstructed_score": 0.3333333333333333,
+  "terminal_score_only": true,
+  "model_calls": 0,
+  "network": "none",
+  "submitted_externally": false,
+  "official_image": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63",
+  "source_trace": "resume-20261221-063328-E94PVI4c/gate2/webshop/official/20261220_223759_webshop_701adebe/traces.jsonl",
+  "trace_sha256": "c45aa85c8c3e54d6f2ea728c35a021360d2d6e20d3465bb5a115a10873289e74",
+  "engine_commit": "64fa2a5c15c7daa698b9ac93f5bb5437b634c9bd",
+  "source_pins": {
+    "web_agent_site/engine/goal.py": "9703c8583244e2041182eb14856186b998145ab16ce2ba9aef8cb680877c8ed5",
+    "web_agent_site/envs/web_agent_text_env.py": "97f338e08f34b809ed899cef3e29853def1620e10885ee0541766ff051788ca9"
+  },
+  "adapter_sha256": "6975b7addf5ceb1e96960427cee8d074e363067905a7a7dae4d386e24caeb2e9",
+  "base_adapter_sha256": "6968cbb5ef500c56346901b97eef9d64a66c8693ddee5c5c64d9277ad4bc4d79",
+  "script_sha256": "e060b44bf4773563590a2d105703e6c447758abcb25b881e8588c999d1b7989e"
+}

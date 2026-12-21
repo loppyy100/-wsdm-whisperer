@@ -1,0 +1,20 @@
+{
+  "bytes": 5680522464,
+  "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+  "free_after": 830966071296,
+  "free_before": 836569722880,
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "partial_at_start": 0,
+  "path": "/home/tobi/models/wsdm-qwen35-9b-q4km/Qwen3.5-9B-Q4_K_M.gguf",
+  "pointer": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/raw/99a1b2185534379e6e8b5ec869da25d3e7b3f73c/Qwen3.5-9B-Q4_K_M.gguf",
+  "reinstall": "python3 -m tools.local_fetch",
+  "remote_pointer_verified": true,
+  "repo": "unsloth/Qwen3.5-9B-GGUF",
+  "revision": "99a1b2185534379e6e8b5ec869da25d3e7b3f73c",
+  "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "source": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/99a1b2185534379e6e8b5ec869da25d3e7b3f73c/Qwen3.5-9B-Q4_K_M.gguf",
+  "started": "2026-12-20T14:05:36.490936+08:00",
+  "transfer_seconds": 317.802,
+  "verified": true,
+  "verified_at": "2026-12-20T14:11:02.302882+08:00"
+}

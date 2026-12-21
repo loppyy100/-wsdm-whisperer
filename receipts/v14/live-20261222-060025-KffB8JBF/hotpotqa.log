@@ -1,0 +1,85 @@
+2026-12-22T06:34:20+08:00 hotpotqa hotpotqa/dev/comparison/5a8f5a185542992414482a71 pinned inputs, images, local Qwen and limits verified
+Disposable configuration label unconfined_u:object_r:container_file_t:s0
+llama.cpp devices Available devices:
+  Vulkan0: AMD Radeon 760M Graphics (RADV PHOENIX) (8142 MiB, 6066 MiB free)
+2026-12-22T06:34:28+08:00 Qwen ready on loopback, no generation preflight
+2026-12-22T06:34:30+08:00 hotpotqa --smoke 1 preparing 1000 references, max 20 local calls
+{"at": "2026-12-22T06:39:53+08:00", "domain": "hotpotqa", "event": "request", "call": 1, "sha256": "cdaa663c3c7ce7bd051329a6e137df57ea9817e8fe391d641a4bda1ce23f7638", "messages": 2, "guidance": "", "retrieved_ids": [], "previous_action": null}
+{"at": "2026-12-22T06:40:04+08:00", "domain": "hotpotqa", "event": "response", "call": 1, "http_status": 200, "seconds": 11.442, "usage": {"completion_tokens": 34, "prompt_tokens": 787, "total_tokens": 821, "prompt_tokens_details": {"cached_tokens": 0}}, "sha256": "3276c290a1ca5e751e67a31a7adc0359656184d57213f95353c5a4d5391181d6", "halt": null}
+{"at": "2026-12-22T06:40:05+08:00", "domain": "hotpotqa", "event": "request", "call": 2, "sha256": "21f3d510ab5252e51ffddf7a619c811f62e44491daac1edc58f0384515bca653", "messages": 4, "guidance": "", "retrieved_ids": [], "previous_action": "search[Báiki publication]"}
+{"at": "2026-12-22T06:40:23+08:00", "domain": "hotpotqa", "event": "response", "call": 2, "http_status": 200, "seconds": 18.025, "usage": {"completion_tokens": 54, "prompt_tokens": 2148, "total_tokens": 2202, "prompt_tokens_details": {"cached_tokens": 820}}, "sha256": "3df888e952e6a5fc86834982cd6095e27b6310d560b186b777c12ca80c25ae9e", "halt": null}
+{"at": "2026-12-22T06:40:24+08:00", "domain": "hotpotqa", "event": "request", "call": 3, "sha256": "c36e9d5c9ba122a1bf623e61b305cde658d72618c1d4a0d9075e2ec011890578", "messages": 6, "guidance": "", "retrieved_ids": [], "previous_action": "read[24f04908cfe83817f164a56c]"}
+{"at": "2026-12-22T06:40:32+08:00", "domain": "hotpotqa", "event": "response", "call": 3, "http_status": 200, "seconds": 8.714, "usage": {"completion_tokens": 33, "prompt_tokens": 2687, "total_tokens": 2720, "prompt_tokens_details": {"cached_tokens": 2201}}, "sha256": "35b72719cf028c21aae5bb98e0f86e9b743a344d9f41088d9332566542ddf1e6", "halt": null}
+{"at": "2026-12-22T06:40:32+08:00", "domain": "hotpotqa", "event": "request", "call": 4, "sha256": "903daefe4e99e86b9c0f970b7f738c5b8441cd582f6a7ae4a98e055322755515", "messages": 8, "guidance": "", "retrieved_ids": [], "previous_action": "search[Sick publication]"}
+{"at": "2026-12-22T06:40:52+08:00", "domain": "hotpotqa", "event": "response", "call": 4, "http_status": 200, "seconds": 19.724, "usage": {"completion_tokens": 54, "prompt_tokens": 4249, "total_tokens": 4303, "prompt_tokens_details": {"cached_tokens": 2719}}, "sha256": "5b3dd40d1079d5ff1a6c90782a06cfc28cf4c11393639ec5ccf31c61fafd2a60", "halt": null}
+{"at": "2026-12-22T06:40:52+08:00", "domain": "hotpotqa", "event": "request", "call": 5, "sha256": "4798faf349d43d531ddccbf49502a29e27618a9e2dfc5d4a196880d8a01e010f", "messages": 10, "guidance": "Finish with ONLY the shortest exact evidence phrase copied from the text, including hyphenated modifiers. No sentence, no explanation. Format: finish[<exact phrase>].", "retrieved_ids": [], "previous_action": "read[6a9c2bca67c69a4a9f0d177e]"}
+{"at": "2026-12-22T06:41:30+08:00", "domain": "hotpotqa", "event": "response", "call": 5, "http_status": 200, "seconds": 37.744, "usage": {"completion_tokens": 6, "prompt_tokens": 5034, "total_tokens": 5040, "prompt_tokens_details": {"cached_tokens": 0}}, "sha256": "ec2f6eafeb49d28fcc6e218c85616c2e6b659a4d32ed1e2fe3fe4df4c8856fbf", "halt": null}
+{
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "domain": "hotpotqa",
+  "started": "2026-12-22T06:34:20+08:00",
+  "method": "algorithms/methods/whisperer_v14.py",
+  "images": {
+    "algorithm": "sha256:feb8128942367b776c07d371cf55dcaac10187f7a02b796d6ced1820cd2122a0",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "cap": 20,
+  "passed": false,
+  "calls": 5,
+  "paid_calls": 0,
+  "submissions": 0,
+  "rankable": false,
+  "prior_gate_sha256": "27e79709659a93d74e0c4c30a746740426c54137a7b7aa65f87d2c6d9987f738",
+  "official_exit": 0,
+  "server_alive": true,
+  "task_id": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+  "success": false,
+  "status": "failed",
+  "score": 0.0,
+  "official_termination": "model_stopped",
+  "error": null,
+  "loop_period": 0,
+  "termination": "model_stopped",
+  "http_status": [
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "actions": [
+    "search[B\u00e1iki publication]",
+    "read[24f04908cfe83817f164a56c]",
+    "search[Sick publication]",
+    "read[6a9c2bca67c69a4a9f0d177e]"
+  ],
+  "valid_actions": 4,
+  "fallback": false,
+  "invalid_actions": 0,
+  "input_tokens": 14905,
+  "output_tokens": 181,
+  "reasoning_tokens": 0,
+  "thinking_visible": false,
+  "guidance_nonempty": 1,
+  "guidance_rendered": 1,
+  "official_requests": 5,
+  "official_responses": 5,
+  "attempts": 1,
+  "controls_ok": true,
+  "preparation_seconds": 315.59592612399865,
+  "episode_seconds": 98.45326132300397,
+  "traces_sha256": "ff31af40170d7d40816f6b50dfbe8ac527d34eda058c843b7b31fec7bb023fe6",
+  "official_summary": {
+    "expected_tasks": 1,
+    "attempted_tasks": 1,
+    "complete": true,
+    "primary_metric": "score",
+    "score": 0.0,
+    "successful_tasks": 0,
+    "errors": 0,
+    "rankable": false
+  },
+  "guard_stop": null,
+  "blocked_before_qwen": 0,
+  "finished": "2026-12-22T06:41:35+08:00"
+}

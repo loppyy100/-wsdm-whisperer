@@ -1,0 +1,16 @@
+{
+  "algorithms/__init__.py": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+  "algorithms/base.py": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+  "algorithms/protocol.py": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+  "algorithms/service.py": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+  "algorithms/baselines/no_retrieval.py": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+  "algorithms/baselines/random.py": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+  "algorithms/baselines/dense_static.py": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+  "algorithms/baselines/bm25.py": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+  "algorithms/methods/example.py": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+  "algorithms/methods/whisperer.py": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+  "docker/Dockerfile.algorithm": "3c7f5178fef10ecdbae33fa88e643ca404ef95e0175fe364e96603f8c4d09039",
+  "docker/requirements.algorithm.txt": "eb570cdfa91691a267c3b58d14ccdd71b15fd1b59c05d8f46837e3f98b38c927",
+  ".dockerignore": "d6abff1de37d14901ca1fa62762b0556ff02aeaf66f93e4e7e4eac49b5d6167d",
+  "README.md": "631c39500daad6ae6bc3428ecc117e8ab3c8245a6c43d5d8a21ded2c3016aff7"
+}

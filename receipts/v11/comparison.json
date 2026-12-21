@@ -1,0 +1,179 @@
+{
+  "command": "OPENBLAS_NUM_THREADS=1 /home/tobi/pytorch-env/bin/python -m tools.compare_v11",
+  "domains": {
+    "alfworld": {
+      "data_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      },
+      "v11_default_worker": {
+        "nonempty": 50,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "v11_lexical_worker": {
+        "nonempty": 50,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "v11_start_coverage": {
+        "0.14": {
+          "example_requires_holding_before_pickup": 0,
+          "n": 50,
+          "nonempty": 50
+        },
+        "0.24": {
+          "example_requires_holding_before_pickup": 0,
+          "n": 50,
+          "nonempty": 50
+        },
+        "0.34": {
+          "example_requires_holding_before_pickup": 0,
+          "n": 50,
+          "nonempty": 50
+        }
+      },
+      "v1_start_coverage": {
+        "0.14": {
+          "example_requires_holding_before_pickup": 6,
+          "n": 50,
+          "nonempty": 50
+        },
+        "0.24": {
+          "example_requires_holding_before_pickup": 6,
+          "n": 50,
+          "nonempty": 50
+        },
+        "0.34": {
+          "example_requires_holding_before_pickup": 6,
+          "n": 50,
+          "nonempty": 50
+        }
+      }
+    },
+    "hotpotqa": {
+      "data_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      },
+      "v11_default_worker": {
+        "nonempty": 19,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "v11_lexical_worker": {
+        "nonempty": 19,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "v11_start_coverage": {
+        "0.14": {
+          "n": 50,
+          "nonempty": 42,
+          "source_without_read": 28
+        },
+        "0.24": {
+          "n": 50,
+          "nonempty": 19,
+          "source_without_read": 12
+        },
+        "0.34": {
+          "n": 50,
+          "nonempty": 5,
+          "source_without_read": 3
+        }
+      },
+      "v1_start_coverage": {
+        "0.14": {
+          "n": 50,
+          "nonempty": 42,
+          "source_without_read": 28
+        },
+        "0.24": {
+          "n": 50,
+          "nonempty": 19,
+          "source_without_read": 12
+        },
+        "0.34": {
+          "n": 50,
+          "nonempty": 5,
+          "source_without_read": 3
+        }
+      }
+    },
+    "webshop": {
+      "changed_dev_start_reference": 0,
+      "data_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      },
+      "dev_price_limits_found": 50,
+      "mined_rules_using_option": 0,
+      "observed_purchase_choices": {
+        "episodes": 1000,
+        "episodes_with_options": 703,
+        "exact_group_value_match": 1000,
+        "explicit_values": 1113,
+        "price_clause_count": 984
+      },
+      "shipped_rule_file": false,
+      "v11_default_worker": {
+        "nonempty": 12,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "v11_lexical_worker": {
+        "nonempty": 12,
+        "resets": 50,
+        "stable_duplicates": 50
+      },
+      "v11_sources": {
+        "below_full": 5,
+        "full": 7,
+        "silent": 38
+      },
+      "v11_start_coverage": {
+        "0.45": {
+          "n": 50,
+          "nonempty": 27
+        },
+        "0.55": {
+          "n": 50,
+          "nonempty": 12
+        },
+        "0.65": {
+          "n": 50,
+          "nonempty": 4
+        }
+      },
+      "v1_sources": {
+        "below_full": 5,
+        "full": 7,
+        "silent": 38
+      },
+      "v1_start_coverage": {
+        "0.45": {
+          "n": 50,
+          "nonempty": 27
+        },
+        "0.55": {
+          "n": 50,
+          "nonempty": 12
+        },
+        "0.65": {
+          "n": 50,
+          "nonempty": 4
+        }
+      }
+    }
+  },
+  "scope": "Real public data. Lexical-only start comparison and default worker duplicate checks. ALFWorld goal only. Other initial views reconstructed. No scored agent calls.",
+  "sha256": {
+    "algorithms/methods/shop_v11.py": "0eb66617232c6e9b1ae17832231856d86f47127f21a22939e1a8081854b40279",
+    "algorithms/methods/whisperer.py": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+    "algorithms/methods/whisperer_v11.py": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+    "algorithms/service.py": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+    "tools/compare_v11.py": "2c86816543e5576d2c1337bf9b8e294bee93703610c8217b108ff04a6202a7e7",
+    "tools/distill.py": "e3b87117621f842a2afb7bbb5cf3028569c9f2130ff7ac97ccf903f2af393d72"
+  }
+}

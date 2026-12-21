@@ -1,0 +1,8 @@
+{
+  "byte_identical_to_v1_archive": true,
+  "frozen_method": "algorithms/methods/whisperer.py",
+  "prior_algorithm_files_unchanged": true,
+  "prior_archive": "loop-v1-audit-review.zip",
+  "prior_sha256": "113e3009dd826c171d5dc67111114869bd5963ac7ecca73c842bf4b2d47cdccb",
+  "sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872"
+}

@@ -1,0 +1,9 @@
+<tool_call>
+<function=alfworld_step>
+<parameter=action>
+go to dresser 1
+</parameter>
+</function>
+</tool_call><|im_end|> [end of text]
+
+

@@ -1,0 +1,83 @@
+{
+  "config_sha256": "b1abf872392ade4918cc0af47689b47e8eaa9ff6602ffc235c961bdf511465ec",
+  "coverage_source": "receipts/free/docker-summary.json, previous 50 reconstructed starts per domain",
+  "default_sha256": "8e0d6a4546e8b09a049222136185602dfa76741694c2a90717e4f779b0621396",
+  "direct_profile_coverage": {
+    "alfworld": {
+      "default": 0.24,
+      "starts_per_50": {
+        "0.14": 50,
+        "0.24": 50,
+        "0.34": 50
+      }
+    },
+    "hotpotqa": {
+      "default": 0.24,
+      "starts_per_50": {
+        "0.14": 42,
+        "0.24": 19,
+        "0.34": 5
+      }
+    },
+    "webshop": {
+      "default": 0.55,
+      "starts_per_50": {
+        "0.45": 28,
+        "0.55": 13,
+        "0.65": 4
+      }
+    }
+  },
+  "domains": [
+    "alfworld",
+    "webshop",
+    "hotpotqa"
+  ],
+  "endpoint": "http://127.0.0.1:18081/v1/chat/completions",
+  "expected_model": {
+    "bytes": 5680522464,
+    "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+    "path": "/home/tobi/models/wsdm-qwen35-9b-q4km/Qwen3.5-9B-Q4_K_M.gguf",
+    "pointer": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/raw/99a1b2185534379e6e8b5ec869da25d3e7b3f73c/Qwen3.5-9B-Q4_K_M.gguf",
+    "repo": "unsloth/Qwen3.5-9B-GGUF",
+    "revision": "99a1b2185534379e6e8b5ec869da25d3e7b3f73c",
+    "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+    "source": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/99a1b2185534379e6e8b5ec869da25d3e7b3f73c/Qwen3.5-9B-Q4_K_M.gguf"
+  },
+  "expected_server": {
+    "ctx_size": 16384,
+    "jinja": true,
+    "port": 18081,
+    "reasoning": "off",
+    "sha256": "61147712f4001a5fa387078db1e6ede684d89a53477733c439caef63d34f1110",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12000/llama-b12000-bin-ubuntu-vulkan-x64.tar.gz"
+  },
+  "gguf_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "images": {
+    "algorithm": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "launch": "bash tools/local_qwen.sh",
+  "local_server_only": true,
+  "method": "algorithms/methods/whisperer_v11.py",
+  "model": "qwen3.5-9b-q4_k_m-local",
+  "options": {},
+  "paid_providers_allowed": false,
+  "rankable": false,
+  "reinstall_model": "python3 -m tools.local_fetch",
+  "require_first_success": true,
+  "smoke_count_per_domain": 1,
+  "source_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+  "timeouts_seconds": {
+    "episode": 3600,
+    "request": 900
+  },
+  "tools_sha256": {
+    "fedora_verify.py": "aabad0646b59f5ada24fec9eaf04896112c1997d54e890991321559e78f033e7",
+    "local_fetch.py": "61c7aea8a6626cebf2f29d8de2127ef15ab1f36d741651fd727f25d949cf4ee5",
+    "local_qwen.sh": "151a1576b6b004cf51f27f8e00d884da75180871e7d720ce14c2a7e399ca91a0",
+    "local_server.py": "bef62c6c62c176515c8f67e9f1ecd5afb14945481f8a5eaae23de3b0fbc6533d",
+    "local_smoke.py": "3183a84d7b61f8237bea2209f28f54069c69cec589d4892a21d030ad63c7c196"
+  }
+}

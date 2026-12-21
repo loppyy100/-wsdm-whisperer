@@ -1,0 +1,24 @@
+# For review only. No authorization. Not for scored evaluations.
+model:
+  provider: OpenAI
+  name: Qwen/Qwen3.5-9B:deepinfra
+  base_url: https://router.huggingface.co/v1
+  temperature: 0.0
+  max_tokens: 2048
+  request_timeout_seconds: 120
+  api_key_env: MODEL_API_KEY
+  extra_body:
+    reasoning_effort: none
+    chat_template_kwargs:
+      enable_thinking: false
+algorithm:
+  endpoint: http://algorithm:8765
+  options: {}
+data:
+  seed: 42
+limits:
+  max_actions: 50
+  max_model_calls: 3
+  episode_timeout_seconds: 300
+output:
+  directory: results

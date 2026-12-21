@@ -1,0 +1,221 @@
+{
+  "command": "/home/tobi/pytorch-env/bin/python -m tools.measure --model-path downloads/bge-base-en-v1.5 --require-dense",
+  "docker": null,
+  "domains": {
+    "alfworld": {
+      "after_prepare_mib": {
+        "VmHWM": 44.55,
+        "VmRSS": 44.55
+      },
+      "before_prepare_mib": {
+        "VmHWM": 38.0,
+        "VmRSS": 37.78
+      },
+      "default_guidance_ms": {
+        "max": 0.4201,
+        "p50": 0.1201,
+        "p95": 0.1304
+      },
+      "default_reset_ms": {
+        "max": 0.3355,
+        "p50": 0.1511,
+        "p95": 0.1713
+      },
+      "domain": "alfworld",
+      "effective_mode": "bm25",
+      "end_mib": {
+        "VmHWM": 46.4,
+        "VmRSS": 46.4
+      },
+      "fallback": "FileNotFoundError Missing BGE asset tokenizer.json",
+      "input_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      },
+      "method": "algorithms/methods/whisperer_v11.py",
+      "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "prepare_seconds": 0.09859,
+      "python": "3.15.3",
+      "requested_mode": "hybrid",
+      "sensitivity": {
+        "0.14": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "b5bcb4502f77abea7b84475f641994915d1b0d8fd768d536e49b0b5cf3170671",
+          "holding_before_pickup": 0,
+          "nonempty": 50,
+          "starts": 50,
+          "with_reference": 50
+        },
+        "0.24": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "b5bcb4502f77abea7b84475f641994915d1b0d8fd768d536e49b0b5cf3170671",
+          "holding_before_pickup": 0,
+          "nonempty": 50,
+          "starts": 50,
+          "with_reference": 50
+        },
+        "0.34": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "b5bcb4502f77abea7b84475f641994915d1b0d8fd768d536e49b0b5cf3170671",
+          "holding_before_pickup": 0,
+          "nonempty": 50,
+          "starts": 50,
+          "with_reference": 50
+        }
+      },
+      "start_source_rewards": {},
+      "threshold": 0.24
+    },
+    "hotpotqa": {
+      "after_prepare_mib": {
+        "VmHWM": 78.32,
+        "VmRSS": 78.32
+      },
+      "before_prepare_mib": {
+        "VmHWM": 72.49,
+        "VmRSS": 60.4
+      },
+      "default_guidance_ms": {
+        "max": 0.4822,
+        "p50": 0.1521,
+        "p95": 0.2052
+      },
+      "default_reset_ms": {
+        "max": 0.5923,
+        "p50": 0.3115,
+        "p95": 0.4658
+      },
+      "domain": "hotpotqa",
+      "effective_mode": "bm25",
+      "end_mib": {
+        "VmHWM": 79.83,
+        "VmRSS": 79.83
+      },
+      "fallback": "FileNotFoundError Missing BGE asset tokenizer.json",
+      "input_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      },
+      "method": "algorithms/methods/whisperer_v11.py",
+      "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "prepare_seconds": 0.21182,
+      "python": "3.15.3",
+      "requested_mode": "hybrid",
+      "sensitivity": {
+        "0.14": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "8ed080fef7cbac8be1a0d1aa495850537989362394d189466be2306aabc48c95",
+          "nonempty": 42,
+          "starts": 42,
+          "with_reference": 42
+        },
+        "0.24": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "bad202a2f0b81981bb46d154bb548e2d8a6a9a140540e10c155839c211e1b00c",
+          "nonempty": 19,
+          "starts": 19,
+          "with_reference": 19
+        },
+        "0.34": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "64bd03705820a1c737cb19d75eecf1b2693016864d5f71b69ca6b6212a50ad0c",
+          "nonempty": 5,
+          "starts": 5,
+          "with_reference": 5
+        }
+      },
+      "start_source_rewards": {},
+      "threshold": 0.24
+    },
+    "webshop": {
+      "after_prepare_mib": {
+        "VmHWM": 86.75,
+        "VmRSS": 86.75
+      },
+      "before_prepare_mib": {
+        "VmHWM": 81.29,
+        "VmRSS": 62.68
+      },
+      "default_guidance_ms": {
+        "max": 0.8099,
+        "p50": 0.3252,
+        "p95": 0.3742
+      },
+      "default_reset_ms": {
+        "max": 2.2347,
+        "p50": 0.5076,
+        "p95": 0.5769
+      },
+      "domain": "webshop",
+      "effective_mode": "bm25",
+      "end_mib": {
+        "VmHWM": 88.61,
+        "VmRSS": 88.61
+      },
+      "fallback": "FileNotFoundError Missing BGE asset tokenizer.json",
+      "input_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      },
+      "method": "algorithms/methods/whisperer_v11.py",
+      "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "prepare_seconds": 0.38185,
+      "python": "3.15.3",
+      "requested_mode": "hybrid",
+      "sensitivity": {
+        "0.45": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "18dfd1649060a8d14e3a605bd806bb92654c0f0ef81ec28e540fa3749b6364ae",
+          "nonempty": 27,
+          "starts": 27,
+          "with_reference": 27
+        },
+        "0.55": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "16fb7a1a0dae7cd58a080bd75f713fa4a691dfbe17f556f0bbb6d72e8db2d80b",
+          "nonempty": 12,
+          "starts": 12,
+          "with_reference": 12
+        },
+        "0.65": {
+          "calls": 50,
+          "episodes": 50,
+          "guidance_sha256": "c5c0c72bf82ecde315eaec391d0899e2348bc00b8d1f6235cfba7336cd2d1920",
+          "nonempty": 4,
+          "starts": 4,
+          "with_reference": 4
+        }
+      },
+      "start_source_rewards": {
+        "below_full": 5,
+        "full": 7
+      },
+      "terminal_rewards": {
+        "full": 646,
+        "partial": 341,
+        "zero": 13
+      },
+      "threshold": 0.55
+    }
+  },
+  "options": {
+    "model_path": "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/downloads/bge-base-en-v1.5"
+  },
+  "probe_sha256": "c87e1714490f184c3e2f6d01e4fc958cdaf96ac6dddd30644845fc743da6b36c",
+  "scope": "Free CPU diagnostics. ALFWorld goal only, other start templates reconstructed. Replay has no valid flags or ALFWorld/WebShop menus. Timings exclude transport and repeats.",
+  "script_sha256": "b434d6c62efec906ab2b56110f97cdb03fa95c06b56fbbda08b540068131d2c1"
+}

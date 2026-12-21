@@ -1,0 +1,54 @@
+{
+  "base": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+  "bytes": 1447662370,
+  "command": [
+    "docker",
+    "build",
+    "--platform=linux/amd64",
+    "--network=none",
+    "--pull=false",
+    "--progress=plain",
+    "--tag",
+    "loop-whisperer:v1.3",
+    "."
+  ],
+  "dockerfile": "FROM loop-whisperer:v1.2\nCOPY whisperer_v13.py shop_v13.py /app/algorithms/methods/\n",
+  "image_checks": {
+    "files": {
+      "algorithms/__init__.py": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+      "algorithms/base.py": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+      "algorithms/baselines/bm25.py": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+      "algorithms/baselines/dense_static.py": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+      "algorithms/baselines/no_retrieval.py": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+      "algorithms/baselines/random.py": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+      "algorithms/methods/example.py": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+      "algorithms/methods/shop_v11.py": "0eb66617232c6e9b1ae17832231856d86f47127f21a22939e1a8081854b40279",
+      "algorithms/methods/shop_v13.py": "c69440ed3f123d401798e3d5b49bf936f7fd142100e9608010eb2e626adb0b78",
+      "algorithms/methods/whisperer.py": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+      "algorithms/methods/whisperer_v11.py": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+      "algorithms/methods/whisperer_v12.py": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+      "algorithms/methods/whisperer_v13.py": "b3f031b4293b2d98bd53d949a32cff5a20ab5fe5e3ee1b58fa4c83b4acbc74b7",
+      "algorithms/protocol.py": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+      "algorithms/service.py": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861"
+    },
+    "instances": {
+      "alfworld": {
+        "mode": "hybrid",
+        "module": "algorithms.methods.whisperer_v12",
+        "threshold": 0.24
+      },
+      "hotpotqa": {
+        "mode": "hybrid",
+        "module": "algorithms.methods.whisperer_v13",
+        "threshold": 0.24
+      },
+      "webshop": {
+        "mode": "hybrid",
+        "module": "algorithms.methods.whisperer_v13",
+        "threshold": 0.55
+      }
+    }
+  },
+  "image_id": "sha256:c120b0aab1963db310e33a077a074303b9b521774e0548278bd715338fffe5af",
+  "tag": "loop-whisperer:v1.3"
+}

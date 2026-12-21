@@ -1,0 +1,28 @@
+{
+  "algorithm_file_count": 13,
+  "all_algorithm_files_match_v12_build": true,
+  "baseline_sha256": "c05db5d378286e82514328e507ebe6d061f396219c7f707695ac2d00435ae4bb",
+  "before_matches_after": true,
+  "checked_at": "2026-12-21T07:21:03+08:00",
+  "models_deleted": 0,
+  "new_algorithm_files": 0,
+  "new_builds": 0,
+  "new_paid_calls": 0,
+  "new_qwen_generations": 0,
+  "new_submissions": 0,
+  "offline_replay_images": {
+    "algorithm": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "evaluator": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "previous_manifests_verified": {
+    "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/SHA256SUMS": 49,
+    "receipts/v12/resume-20261221-063328-E94PVI4c/SHA256SUMS": 58
+  },
+  "scope": "Diagnostics only. Prior receipts were validated with sha256sum -c. Images were inspected locally.",
+  "threshold_sweeps": 0,
+  "unchanged_thresholds": {
+    "alfworld": 0.24,
+    "hotpotqa": 0.24,
+    "webshop": 0.55
+  }
+}

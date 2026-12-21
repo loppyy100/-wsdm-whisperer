@@ -1,0 +1,1240 @@
+{
+  "budget_violations": 0,
+  "calls": 62,
+  "domains": {
+    "alfworld": {
+      "blocked_before_qwen": 0,
+      "bm25": {
+        "eligible": 166,
+        "threshold": 0.24
+      },
+      "calls": [
+        {
+          "actions_before": 0,
+          "bound": 30,
+          "budget": 72,
+          "call": 1,
+          "originally_blocked": false,
+          "previous_action": null,
+          "retrieval_calls": 1,
+          "retrieved_ids": [
+            "json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-323/trial_T20190908_024036_061391"
+          ],
+          "text": "Find and take the bowl first. Then use the desklamp while holding it.",
+          "tokens": 17,
+          "trigger": "start",
+          "v13": {
+            "retrieved_ids": [
+              "json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-323/trial_T20190908_024036_061391"
+            ],
+            "text": "Find and take the bowl first. Then use the desklamp while holding it."
+          },
+          "v13_tokens": 17
+        },
+        {
+          "actions_before": 1,
+          "bound": 33,
+          "budget": 72,
+          "call": 2,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 1,
+          "retrieved_ids": [
+            "json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-323/trial_T20190908_024036_061391"
+          ],
+          "text": "Try \"take bowl 1 from desk 1\" if still listed. Check the result.",
+          "tokens": 19,
+          "trigger": "subgoal",
+          "v13": {
+            "retrieved_ids": [
+              "json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-323/trial_T20190908_024036_061391"
+            ],
+            "text": "Try \"take bowl 1 from desk 1\" if still listed. Check the result."
+          },
+          "v13_tokens": 19
+        },
+        {
+          "actions_before": 2,
+          "bound": 72,
+          "budget": 72,
+          "call": 3,
+          "originally_blocked": false,
+          "previous_action": "take bowl 1 from desk 1",
+          "retrieval_calls": 1,
+          "retrieved_ids": [
+            "json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-307/trial_T20190908_204915_583447"
+          ],
+          "text": "Keep bowl 1. Look for the desklamp. Try \"go to dresser 1\". Use the lamp when listed. Checking the object alone cannot turn it on.",
+          "tokens": 35,
+          "trigger": "subgoal",
+          "v13": {
+            "retrieved_ids": [
+              "json_2.1.1/train/look_at_obj_in_light-Bowl-None-DeskLamp-307/trial_T20190908_204915_583447"
+            ],
+            "text": "Keep bowl 1. Look for the desklamp. Try \"go to dresser 1\". Use the lamp when listed. Checking the object alone cannot turn it on."
+          },
+          "v13_tokens": 35
+        },
+        {
+          "actions_before": 3,
+          "bound": 0,
+          "budget": 72,
+          "call": 4,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 4,
+          "bound": 0,
+          "budget": 72,
+          "call": 5,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 5,
+          "bound": 0,
+          "budget": 72,
+          "call": 6,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 6,
+          "bound": 0,
+          "budget": 72,
+          "call": 7,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 7,
+          "bound": 0,
+          "budget": 72,
+          "call": 8,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 8,
+          "bound": 72,
+          "budget": 72,
+          "call": 9,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Loop. Keep bowl 1. Look for the desklamp. Try \"go to shelf 2\". Use the lamp when listed. Checking the object alone cannot turn it on.",
+          "tokens": 37,
+          "trigger": "loop-3",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Loop. Keep bowl 1. Look for the desklamp. Try \"go to shelf 2\". Use the lamp when listed. Checking the object alone cannot turn it on."
+          },
+          "v13_tokens": 37
+        },
+        {
+          "actions_before": 9,
+          "bound": 0,
+          "budget": 72,
+          "call": 10,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 10,
+          "bound": 0,
+          "budget": 72,
+          "call": 11,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 11,
+          "bound": 0,
+          "budget": 72,
+          "call": 12,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 12,
+          "bound": 0,
+          "budget": 72,
+          "call": 13,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 13,
+          "bound": 0,
+          "budget": 72,
+          "call": 14,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 14,
+          "bound": 72,
+          "budget": 72,
+          "call": 15,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Loop. Keep bowl 1. Look for the desklamp. Try \"go to shelf 3\". Use the lamp when listed. Checking the object alone cannot turn it on.",
+          "tokens": 37,
+          "trigger": "loop-3",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Loop. Keep bowl 1. Look for the desklamp. Try \"go to shelf 3\". Use the lamp when listed. Checking the object alone cannot turn it on."
+          },
+          "v13_tokens": 37
+        },
+        {
+          "actions_before": 15,
+          "bound": 0,
+          "budget": 72,
+          "call": 16,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 16,
+          "bound": 0,
+          "budget": 72,
+          "call": 17,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 17,
+          "bound": 0,
+          "budget": 72,
+          "call": 18,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 18,
+          "bound": 0,
+          "budget": 72,
+          "call": 19,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 19,
+          "bound": 0,
+          "budget": 72,
+          "call": 20,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 20,
+          "bound": 48,
+          "budget": 48,
+          "call": 21,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Loop. Keep bowl 1. Try \"go to shelf 4\" to find the desklamp. Use the lamp when listed.",
+          "tokens": 28,
+          "trigger": "loop-3",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Loop. Keep bowl 1. Try \"go to shelf 4\" to find the desklamp. Use the lamp when listed."
+          },
+          "v13_tokens": 28
+        },
+        {
+          "actions_before": 21,
+          "bound": 0,
+          "budget": 48,
+          "call": 22,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 22,
+          "bound": 0,
+          "budget": 48,
+          "call": 23,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 23,
+          "bound": 0,
+          "budget": 48,
+          "call": 24,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 24,
+          "bound": 0,
+          "budget": 48,
+          "call": 25,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 25,
+          "bound": 0,
+          "budget": 48,
+          "call": 26,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 26,
+          "bound": 48,
+          "budget": 48,
+          "call": 27,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Loop. Keep bowl 1. Try \"go to shelf 5\" to find the desklamp. Use the lamp when listed.",
+          "tokens": 28,
+          "trigger": "loop-3",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Loop. Keep bowl 1. Try \"go to shelf 5\" to find the desklamp. Use the lamp when listed."
+          },
+          "v13_tokens": 28
+        },
+        {
+          "actions_before": 27,
+          "bound": 0,
+          "budget": 48,
+          "call": 28,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 28,
+          "bound": 0,
+          "budget": 48,
+          "call": 29,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 29,
+          "bound": 0,
+          "budget": 48,
+          "call": 30,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 30,
+          "bound": 0,
+          "budget": 48,
+          "call": 31,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 31,
+          "bound": 0,
+          "budget": 48,
+          "call": 32,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 32,
+          "bound": 48,
+          "budget": 48,
+          "call": 33,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Loop. Keep bowl 1. Try \"go to shelf 6\" to find the desklamp. Use the lamp when listed.",
+          "tokens": 28,
+          "trigger": "loop-3",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Loop. Keep bowl 1. Try \"go to shelf 6\" to find the desklamp. Use the lamp when listed."
+          },
+          "v13_tokens": 28
+        },
+        {
+          "actions_before": 33,
+          "bound": 0,
+          "budget": 48,
+          "call": 34,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 34,
+          "bound": 0,
+          "budget": 48,
+          "call": 35,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 35,
+          "bound": 0,
+          "budget": 48,
+          "call": 36,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 36,
+          "bound": 0,
+          "budget": 30,
+          "call": 37,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 37,
+          "bound": 0,
+          "budget": 30,
+          "call": 38,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 38,
+          "bound": 30,
+          "budget": 30,
+          "call": 39,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Loop. Find desklamp. Try \"go to bed 1\".",
+          "tokens": 15,
+          "trigger": "loop-3",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Loop. Find desklamp. Try \"go to bed 1\"."
+          },
+          "v13_tokens": 15
+        },
+        {
+          "actions_before": 39,
+          "bound": 0,
+          "budget": 30,
+          "call": 40,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 40,
+          "bound": 0,
+          "budget": 30,
+          "call": 41,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 41,
+          "bound": 0,
+          "budget": 30,
+          "call": 42,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 42,
+          "bound": 0,
+          "budget": 30,
+          "call": 43,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 43,
+          "bound": 0,
+          "budget": 30,
+          "call": 44,
+          "originally_blocked": false,
+          "previous_action": "go to desk 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 44,
+          "bound": 28,
+          "budget": 30,
+          "call": 45,
+          "originally_blocked": false,
+          "previous_action": "examine bowl 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Loop. Keep bowl 1. Use the desklamp when listed.",
+          "tokens": 15,
+          "trigger": "loop-3",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Loop. Keep bowl 1. Use the desklamp when listed."
+          },
+          "v13_tokens": 15
+        },
+        {
+          "actions_before": 45,
+          "bound": 0,
+          "budget": 30,
+          "call": 46,
+          "originally_blocked": false,
+          "previous_action": "go to shelf 1",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "steady",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        }
+      ],
+      "corpus_sha256": "bbf5c7832cbd869cc6a683c62d051064e647930d83b981965b11fae8a5a79e42",
+      "duplicate_checks": 46,
+      "hybrid": {
+        "duplicate_checks": 46,
+        "fallback": false,
+        "image": "sha256:feb8128942367b776c07d371cf55dcaac10187f7a02b796d6ced1820cd2122a0",
+        "matches_bm25": 46,
+        "options": {},
+        "prepare_seconds": 299.773
+      },
+      "nonempty": [
+        1,
+        2,
+        3,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39,
+        45
+      ],
+      "original_model_calls": 46,
+      "references": 1000,
+      "task": "json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274",
+      "trace": "receipts/local-qwen/run-x2i1h8s3/alfworld/official/20261220_061139_alfworld_2b2a62e9/traces.jsonl",
+      "trace_sha256": "dff2e1d6810f605465b974778e532c134f8200492c131ece8bf0b0c97b116d5f"
+    },
+    "hotpotqa": {
+      "blocked_before_qwen": 0,
+      "bm25": {
+        "eligible": 0,
+        "threshold": 0.24
+      },
+      "calls": [
+        {
+          "actions_before": 0,
+          "bound": 0,
+          "budget": 72,
+          "call": 1,
+          "originally_blocked": false,
+          "previous_action": null,
+          "retrieval_calls": 1,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "start",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 1,
+          "bound": 0,
+          "budget": 72,
+          "call": 2,
+          "originally_blocked": false,
+          "previous_action": "search[B\u00e1iki publication]",
+          "retrieval_calls": 1,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "subgoal",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 2,
+          "bound": 0,
+          "budget": 72,
+          "call": 3,
+          "originally_blocked": false,
+          "previous_action": "read[24f04908cfe83817f164a56c]",
+          "retrieval_calls": 1,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "subgoal",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 3,
+          "bound": 0,
+          "budget": 72,
+          "call": 4,
+          "originally_blocked": false,
+          "previous_action": "search[Sick publication]",
+          "retrieval_calls": 1,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "subgoal",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 4,
+          "bound": 34,
+          "budget": 72,
+          "call": 5,
+          "originally_blocked": false,
+          "previous_action": "read[6a9c2bca67c69a4a9f0d177e]",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Finish with ONLY the shortest exact evidence phrase copied from the text, including hyphenated modifiers. No sentence, no explanation. Format: finish[<exact phrase>].",
+          "tokens": 34,
+          "trigger": "phrase",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Compare both first. In finish, copy the full evidence phrase with modifiers and punctuation."
+          },
+          "v13_tokens": 17
+        }
+      ],
+      "corpus_sha256": "b58ee6163e63a966218807bf1cadf057afb484d6ea2be086bc9dde3e3cc2336b",
+      "duplicate_checks": 5,
+      "hybrid": {
+        "duplicate_checks": 5,
+        "fallback": false,
+        "image": "sha256:feb8128942367b776c07d371cf55dcaac10187f7a02b796d6ced1820cd2122a0",
+        "matches_bm25": 5,
+        "options": {},
+        "prepare_seconds": 503.048
+      },
+      "nonempty": [
+        5
+      ],
+      "original_model_calls": 5,
+      "references": 1000,
+      "task": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+      "trace": "receipts/v13/live-20261221-192200-Ts5950Yw/gate2/hotpotqa/official/20261221_114259_hotpotqa_ef0e909a/traces.jsonl",
+      "trace_sha256": "a273d264592ef599d266c410daac2d763c52c68dafa86b8d01a25c43a82cc296"
+    },
+    "webshop": {
+      "blocked_before_qwen": 1,
+      "bm25": {
+        "eligible": 0,
+        "threshold": 0.55
+      },
+      "calls": [
+        {
+          "actions_before": 0,
+          "bound": 0,
+          "budget": 72,
+          "call": 1,
+          "originally_blocked": false,
+          "previous_action": null,
+          "retrieval_calls": 1,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "start",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 1,
+          "bound": 0,
+          "budget": 72,
+          "call": 2,
+          "originally_blocked": false,
+          "previous_action": "search[spa gift set dry skin not tested on animals under 60 dollars]",
+          "retrieval_calls": 1,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "subgoal",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 2,
+          "bound": 48,
+          "budget": 72,
+          "call": 3,
+          "originally_blocked": false,
+          "previous_action": "click[b08c2mp6x7]",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Before buying, verify dry skin, cruelty-free. No options selected. $28 < $60.",
+          "tokens": 22,
+          "trigger": "checklist",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 3,
+          "bound": 36,
+          "budget": 72,
+          "call": 4,
+          "originally_blocked": false,
+          "previous_action": "click[description]",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",
+          "tokens": 31,
+          "trigger": "navigation",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Only navigation. Use click[< prev] for product controls or click[back to search]."
+          },
+          "v13_tokens": 19
+        },
+        {
+          "actions_before": 4,
+          "bound": 28,
+          "budget": 72,
+          "call": 5,
+          "originally_blocked": false,
+          "previous_action": "click[features]",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "STOP. Do not repeat click[features]. Next use click[< prev].",
+          "tokens": 16,
+          "trigger": "repeat-invalid",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 5,
+          "bound": 0,
+          "budget": 72,
+          "call": 6,
+          "originally_blocked": false,
+          "previous_action": "click[back to search]",
+          "retrieval_calls": 1,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "subgoal",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 6,
+          "bound": 0,
+          "budget": 72,
+          "call": 7,
+          "originally_blocked": false,
+          "previous_action": "search[spa gift set dry skin cruelty free under 60 dollars]",
+          "retrieval_calls": 1,
+          "retrieved_ids": [],
+          "text": "",
+          "tokens": 0,
+          "trigger": "subgoal",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 7,
+          "bound": 37,
+          "budget": 72,
+          "call": 8,
+          "originally_blocked": false,
+          "previous_action": "click[b07fndxm8l]",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "Before buying, verify dry skin. No options selected. $35.99 < $60.",
+          "tokens": 22,
+          "trigger": "checklist",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 8,
+          "bound": 36,
+          "budget": 72,
+          "call": 9,
+          "originally_blocked": false,
+          "previous_action": "click[description]",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",
+          "tokens": 31,
+          "trigger": "navigation",
+          "v13": {
+            "retrieved_ids": [],
+            "text": "Only navigation. Use click[< prev] for product controls or click[back to search]."
+          },
+          "v13_tokens": 19
+        },
+        {
+          "actions_before": 9,
+          "bound": 24,
+          "budget": 72,
+          "call": 10,
+          "originally_blocked": false,
+          "previous_action": "click[buy now]",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "STOP. Do not repeat click[buy now]. Next use click[< prev].",
+          "tokens": 17,
+          "trigger": "repeat-invalid",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        },
+        {
+          "actions_before": 10,
+          "bound": 24,
+          "budget": 48,
+          "call": 11,
+          "originally_blocked": true,
+          "previous_action": "click[buy now]",
+          "retrieval_calls": 0,
+          "retrieved_ids": [],
+          "text": "STOP. Do not repeat click[buy now]. Next use click[< prev].",
+          "tokens": 17,
+          "trigger": "repeat-invalid",
+          "v13": {
+            "retrieved_ids": [],
+            "text": ""
+          },
+          "v13_tokens": 0
+        }
+      ],
+      "corpus_sha256": "8323bae2e722ff4943112ad048e4bd8f40ca0fa3dac02c27c71ee87fb22f0ff2",
+      "duplicate_checks": 11,
+      "hybrid": {
+        "duplicate_checks": 11,
+        "fallback": false,
+        "image": "sha256:feb8128942367b776c07d371cf55dcaac10187f7a02b796d6ced1820cd2122a0",
+        "matches_bm25": 11,
+        "options": {},
+        "prepare_seconds": 672.928
+      },
+      "nonempty": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "original_model_calls": 10,
+      "references": 1000,
+      "task": "webshop/dev/beauty/00514",
+      "trace": "receipts/v13/live-20261221-192200-Ts5950Yw/gate2/webshop/official/20261221_112534_webshop_794023a4/traces.jsonl",
+      "trace_sha256": "2d35c5471846d7387ce0246a0a3bcbc1fd9e4a3fa3de467005c56abc47e832a0"
+    }
+  },
+  "method": "algorithms/methods/whisperer_v14.py",
+  "model_calls": 0,
+  "scope": "Fixed planning inputs only, including the blocked request. No actions executed.",
+  "sha256": {
+    "algorithms/methods/shop_v14.py": "0f672e4c2581d6490371187d243602be0f3f150de7642ea3b88fc562b82bd251",
+    "algorithms/methods/whisperer_v13.py": "b3f031b4293b2d98bd53d949a32cff5a20ab5fe5e3ee1b58fa4c83b4acbc74b7",
+    "algorithms/methods/whisperer_v14.py": "f0e6adc7893a3a2e52853ab7bc65783c6526278bbf5d101c110069f35808164f"
+  },
+  "tokenizer_sha256": "712076edf65a35a84188df933912d9e735758fa7bdffb9796287adfadf4263a3",
+  "vocabulary": "Qwen3.5-9B-Q4_K_M.gguf"
+}

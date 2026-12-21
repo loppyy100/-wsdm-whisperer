@@ -1,0 +1,73 @@
+--- receipts/v12/resume-20261221-063328-E94PVI4c/gate2.py
++++ receipts/v13/live-20261221-192200-Ts5950Yw/gate2.py
+@@ -9,30 +9,57 @@
+ gate=read(out/"gate1b/receipt.json")
+ images=gate["images"]
+ 
+-def precheck(domain):
+-    assert __debug__ and domain in ("webshop","hotpotqa")
+-    assert gate["complete"] and gate["official_passed"] and gate["method"]==method
+-    assert set(gate["domains"])=={"alfworld","webshop","hotpotqa"} and not gate["fallback"]
+-    assert all(e["protocol"]["passed"] and e["check"] for e in gate["domains"].values())
+-    assert all(gate["checks"][c]["returncode"]==0 for c in ("verify","check"))
+-    assert fingerprint()==read(out/"before.json")
+-    assert images["algorithm"]==image(name)["Id"]==read(out/"build.json")["image_id"]
+-    assert images["official"]==image(official)["Id"]
+-    if domain=="hotpotqa":
+-        ws=read(base/"webshop/result.json")
+-        assert ws["passed"] and ws["success"] and ws["calls"]<=CAP and ws["images"]==images
+-    local.check_images(images)
++offline=ROOT/"receipts/v13/offline-20261221-165807-brd18o0N"
++prior={"webshop": ROOT/"receipts/v12/resume-20261221-063328-E94PVI4c/gate2/webshop", "hotpotqa": ROOT/"receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/gate2/hotpotqa"}
++tasks={"webshop": "webshop/dev/beauty/00514", "hotpotqa": "hotpotqa/dev/comparison/5a8f5a185542992414482a71"}
++
++def check_inputs(domain):
++    assert __debug__ and domain in tasks and CAP==20
++    assert digest(out/"gate1b/receipt.json")==digest(offline/"docker/receipt.json")
++    assert gate["complete"] and gate["method"]==method and gate["dataset"]=="all"
++    assert all(gate["checks"][c]["passed"] and gate["checks"][c]["returncode"]==0 for c in ("verify","check"))
++    verified=read(offline/"summary.json")
++    build=read(offline/"docker/build.json")
++    assert verified["complete"] and verified["method"]==method
++    assert build["image_id"]==verified["image_id"]==images["algorithm"] and verified["image"]==name
++    assert not verified["fixed_history_replay"][domain]["hybrid_fallback"]
++    for f,h in read(out/"before.json").items():
++        assert digest(ROOT/f)==h,f
++    assert images["official"]==read(prior[domain]/"result.json")["images"]["official"]
++    saved=read(next((prior[domain]/"official").glob("*/config.json")))
++    first=json.loads((ROOT/"data"/domain/"tasks.jsonl").read_text().splitlines()[0])["task_id"]
++    assert saved["selected_tasks"]==[first]==[tasks[domain]]
++    assert saved["data_report"]["expert_corpus"]["corpus_sha256"]==digest(ROOT/"data"/domain/"trajectories.jsonl")
++    old=yaml.safe_load((prior[domain]/"config.local.yaml").read_text())
++    cfg=local.config()
++    cfg["limits"]["max_model_calls"]=CAP
++    old["model"]["base_url"]=cfg["model"]["base_url"]
++    assert cfg==old and cfg["algorithm"]["options"]=={}
++    old_server=read(prior[domain]/"server.json")
+     assert local_fetch.MODEL.is_file() and server.PREFIX.is_dir()
+     assert server.HOST=="127.0.0.1" and server.PORT==18081
+     assert server.CTX==16384 and server.KWARGS=={"enable_thinking":False}
+     assert read(local_fetch.OUT/"download.json")["verified"]
++    assert local_fetch.source()==old_server["model"]
++    assert local_fetch.SHA==read(offline/"integrity.json")["local_gguf_matches_v12"]
++    exe,=server.PREFIX.rglob("llama-server")
++    assert digest(exe)==old_server["install"]["exe"]
++    assert server.arguments(exe,old_server["device"])==old_server["argv"]
++
++def precheck(domain):
++    check_inputs(domain)
++    assert images["algorithm"]==image(name)["Id"]
++    assert images["official"]==image(official)["Id"]
++    local.check_images(images)
+     local_fetch.validate(local_fetch.MODEL)
++    print(now(),domain,tasks[domain],"pinned inputs, images, local Qwen and limits verified",flush=True)
+ 
+ @contextlib.contextmanager
+ def qwen(dest):
+     exe,install=server.install()
+     device=server.detect(exe,dest)
+     cmd=server.arguments(exe,device)
++    assert cmd==read(prior[dest.name]/'server.json')['argv']
+     with socket.socket() as sock:
+         sock.bind((server.HOST,server.PORT))
+     log=dest/"llama.log"

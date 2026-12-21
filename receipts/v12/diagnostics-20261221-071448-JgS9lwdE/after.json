@@ -1,0 +1,39 @@
+{
+  "frozen_sources": {
+    ".dockerignore": "d6d15dc8fcde0b1e6d59d2d2ddbf5f00ba0207ed84e573cb8f8a9db7f3e715fc",
+    "README.md": "0b061a0bf657553e38c0cbae8ece1db275b1cdfd56f373c033c8c4d79d960044",
+    "algorithms/__init__.py": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+    "algorithms/base.py": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+    "algorithms/baselines/bm25.py": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+    "algorithms/baselines/dense_static.py": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+    "algorithms/baselines/no_retrieval.py": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+    "algorithms/baselines/random.py": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+    "algorithms/methods/example.py": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+    "algorithms/methods/shop_v11.py": "0eb66617232c6e9b1ae17832231856d86f47127f21a22939e1a8081854b40279",
+    "algorithms/methods/whisperer.py": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+    "algorithms/methods/whisperer_v11.py": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+    "algorithms/protocol.py": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+    "algorithms/service.py": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+    "docker/Dockerfile.algorithm": "5a6d8e62c51c46ecef8748bad128e9a06d04effb7431736aff5100f2d578c5a9",
+    "docker/requirements.algorithm.txt": "eb570cdfa91691a267c3b58d14ccdd71b15fd1b59c05d8f46837e3f98b38c927"
+  },
+  "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63",
+  "other_files": {
+    "algorithms/methods/whisperer_v12.py": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+    "config.yaml": "8e0d6a4546e8b09a049222136185602dfa76741694c2a90717e4f779b0621396",
+    "docker/compose.yaml": "0816dd2b54a48ca3f6d56ec1990f2a9b9c7aa81921f522304aaf85fa67575719",
+    "docker/launch.py": "bb18e651ca41e8e6ad0147480e3a2c5f3c7075d392da92dd7edb4cd5a0e10af4",
+    "receipts/build.json": "4ca819b052dd8398e411c2871d17ee92eb059177344dc919100ecaa3679020d5",
+    "run.py": "decdfb8c317f239825719849817a09c2ab2cec3659910ad64adf1668a49f713f"
+  },
+  "prior_checksums": {
+    "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/SHA256SUMS": "82b0b57b31ab899bc0cc11a32c26ff1f2c18e44f90996dd8e5ce85a33a4269c8",
+    "receipts/v12/resume-20261221-063328-E94PVI4c/SHA256SUMS": "b91d3c1f999dc98be31a63081717d1d151f5b9bc8c284f50e51910313e6cd0f9"
+  },
+  "v11": {
+    "bytes": 1447620253,
+    "image_id": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "tag": "loop-whisperer:v1.1"
+  },
+  "v12": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd"
+}

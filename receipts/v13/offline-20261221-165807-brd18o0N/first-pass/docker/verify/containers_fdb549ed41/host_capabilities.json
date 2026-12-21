@@ -1,0 +1,8 @@
+{
+  "ServerVersion": "29.10.2",
+  "CgroupVersion": "2",
+  "MemoryLimit": true,
+  "SwapLimit": true,
+  "CpuCfsQuota": true,
+  "PidsLimit": true
+}

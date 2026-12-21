@@ -1,0 +1,2 @@
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+Free checks stopped. Command ['curl', '--disable', '--fail', '--show-error', '--silent', '--location', '--proto', '=https', '--proto-redir', '=https', '--connect-timeout', '10', '--max-time', '90', '--retry', '1', '--proxy', 'http://127.0.0.1:7890', 'https://huggingface.co/api/models/BAAI/bge-base-en-v1.5/revision/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a?blobs=true'] returned non-zero exit status 7.

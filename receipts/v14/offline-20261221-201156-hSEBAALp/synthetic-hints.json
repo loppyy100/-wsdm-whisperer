@@ -1,0 +1,274 @@
+[
+  {
+    "bound": 37,
+    "budget": 72,
+    "domain": "alfworld",
+    "event": "invalid",
+    "text": "Failed. To locate cup, try \"go to desk 1\".",
+    "tokens": 14
+  },
+  {
+    "bound": 22,
+    "budget": 72,
+    "domain": "alfworld",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat go to desk 9. Next use look.",
+    "tokens": 15
+  },
+  {
+    "bound": 48,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify dry skin, cruelty-free. No options selected. $32 < $40.",
+    "tokens": 22
+  },
+  {
+    "bound": 31,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat click[Missing]. Next use click[back to search].",
+    "tokens": 17
+  },
+  {
+    "bound": 28,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat click[features]. Next use click[< prev].",
+    "tokens": 16
+  },
+  {
+    "bound": 24,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat click[buy now]. Next use click[< prev].",
+    "tokens": 17
+  },
+  {
+    "bound": 38,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify cruelty-free. No options selected. $32 < $40.",
+    "tokens": 19
+  },
+  {
+    "bound": 36,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "navigation",
+    "text": "STOP. features, buy now, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",
+    "tokens": 31
+  },
+  {
+    "bound": 26,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat click[< prev]. Next use click[back to search].",
+    "tokens": 18
+  },
+  {
+    "bound": 35,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat click[bad]. Next use search[cream dry skin].",
+    "tokens": 17
+  },
+  {
+    "bound": 22,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "Do not repeat click[bad]. Check available actions.",
+    "tokens": 11
+  },
+  {
+    "bound": 34,
+    "budget": 72,
+    "domain": "hotpotqa",
+    "event": "loop-1",
+    "text": "Loop. Search for a different entity from the question or read new evidence.",
+    "tokens": 15
+  },
+  {
+    "bound": 34,
+    "budget": 72,
+    "domain": "hotpotqa",
+    "event": "phrase",
+    "text": "Finish with ONLY the shortest exact evidence phrase copied from the text, including hyphenated modifiers. No sentence, no explanation. Format: finish[<exact phrase>].",
+    "tokens": 34
+  },
+  {
+    "bound": 34,
+    "budget": 48,
+    "domain": "hotpotqa",
+    "event": "phrase",
+    "text": "Finish with ONLY the shortest exact evidence phrase copied from the text, including hyphenated modifiers. No sentence, no explanation. Format: finish[<exact phrase>].",
+    "tokens": 34
+  },
+  {
+    "bound": 24,
+    "budget": 30,
+    "domain": "hotpotqa",
+    "event": "phrase",
+    "text": "ONLY the shortest exact phrase with hyphenated modifiers. No sentence or explanation. Use finish[<exact phrase>].",
+    "tokens": 24
+  },
+  {
+    "bound": 25,
+    "budget": 72,
+    "domain": "hotpotqa",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat read[bad]. Next use read[seen].",
+    "tokens": 15
+  },
+  {
+    "bound": 33,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "navigation",
+    "text": "STOP. features, description, reviews are unavailable here. Only < prev and back to search are valid. Next use click[< prev].",
+    "tokens": 28
+  },
+  {
+    "bound": 28,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "navigation",
+    "text": "STOP. buy now, attributes are unavailable here. Only prev is valid. Next use click[prev].",
+    "tokens": 21
+  },
+  {
+    "bound": 32,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "navigation",
+    "text": "STOP. buy now, attributes are unavailable here. Only back to search is valid. Next use click[back to search].",
+    "tokens": 25
+  },
+  {
+    "bound": 44,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "navigation",
+    "text": "STOP. features, buy now, description, reviews are unavailable here. Only < Prev and back to search are valid. Next use click[< Prev].",
+    "tokens": 31
+  },
+  {
+    "bound": 27,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat click[one]. Next use click[back to search].",
+    "tokens": 17
+  },
+  {
+    "bound": 44,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify cruelty-free. No options selected. $40. Need < $40.",
+    "tokens": 21
+  },
+  {
+    "bound": 50,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify cruelty-free. No options selected. $22\u2013$44. Need < $40.",
+    "tokens": 25
+  },
+  {
+    "bound": 49,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify cruelty-free. No options selected. Price unclear. Need < $40.",
+    "tokens": 20
+  },
+  {
+    "bound": 41,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify cruelty-free. No options selected. $29.95 < $40.",
+    "tokens": 22
+  },
+  {
+    "bound": 51,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify cotton, color=blue, size=8.5. No options selected. $55. Need < $40.",
+    "tokens": 30
+  },
+  {
+    "bound": 61,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify cotton, color=blue, size=8.5. Selected options = color=red, size=8. $55. Need < $40.",
+    "tokens": 37
+  },
+  {
+    "bound": 51,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify cotton. Selected options = color=blue, size=8.5. $55. Need < $40.",
+    "tokens": 29
+  },
+  {
+    "bound": 22,
+    "budget": 30,
+    "domain": "webshop",
+    "event": "navigation",
+    "text": "STOP. No features, buy now, description, reviews. Use click[< prev].",
+    "tokens": 18
+  },
+  {
+    "bound": 24,
+    "budget": 30,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat click[buy now]. Next use click[< prev].",
+    "tokens": 17
+  },
+  {
+    "bound": 28,
+    "budget": 30,
+    "domain": "webshop",
+    "event": "repeat-invalid",
+    "text": "STOP. Do not repeat click[features]. Next use click[< prev].",
+    "tokens": 16
+  },
+  {
+    "bound": 31,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify scent=mint. No options selected. $20 < $32.",
+    "tokens": 20
+  },
+  {
+    "bound": 41,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify dry skin. Selected options = scent=mint. $20 < $32.",
+    "tokens": 22
+  },
+  {
+    "bound": 41,
+    "budget": 72,
+    "domain": "webshop",
+    "event": "checklist",
+    "text": "Before buying, verify dry skin, scent=mint. No options selected. $20 < $32.",
+    "tokens": 23
+  }
+]

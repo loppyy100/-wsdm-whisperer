@@ -1,0 +1,68 @@
+Free host checks. Saving receipts/free/fedora-20261220-121320.log
+2026-12-20T12:13:20+08:00
+Client:
+ Version:           29.10.1
+ API version:       1.57
+ Go version:        go1.27.4-X:nodwarf5
+ Git commit:        1.fc45
+ Built:             Wed Nov 25 00:00:00 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          29.10.1
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4-X:nodwarf5
+  Git commit:       1.fc45
+  Built:            Wed Nov 25 00:00:00 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          2.4.3
+  GitCommit:        1.fc45
+ runc:
+  Version:          1.6.0
+  GitCommit:        1.fc45
+ tini-static:
+  Version:          0.19.0
+  GitCommit:        
+Docker Compose version 5.8.1
+github.com/docker/buildx 0.39.1 1.fc45
+{
+  "algorithms/__init__.py": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+  "algorithms/base.py": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+  "algorithms/protocol.py": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+  "algorithms/service.py": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+  "algorithms/baselines/no_retrieval.py": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+  "algorithms/baselines/random.py": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+  "algorithms/baselines/dense_static.py": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+  "algorithms/baselines/bm25.py": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+  "algorithms/methods/example.py": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+  "algorithms/methods/whisperer.py": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+  "algorithms/methods/whisperer_v11.py": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+  "algorithms/methods/shop_v11.py": "0eb66617232c6e9b1ae17832231856d86f47127f21a22939e1a8081854b40279",
+  "docker/Dockerfile.algorithm": "5a6d8e62c51c46ecef8748bad128e9a06d04effb7431736aff5100f2d578c5a9",
+  "docker/requirements.algorithm.txt": "eb570cdfa91691a267c3b58d14ccdd71b15fd1b59c05d8f46837e3f98b38c927",
+  ".dockerignore": "d6d15dc8fcde0b1e6d59d2d2ddbf5f00ba0207ed84e573cb8f8a9db7f3e715fc",
+  "README.md": "0b061a0bf657553e38c0cbae8ece1db275b1cdfd56f373c033c8c4d79d960044"
+}
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.algorithm
+#1 transferring dockerfile: 1.88kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 ERROR: failed to do request: Head "https://registry-1.docker.io/v2/docker/dockerfile/manifests/1": dial tcp 130.211.15.150:443: connect: connection refused
+------
+ > resolve image config for docker-image://docker.io/docker/dockerfile:1:
+------
+Dockerfile.algorithm:1
+--------------------
+   1 | >>> # syntax=docker/dockerfile:1
+   2 |     FROM python:3.11.13-slim-bookworm
+   3 |     ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 HOME=/tmp \
+--------------------
+ERROR: failed to build: failed to solve: failed to resolve source metadata for docker.io/docker/dockerfile:1: failed to do request: Head "https://registry-1.docker.io/v2/docker/dockerfile/manifests/1": dial tcp 130.211.15.150:443: connect: connection refused
+Packaging stopped. Command ['docker', 'build', '--platform', 'linux/amd64', '-f', 'docker/Dockerfile.algorithm', '-t', 'loop-whisperer:v1.1', '--network=host', '--build-arg', 'HTTPS_PROXY', '--build-arg', 'HTTP_PROXY', '--build-arg', 'NO_PROXY', '.'] returned non-zero exit status 1.

@@ -1,0 +1,167 @@
+{
+  "audit_sha256": "ed45a1d2e3e88a349446016424a99b5cd4fb233d87719d149237b6ff91027e77",
+  "command": "/usr/bin/python3 -m tools.audit_v1 dense_static --docker",
+  "docker_image": {
+    "bytes": 1447620253,
+    "image_id": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "tag": "loop-whisperer:v1.1"
+  },
+  "domains": {
+    "alfworld": {
+      "after_prepare": {
+        "VmHWM": 674.02,
+        "VmRSS": 674.02
+      },
+      "before_prepare": {
+        "VmHWM": 39.49,
+        "VmRSS": 37.39
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "guidance_ms": {
+          "max": 0.002,
+          "min": 0.0004,
+          "p50": 0.0006,
+          "p95": 0.0011
+        },
+        "initial_observation": "goal only, no TextWorld",
+        "n": 50,
+        "nonempty": 50,
+        "nonempty_words": {
+          "max": 504.0,
+          "min": 184.0,
+          "p50": 309.5,
+          "p95": 378.4
+        },
+        "reset_ms": {
+          "max": 43.051,
+          "min": 27.6988,
+          "p50": 30.3888,
+          "p95": 36.4577
+        },
+        "unique_sources": 40
+      },
+      "end": {
+        "VmHWM": 675.3,
+        "VmRSS": 675.3
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/baselines/dense_static.py",
+      "method_file_sha256": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+      "numpy": "2.4.6",
+      "openblas_threads": "1",
+      "options": {},
+      "prepare_seconds": 118.80878,
+      "python": "3.11.13",
+      "source_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      }
+    },
+    "hotpotqa": {
+      "after_prepare": {
+        "VmHWM": 283.34,
+        "VmRSS": 282.88
+      },
+      "before_prepare": {
+        "VmHWM": 72.23,
+        "VmRSS": 59.3
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "guidance_ms": {
+          "max": 0.0023,
+          "min": 0.0003,
+          "p50": 0.0006,
+          "p95": 0.0016
+        },
+        "initial_observation": "reconstructed starter template",
+        "n": 50,
+        "nonempty": 50,
+        "nonempty_words": {
+          "max": 914.0,
+          "min": 198.0,
+          "p50": 409.5,
+          "p95": 782.65
+        },
+        "reset_ms": {
+          "max": 53.1766,
+          "min": 37.3633,
+          "p50": 42.3227,
+          "p95": 50.0829
+        },
+        "unique_sources": 49
+      },
+      "end": {
+        "VmHWM": 288.09,
+        "VmRSS": 288.09
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/baselines/dense_static.py",
+      "method_file_sha256": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+      "numpy": "2.4.6",
+      "openblas_threads": "1",
+      "options": {},
+      "prepare_seconds": 23.38726,
+      "python": "3.11.13",
+      "source_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      }
+    },
+    "webshop": {
+      "after_prepare": {
+        "VmHWM": 409.86,
+        "VmRSS": 409.86
+      },
+      "before_prepare": {
+        "VmHWM": 81.19,
+        "VmRSS": 61.59
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "guidance_ms": {
+          "max": 0.0018,
+          "min": 0.0005,
+          "p50": 0.0006,
+          "p95": 0.0012
+        },
+        "initial_observation": "reconstructed starter template",
+        "n": 50,
+        "nonempty": 50,
+        "nonempty_words": {
+          "max": 1407.0,
+          "min": 418.0,
+          "p50": 886.5,
+          "p95": 1323.6
+        },
+        "reset_ms": {
+          "max": 71.0878,
+          "min": 47.3582,
+          "p50": 56.6813,
+          "p95": 68.6042
+        },
+        "unique_sources": 48
+      },
+      "end": {
+        "VmHWM": 413.06,
+        "VmRSS": 413.06
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/baselines/dense_static.py",
+      "method_file_sha256": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+      "numpy": "2.4.6",
+      "openblas_threads": "1",
+      "options": {},
+      "prepare_seconds": 44.00351,
+      "python": "3.11.13",
+      "source_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      }
+    }
+  },
+  "method_sha256": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+  "note": "No agent calls or dev scores. Prefixes are from the public library, with the query row excluded.",
+  "probe_sha256": "d704adc3cecd816a21ee5f067d120434c0c02a1065560b8b9632fbf78ec8fa7d"
+}

@@ -1,0 +1,33 @@
+{
+  "budget": {
+    "attempts_per_task": 3,
+    "calls_per_attempt": 3,
+    "first_pass_calls_at_most": 9,
+    "including_retries_at_most": 27,
+    "input_tokens_reserved_per_call": 262144,
+    "input_usd_per_million": "0.10",
+    "output_tokens_reserved_per_call": 2048,
+    "output_usd_per_million": "0.15",
+    "projected_usd_per_request": "0.0265216",
+    "projected_usd_with_retries": "0.7160832",
+    "proposed_total_hard_limit_usd": "1.00",
+    "provider_limit_verified": false,
+    "tasks": 3
+  },
+  "config_sha256": "72092887ad86fc53d0ccfd3134860c3d95f2cc4218e3275a5f6ae7099721599f",
+  "domains": [
+    "alfworld",
+    "webshop",
+    "hotpotqa"
+  ],
+  "endpoint": "https://router.huggingface.co/v1/chat/completions",
+  "method": "algorithms/baselines/bm25.py",
+  "model": "Qwen/Qwen3.5-9B:deepinfra",
+  "model_calls": 0,
+  "provider": "Hugging Face Inference Providers / DeepInfra",
+  "runner_sha256": "decdfb8c317f239825719849817a09c2ab2cec3659910ad64adf1668a49f713f",
+  "script_sha256": "9d8ab62db90f25e3d5b512826c89dac5d8fdae8b8c402f2a2901af0e6ff5aad0",
+  "smoke": 1,
+  "status": "on hold",
+  "submissions": 0
+}

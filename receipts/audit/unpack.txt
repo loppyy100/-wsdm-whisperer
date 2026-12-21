@@ -1,0 +1,8 @@
+2026-12-20T06:19:14+08:00
+$ python3 -m tools.prepare_data
+Verified public bundle 5297387496f08bc3adad98091e2a8d5bcb591b76c52b8641e9ddbf7c10cfe539 and installed under /home/tobi/workspace/wsdm-cup-2027/site/starter-kit
+
+real	0m31.651s
+user	0m24.280s
+sys	0m6.619s
+2026-12-20T06:19:46+08:00

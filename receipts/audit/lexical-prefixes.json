@@ -1,0 +1,308 @@
+{
+  "audit_sha256": "ed45a1d2e3e88a349446016424a99b5cd4fb233d87719d149237b6ff91027e77",
+  "command": "/home/tobi/pytorch-env/bin/python -m tools.audit_v1 lexical --replay",
+  "docker_image": null,
+  "domains": {
+    "alfworld": {
+      "after_prepare": {
+        "VmHWM": 43.15,
+        "VmRSS": 43.15
+      },
+      "before_prepare": {
+        "VmHWM": 37.76,
+        "VmRSS": 36.43
+      },
+      "corpus_replay": {
+        "content": {
+          "with_source": 5901
+        },
+        "duplicate_checks": 5901,
+        "events": {
+          "loop": 19,
+          "repeat": 327,
+          "start": 1000,
+          "steady": 2845,
+          "subgoal": 1729
+        },
+        "fields": "Prior action, observation and reconstructed before. Validity and menus absent. Only HotpotQA read commands reconstructed from observed IDs. Timings exclude JSON and repeats.",
+        "guidance_ms": {
+          "max": 2.1463,
+          "min": 0.1031,
+          "p50": 0.1599,
+          "p95": 0.2244
+        },
+        "nonempty_strategy_words": {
+          "max": 140.0,
+          "min": 101.0,
+          "p50": 114.0,
+          "p95": 125.0
+        },
+        "pre_action_states": 5901,
+        "reset_ms": {
+          "max": 0.5095,
+          "min": 0.1367,
+          "p50": 0.159,
+          "p95": 0.218
+        }
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "gate_counts": {
+          "0.14": 50,
+          "0.24": 50,
+          "0.34": 50
+        },
+        "guidance_ms": {
+          "max": 0.3752,
+          "min": 0.0856,
+          "p50": 0.1137,
+          "p95": 0.152
+        },
+        "initial_observation": "goal only, no TextWorld",
+        "max_relevance": {
+          "max": 1.0,
+          "min": 0.5,
+          "p50": 1.0,
+          "p95": 1.0
+        },
+        "n": 50,
+        "nonempty": 50,
+        "nonempty_words": {
+          "max": 118.0,
+          "min": 101.0,
+          "p50": 111.0,
+          "p95": 118.0
+        },
+        "reset_ms": {
+          "max": 0.4568,
+          "min": 0.1331,
+          "p50": 0.1524,
+          "p95": 0.2025
+        },
+        "unique_sources": 41
+      },
+      "end": {
+        "VmHWM": 45.35,
+        "VmRSS": 45.35
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/methods/whisperer.py",
+      "method_file_sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "options": {
+        "mode": "bm25"
+      },
+      "prepare_seconds": 0.0988,
+      "python": "3.15.3",
+      "source_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      }
+    },
+    "hotpotqa": {
+      "after_prepare": {
+        "VmHWM": 76.91,
+        "VmRSS": 76.91
+      },
+      "before_prepare": {
+        "VmHWM": 72.34,
+        "VmRSS": 59.07
+      },
+      "corpus_replay": {
+        "content": {
+          "silent": 1738,
+          "with_source": 1693
+        },
+        "duplicate_checks": 3431,
+        "events": {
+          "start": 1000,
+          "steady": 33,
+          "subgoal": 2398
+        },
+        "fields": "Prior action, observation and reconstructed before. Validity and menus absent. Only HotpotQA read commands reconstructed from observed IDs. Timings exclude JSON and repeats.",
+        "guidance_ms": {
+          "max": 0.7345,
+          "min": 0.1356,
+          "p50": 0.2497,
+          "p95": 0.35
+        },
+        "nonempty_strategy_words": {
+          "max": 154.0,
+          "min": 116.0,
+          "p50": 131.0,
+          "p95": 145.0
+        },
+        "pre_action_states": 3431,
+        "reset_ms": {
+          "max": 1.2169,
+          "min": 0.2151,
+          "p50": 0.3592,
+          "p95": 0.6737
+        }
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "gate_counts": {
+          "0.14": 42,
+          "0.24": 19,
+          "0.34": 5
+        },
+        "guidance_ms": {
+          "max": 0.6399,
+          "min": 0.1244,
+          "p50": 0.1601,
+          "p95": 0.2219
+        },
+        "initial_observation": "reconstructed starter template",
+        "max_relevance": {
+          "max": 0.5,
+          "min": 0.0833,
+          "p50": 0.2,
+          "p95": 0.4
+        },
+        "n": 50,
+        "nonempty": 19,
+        "nonempty_words": {
+          "max": 150.0,
+          "min": 119.0,
+          "p50": 131.0,
+          "p95": 147.3
+        },
+        "reset_ms": {
+          "max": 0.8054,
+          "min": 0.1937,
+          "p50": 0.3185,
+          "p95": 0.4613
+        },
+        "unique_sources": 18
+      },
+      "end": {
+        "VmHWM": 78.54,
+        "VmRSS": 78.54
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/methods/whisperer.py",
+      "method_file_sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "options": {
+        "mode": "bm25"
+      },
+      "prepare_seconds": 0.21834,
+      "python": "3.15.3",
+      "source_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      }
+    },
+    "webshop": {
+      "after_prepare": {
+        "VmHWM": 84.96,
+        "VmRSS": 84.96
+      },
+      "before_prepare": {
+        "VmHWM": 81.1,
+        "VmRSS": 61.45
+      },
+      "corpus_replay": {
+        "content": {
+          "past_official_action_budget": 170,
+          "silent": 3183,
+          "used_below_full_demonstration": 1475,
+          "warning_only": 1919,
+          "with_source": 4364
+        },
+        "duplicate_checks": 9466,
+        "events": {
+          "loop": 1374,
+          "page": 4178,
+          "repeat": 2568,
+          "start": 1000,
+          "steady": 3712
+        },
+        "fields": "Prior action, observation and reconstructed before. Validity and menus absent. Only HotpotQA read commands reconstructed from observed IDs. Timings exclude JSON and repeats.",
+        "guidance_ms": {
+          "max": 1.2756,
+          "min": 0.2068,
+          "p50": 0.3819,
+          "p95": 0.4984
+        },
+        "nonempty_strategy_words": {
+          "max": 169.0,
+          "min": 126.0,
+          "p50": 145.0,
+          "p95": 161.0
+        },
+        "pre_action_states": 9466,
+        "reset_ms": {
+          "max": 2.4501,
+          "min": 0.3208,
+          "p50": 0.5287,
+          "p95": 0.9806
+        }
+      },
+      "dev_start_probe": {
+        "duplicate_checks": 50,
+        "gate_counts": {
+          "0.45": 27,
+          "0.55": 12,
+          "0.65": 4
+        },
+        "guidance_ms": {
+          "max": 0.4958,
+          "min": 0.2535,
+          "p50": 0.2904,
+          "p95": 0.3442
+        },
+        "historical_source_reward_counts": {
+          "below_full": 5,
+          "full": 7
+        },
+        "initial_observation": "reconstructed starter template",
+        "max_relevance": {
+          "max": 0.875,
+          "min": 0.2667,
+          "p50": 0.4545,
+          "p95": 0.6929
+        },
+        "n": 50,
+        "nonempty": 12,
+        "nonempty_words": {
+          "max": 154.0,
+          "min": 142.0,
+          "p50": 149.5,
+          "p95": 153.45
+        },
+        "reset_ms": {
+          "max": 0.8228,
+          "min": 0.4179,
+          "p50": 0.5015,
+          "p95": 0.5945
+        },
+        "unique_sources": 12
+      },
+      "end": {
+        "VmHWM": 87.02,
+        "VmRSS": 87.02
+      },
+      "memory_unit": "MiB, Linux process",
+      "method": "algorithms/methods/whisperer.py",
+      "method_file_sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+      "numpy": "2.5.5",
+      "openblas_threads": "1",
+      "options": {
+        "mode": "bm25"
+      },
+      "prepare_seconds": 0.36778,
+      "python": "3.15.3",
+      "source_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      }
+    }
+  },
+  "method_sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+  "note": "No agent calls or dev scores. Prefixes are from the public library, with the query row excluded.",
+  "probe_sha256": "d704adc3cecd816a21ee5f067d120434c0c02a1065560b8b9632fbf78ec8fa7d"
+}

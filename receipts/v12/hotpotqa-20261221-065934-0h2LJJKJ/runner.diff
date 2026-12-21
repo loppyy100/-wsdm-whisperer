@@ -1,0 +1,20 @@
+--- resume-20261221-063328-E94PVI4c/gate2.py
++++ hotpotqa-20261221-065934-0h2LJJKJ/gate2.py
+@@ -18,9 +18,14 @@
+     assert fingerprint()==read(out/"before.json")
+     assert images["algorithm"]==image(name)["Id"]==read(out/"build.json")["image_id"]
+     assert images["official"]==image(official)["Id"]
+-    if domain=="hotpotqa":
+-        ws=read(base/"webshop/result.json")
+-        assert ws["passed"] and ws["success"] and ws["calls"]<=CAP and ws["images"]==images
++    # The user explicitly requested an independent HotpotQA run after the WebShop result.
++    prior=out.parent/"resume-20261221-063328-E94PVI4c"
++    assert domain=="hotpotqa" and CAP==20
++    ws=read(prior/"gate2/webshop/result.json")
++    assert ws["calls"]==11 and ws["images"]==images and ws["method"]==method and ws["official_summary"]["complete"]
++    assert digest(out/"gate1b/receipt.json")==ws["prior_gate_sha256"]==digest(prior/"gate1b/receipt.json")
++    assert read(prior/"summary.json")["gate2"]["hotpotqa"]["calls"]==0
++    assert not (prior/"gate2/hotpotqa").exists()
+     local.check_images(images)
+     assert local_fetch.MODEL.is_file() and server.PREFIX.is_dir()
+     assert server.HOST=="127.0.0.1" and server.PORT==18081

@@ -1,0 +1,23 @@
+Archive:  submission.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      758  12-22-2026 05:21   .dockerignore
+     3953  12-22-2026 05:21   README.md
+460131328  12-22-2026 05:32   algorithm-image.tar
+     1143  12-22-2026 05:21   algorithms/__init__.py
+     2962  12-22-2026 05:21   algorithms/base.py
+     5455  12-22-2026 05:21   algorithms/baselines/bm25.py
+    10786  12-22-2026 05:21   algorithms/baselines/dense_static.py
+      679  12-22-2026 05:21   algorithms/baselines/no_retrieval.py
+     5143  12-22-2026 05:21   algorithms/baselines/random.py
+      621  12-22-2026 05:21   algorithms/methods/example.py
+    17012  12-22-2026 05:21   algorithms/methods/shop_v11.py
+    31840  12-22-2026 05:21   algorithms/methods/whisperer.py
+     9238  12-22-2026 05:21   algorithms/methods/whisperer_v11.py
+     9493  12-22-2026 05:21   algorithms/methods/whisperer_v12.py
+     2299  12-22-2026 05:21   algorithms/protocol.py
+     6041  12-22-2026 05:21   algorithms/service.py
+     1768  12-22-2026 05:21   docker/Dockerfile.algorithm
+      235  12-22-2026 05:21   docker/requirements.algorithm.txt
+---------                     -------
+460240754                     18 files

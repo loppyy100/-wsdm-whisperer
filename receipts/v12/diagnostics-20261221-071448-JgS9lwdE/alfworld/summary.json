@@ -1,0 +1,60 @@
+{
+  "original_method": "algorithms/methods/whisperer_v11.py",
+  "original_score": 0.0,
+  "original_termination": "error",
+  "original_requests": 46,
+  "valid_actions": 45,
+  "invalid_actions": 0,
+  "http_400_call": 46,
+  "model_error_trace_line": 276,
+  "recorded_bowl_pickup": "You pick up the bowl 1 from the desk 1.",
+  "first_cycle_actions": [
+    "go to shelf 1",
+    "go to desk 1",
+    "examine bowl 1"
+  ],
+  "cycle_action_range": [
+    3,
+    45
+  ],
+  "identical_action_observation_and_menu_cycles": 14,
+  "extra_cycle_actions": 1,
+  "requests_with_lamp_in_menu": 0,
+  "v12_nonempty": [
+    1,
+    2,
+    3,
+    9,
+    15,
+    21,
+    27,
+    33,
+    39,
+    45
+  ],
+  "v12_loop": [
+    9,
+    15,
+    21,
+    27,
+    33,
+    39,
+    45
+  ],
+  "v12_peak_tokens": 37,
+  "v12_quoted_actions_checked": 8,
+  "budget_violations": 0,
+  "unlisted_quoted_actions": 0,
+  "hybrid_matches_bm25_calls": 46,
+  "bm25_matches_archived_sha256": "f4102af3392b6b30b77d9cd985ac2eb05238853f3c576f2446cde20431dc19c9",
+  "original_raw_guidance_tokens": 6845,
+  "replayed_raw_guidance_tokens": 259,
+  "guidance_token_reduction_pct": 96.21621621621621,
+  "context_limit": 16384,
+  "original_final_prompt": 16438,
+  "estimated_final_prompt": 16286,
+  "estimated_minimum_remaining": 98,
+  "prompt_estimate_basis": "Only the system guidance section changes on each recorded request. Token totals across requests are not cumulative context savings.",
+  "replayed_score": null,
+  "new_generations": 0
+}

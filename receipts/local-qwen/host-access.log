@@ -1,0 +1,17 @@
+2026-12-20T13:59:12+08:00
+Local Vulkan devices as exposed to the sandbox
+WARNING: [../src/imagination/vulkan/pvr_instance.c:75] Code 0 : Failed to enumerate drm devices (errno 2: No such file or directory) (VK_ERROR_INITIALIZATION_FAILED)
+ERROR: [Loader Message] Code 0 : setup_loader_term_phys_devs: Call to 'vkEnumeratePhysicalDevices' in ICD /usr/lib64/libvulkan_powervr_mesa.so failed with error code -3
+WARNING: [../src/imagination/vulkan/pvr_instance.c:75] Code 0 : Failed to enumerate drm devices (errno 2: No such file or directory) (VK_ERROR_INITIALIZATION_FAILED)
+ERROR: [Loader Message] Code 0 : setup_loader_term_phys_devs: Call to 'vkEnumeratePhysicalDevices' in ICD /usr/lib64/libvulkan_powervr_mesa.so failed with error code -3
+XCB failed to connect to the X server due to error:1.
+ERROR while creating surface for extension VK_KHR_xcb_surface : /builddir/build/BUILD/vulkan-tools-1.4.363.0-build/Vulkan-Tools-vulkan-sdk-1.4.363.0/vulkaninfo/./vulkaninfo.h:931: AppCreateXcbSurface failed to establish connection
+ERROR while creating window for surface extension VK_KHR_xlib_surface : /builddir/build/BUILD/vulkan-tools-1.4.363.0-build/Vulkan-Tools-vulkan-sdk-1.4.363.0/vulkaninfo/./vulkaninfo.h:966: XLib failed to connect to the X server.
+WARNING: [Loader Message] Code 0 : ICD for selected physical device does not export vkGetPhysicalDeviceDisplayPropertiesKHR!
+WARNING: [Loader Message] Code 0 : ICD for selected physical device does not export vkGetPhysicalDeviceDisplayPlanePropertiesKHR!
+WARNING: [Loader Message] Code 0 : ICD for selected physical device does not export vkGetPhysicalDeviceDisplayPropertiesKHR!
+AF_INET PermissionError [Errno 1] Operation not permitted
+AF_UNIX PermissionError [Errno 1] Operation not permitted
+Fetching the pinned official llama.cpp Vulkan release.
+curl: (7) Failed to connect to github.com:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+llama.cpp install attempt stopped. Command ['curl', '--disable', '--silent', '--show-error', '--fail', '--location', '--proto', '=https', '--proto-redir', '=https', '--proxy', 'http://127.0.0.1:7890', '--connect-timeout', '15', '--speed-limit', '1024', '--speed-time', '90', '--max-time', '600', '--retry', '2', '--max-filesize', '80000000', '--output', '/home/tobi/.local/opt/tmpur2fmtbq/llama-b12000-bin-ubuntu-vulkan-x64.tar.gz', 'https://github.com/ggml-org/llama.cpp/releases/download/b12000/llama-b12000-bin-ubuntu-vulkan-x64.tar.gz'] returned non-zero exit status 7.

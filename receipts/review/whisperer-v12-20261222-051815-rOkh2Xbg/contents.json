@@ -1,0 +1,168 @@
+{
+  "all_domain_probes": true,
+  "approval": "Awaiting Tobi review",
+  "archive": "submission.zip",
+  "created": "2026-12-22T05:32:09.794484+08:00",
+  "digest_verified": true,
+  "docker_export": {
+    "command": [
+      "python",
+      "-m",
+      "algorithms.service"
+    ],
+    "config_digest": "sha256:23fb9e54618fe958ecf901c471d1e3fe29b1ebd36abbf9131e3bfad710b5fb53",
+    "config_user": "10002:10002",
+    "environment_keys": [
+      "GPG_KEY",
+      "HF_HOME",
+      "HF_HUB_OFFLINE",
+      "HOME",
+      "LANG",
+      "OMP_NUM_THREADS",
+      "OPENBLAS_NUM_THREADS",
+      "PATH",
+      "PYTHONDONTWRITEBYTECODE",
+      "PYTHONUNBUFFERED",
+      "PYTHON_SHA256",
+      "PYTHON_VERSION",
+      "TOKENIZERS_PARALLELISM"
+    ],
+    "identity": "index",
+    "layers": 11,
+    "platform": "linux/amd64",
+    "repo_tags": [
+      "loop-whisperer:v1.2"
+    ],
+    "rootfs_verified": true
+  },
+  "full_dev_run": false,
+  "image_id": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+  "local_only": true,
+  "member_count": 18,
+  "members": [
+    {
+      "bytes": 758,
+      "name": ".dockerignore",
+      "sha256": "8ac4781a2312c92f8860c36ff31938705473b99c80468386f8201c261c45bdb4",
+      "stored_bytes": 284
+    },
+    {
+      "bytes": 3953,
+      "name": "README.md",
+      "sha256": "545f138723299ca1f90e665d15b5d1ed68144833a1138110f5fb48d33696ff63",
+      "stored_bytes": 1914
+    },
+    {
+      "bytes": 460131328,
+      "name": "algorithm-image.tar",
+      "sha256": "ef5155cf8429e1f3fa8651f633b3630c80392f19960333c346ca700fe2b2be63",
+      "stored_bytes": 459227608
+    },
+    {
+      "bytes": 1143,
+      "name": "algorithms/__init__.py",
+      "sha256": "7602be20d857479a21a874774419c9e316f459994a777682c48fa8f520506f78",
+      "stored_bytes": 533
+    },
+    {
+      "bytes": 2962,
+      "name": "algorithms/base.py",
+      "sha256": "5ff6312bf4659d2a7b003e7f62397d830b809796b50be094f99c8a3380f3f6a7",
+      "stored_bytes": 1333
+    },
+    {
+      "bytes": 5455,
+      "name": "algorithms/baselines/bm25.py",
+      "sha256": "6f2eff42d38f09db4f9099e00e00cb12bedaf0a269044790dc11be31951249e7",
+      "stored_bytes": 1972
+    },
+    {
+      "bytes": 10786,
+      "name": "algorithms/baselines/dense_static.py",
+      "sha256": "e0de64630dd7fc627829f24e71eaf99a938c1045e242d7132d29d9f6c96ae2f2",
+      "stored_bytes": 3754
+    },
+    {
+      "bytes": 679,
+      "name": "algorithms/baselines/no_retrieval.py",
+      "sha256": "39ff8ef82e31adc379327033205974f95f74e7d1a7e3f893c89cfdf04ec93f6e",
+      "stored_bytes": 366
+    },
+    {
+      "bytes": 5143,
+      "name": "algorithms/baselines/random.py",
+      "sha256": "e0c4043584c2e18b5a7e6de0642f2b962b99e898f22ec67d33b033c61c53c3cd",
+      "stored_bytes": 1891
+    },
+    {
+      "bytes": 621,
+      "name": "algorithms/methods/example.py",
+      "sha256": "316c106db76f1a9c509426ad79539fcd815ca4440d150b05452754ec18d74138",
+      "stored_bytes": 342
+    },
+    {
+      "bytes": 17012,
+      "name": "algorithms/methods/shop_v11.py",
+      "sha256": "0eb66617232c6e9b1ae17832231856d86f47127f21a22939e1a8081854b40279",
+      "stored_bytes": 6055
+    },
+    {
+      "bytes": 31840,
+      "name": "algorithms/methods/whisperer.py",
+      "sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+      "stored_bytes": 11206
+    },
+    {
+      "bytes": 9238,
+      "name": "algorithms/methods/whisperer_v11.py",
+      "sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+      "stored_bytes": 3425
+    },
+    {
+      "bytes": 9493,
+      "name": "algorithms/methods/whisperer_v12.py",
+      "sha256": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+      "stored_bytes": 3497
+    },
+    {
+      "bytes": 2299,
+      "name": "algorithms/protocol.py",
+      "sha256": "87cb16b2c5155a8390ee353da71ef64af6b7fbfba76e5c7f94e3b7273e911087",
+      "stored_bytes": 826
+    },
+    {
+      "bytes": 6041,
+      "name": "algorithms/service.py",
+      "sha256": "b343db2aa1e3780ebecf81da493cc90e6a2b9d9b35073eaf484d38077c431861",
+      "stored_bytes": 1987
+    },
+    {
+      "bytes": 1768,
+      "name": "docker/Dockerfile.algorithm",
+      "sha256": "5a6d8e62c51c46ecef8748bad128e9a06d04effb7431736aff5100f2d578c5a9",
+      "stored_bytes": 994
+    },
+    {
+      "bytes": 235,
+      "name": "docker/requirements.algorithm.txt",
+      "sha256": "eb570cdfa91691a267c3b58d14ccdd71b15fd1b59c05d8f46837e3f98b38c927",
+      "stored_bytes": 176
+    }
+  ],
+  "method": "algorithms/methods/whisperer_v12.py",
+  "model_calls": 0,
+  "model_deletions": 0,
+  "official_verified": true,
+  "paid_calls": 0,
+  "submissions": 0,
+  "threshold_changes": 0,
+  "top_level": [
+    ".dockerignore",
+    "README.md",
+    "algorithm-image.tar",
+    "algorithms",
+    "docker"
+  ],
+  "zip_bytes": 459270501,
+  "zip_sha256": "3fdc09f5a94609cf8432ef8c5f7944f2b34abbc1a911e730aed5d37be9a4301f"
+}

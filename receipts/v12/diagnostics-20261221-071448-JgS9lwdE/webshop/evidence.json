@@ -1,0 +1,293 @@
+{
+  "trace": "receipts/v12/resume-20261221-063328-E94PVI4c/gate2/webshop/official/20261220_223759_webshop_701adebe/traces.jsonl",
+  "trace_sha256": "c45aa85c8c3e54d6f2ea728c35a021360d2d6e20d3465bb5a115a10873289e74",
+  "recorded_task": "webshop/dev/beauty/00514",
+  "demo_rows_checked": 1000,
+  "goal_rows_checked": 50,
+  "dev_goal_count_by_eligible_demos": {
+    "0": 37,
+    "1": 10,
+    "2": 3
+  },
+  "eligible_pairs": 16,
+  "goal_demo_pairs": 50000,
+  "prior_decisions_file": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/webshop-analysis/decisions.json",
+  "prior_score_file": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/webshop-analysis/score.json",
+  "threshold": 0.55,
+  "recorded_requests": [
+    {
+      "call": 1,
+      "state_line": 2,
+      "request_line": 4,
+      "action_result_line": 7,
+      "current_menu": [],
+      "search_available": true,
+      "current_menu_delivered": true,
+      "buy_listed": false,
+      "controls_lost_from_product": [],
+      "price": "",
+      "original_guidance": "",
+      "original_action": "search[spa gift set dry skin not tested on animals under 60 dollars]",
+      "valid": true,
+      "click_listed_previous_request": null
+    },
+    {
+      "call": 2,
+      "state_line": 7,
+      "request_line": 10,
+      "action_result_line": 13,
+      "current_menu": [
+        "click[back to search]",
+        "click[next >]",
+        "click[b08c2mp6x7]",
+        "click[b08ccfn52z]",
+        "click[b00159hfwg]",
+        "click[b006t8c8ma]",
+        "click[b09km9cdnp]",
+        "click[b0991rh3t3]",
+        "click[b081y94byn]",
+        "click[b09ckzwyll]",
+        "click[b09gtktxkn]",
+        "click[b09kx2n7t4]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": false,
+      "controls_lost_from_product": [],
+      "price": "",
+      "original_guidance": "",
+      "original_action": "click[b08c2mp6x7]",
+      "valid": true,
+      "click_listed_previous_request": false
+    },
+    {
+      "call": 3,
+      "state_line": 13,
+      "request_line": 16,
+      "action_result_line": 19,
+      "current_menu": [
+        "click[back to search]",
+        "click[< prev]",
+        "click[description]",
+        "click[features]",
+        "click[reviews]",
+        "click[buy now]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": true,
+      "controls_lost_from_product": [],
+      "price": "price: $28.0",
+      "original_guidance": "",
+      "original_action": "click[description]",
+      "valid": true,
+      "click_listed_previous_request": false
+    },
+    {
+      "call": 4,
+      "state_line": 19,
+      "request_line": 22,
+      "action_result_line": 25,
+      "current_menu": [
+        "click[back to search]",
+        "click[< prev]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": false,
+      "controls_lost_from_product": [
+        "click[description]",
+        "click[features]",
+        "click[reviews]",
+        "click[buy now]"
+      ],
+      "price": "",
+      "original_guidance": "",
+      "original_action": "click[features]",
+      "valid": false,
+      "click_listed_previous_request": true
+    },
+    {
+      "call": 5,
+      "state_line": 25,
+      "request_line": 28,
+      "action_result_line": 31,
+      "current_menu": [
+        "click[back to search]",
+        "click[< prev]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": false,
+      "controls_lost_from_product": [],
+      "price": "",
+      "original_guidance": "Failed. Check another listing against the requested features and price.",
+      "original_action": "click[back to search]",
+      "valid": true,
+      "click_listed_previous_request": true
+    },
+    {
+      "call": 6,
+      "state_line": 31,
+      "request_line": 34,
+      "action_result_line": 37,
+      "current_menu": [],
+      "search_available": true,
+      "current_menu_delivered": true,
+      "buy_listed": false,
+      "controls_lost_from_product": [],
+      "price": "",
+      "original_guidance": "",
+      "original_action": "search[spa gift set dry skin not tested on animals cruelty free under 60]",
+      "valid": true,
+      "click_listed_previous_request": null
+    },
+    {
+      "call": 7,
+      "state_line": 37,
+      "request_line": 40,
+      "action_result_line": 43,
+      "current_menu": [
+        "click[back to search]",
+        "click[next >]",
+        "click[b08c2mp6x7]",
+        "click[b09km9cdnp]",
+        "click[b091g2yt9p]",
+        "click[b09bgdrtlz]",
+        "click[b0728cbkcd]",
+        "click[b074g359vx]",
+        "click[b074g3pp28]",
+        "click[b074g3q5yq]",
+        "click[b074g3w73q]",
+        "click[b074g3x3tm]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": false,
+      "controls_lost_from_product": [],
+      "price": "",
+      "original_guidance": "",
+      "original_action": "click[b091g2yt9p]",
+      "valid": true,
+      "click_listed_previous_request": false
+    },
+    {
+      "call": 8,
+      "state_line": 43,
+      "request_line": 46,
+      "action_result_line": 49,
+      "current_menu": [
+        "click[back to search]",
+        "click[< prev]",
+        "click[description]",
+        "click[features]",
+        "click[reviews]",
+        "click[buy now]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": true,
+      "controls_lost_from_product": [],
+      "price": "price: $30.0",
+      "original_guidance": "",
+      "original_action": "click[description]",
+      "valid": true,
+      "click_listed_previous_request": false
+    },
+    {
+      "call": 9,
+      "state_line": 49,
+      "request_line": 52,
+      "action_result_line": 55,
+      "current_menu": [
+        "click[back to search]",
+        "click[< prev]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": false,
+      "controls_lost_from_product": [
+        "click[description]",
+        "click[features]",
+        "click[reviews]",
+        "click[buy now]"
+      ],
+      "price": "",
+      "original_guidance": "",
+      "original_action": "click[buy now]",
+      "valid": false,
+      "click_listed_previous_request": true
+    },
+    {
+      "call": 10,
+      "state_line": 55,
+      "request_line": 58,
+      "action_result_line": 61,
+      "current_menu": [
+        "click[back to search]",
+        "click[< prev]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": false,
+      "controls_lost_from_product": [],
+      "price": "",
+      "original_guidance": "Failed. Check another listing against the requested features and price.",
+      "original_action": "click[< prev]",
+      "valid": true,
+      "click_listed_previous_request": true
+    },
+    {
+      "call": 11,
+      "state_line": 61,
+      "request_line": 64,
+      "action_result_line": 67,
+      "current_menu": [
+        "click[back to search]",
+        "click[< prev]",
+        "click[description]",
+        "click[features]",
+        "click[reviews]",
+        "click[buy now]"
+      ],
+      "search_available": false,
+      "current_menu_delivered": true,
+      "buy_listed": true,
+      "controls_lost_from_product": [],
+      "price": "price: $30.0",
+      "original_guidance": "",
+      "original_action": "click[buy now]",
+      "valid": true,
+      "click_listed_previous_request": false
+    }
+  ],
+  "prior_score": 0.3333333333333333,
+  "prior_components": {
+    "r_type": 1.0,
+    "r_att": 0.0,
+    "r_price": true,
+    "w_att": 0.6666666666666666,
+    "w_price": 0.3333333333333333
+  },
+  "prior_official_replay_all_steps_identical": true,
+  "price_limit": [
+    [
+      "lower than",
+      "60.00"
+    ]
+  ],
+  "displayed_final_price": "price: $30.0",
+  "public_text_check": {
+    "scope": "Instruction removed. Exact phrases in visible product and description text only. No evaluator labels used.",
+    "first_item_description_call": 4,
+    "first_item_contains_dry_skin": true,
+    "purchased_item_calls": [
+      8,
+      9,
+      11
+    ],
+    "purchased_item_contains_dry_skin": false,
+    "purchased_item_title_and_description_contain_cruelty_free": true
+  },
+  "new_generations": 0
+}

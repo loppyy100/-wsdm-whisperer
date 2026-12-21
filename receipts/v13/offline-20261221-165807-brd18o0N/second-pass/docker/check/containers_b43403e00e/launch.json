@@ -1,0 +1,13 @@
+{
+  "images": {
+    "algorithm": "sha256:c120b0aab1963db310e33a077a074303b9b521774e0548278bd715338fffe5af",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "command": "check",
+  "method": "algorithms/methods/whisperer_v13.py",
+  "smoke": 0,
+  "algorithm_cpus": 4,
+  "algorithm_memory": "8g",
+  "platform": "linux/amd64",
+  "config_file": "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/config.yaml"
+}

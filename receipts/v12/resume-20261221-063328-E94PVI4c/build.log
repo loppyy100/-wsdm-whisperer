@@ -1,0 +1,61 @@
+Start 2026-12-21T06:33:53+08:00
+docker build --platform linux/amd64 -f docker/Dockerfile.algorithm -t loop-whisperer:v1.2 --network=host --build-arg HTTPS_PROXY --build-arg HTTP_PROXY --build-arg NO_PROXY .
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.algorithm
+#1 transferring dockerfile: 1.88kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 3.6s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/python:3.11.13-slim-bookworm
+#4 DONE 2.1s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 859B done
+#5 DONE 0.0s
+
+#6 [1/8] FROM docker.io/library/python:3.11.13-slim-bookworm@sha256:86adf8dbadc3d6e82ee5dd2c74bec2e1c2467cdad47886280501df722372d2e1
+#6 resolve docker.io/library/python:3.11.13-slim-bookworm@sha256:86adf8dbadc3d6e82ee5dd2c74bec2e1c2467cdad47886280501df722372d2e1 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 104.99kB done
+#7 DONE 0.0s
+
+#8 [4/8] RUN python -m pip install --no-cache-dir -r /tmp/requirements.algorithm.txt && python -m pip check
+#8 CACHED
+
+#9 [5/8] RUN HF_HUB_OFFLINE=0 HF_HUB_DISABLE_XET=1 python - <<'PY'
+#9 CACHED
+
+#10 [2/8] WORKDIR /app
+#10 CACHED
+
+#11 [3/8] COPY docker/requirements.algorithm.txt /tmp/requirements.algorithm.txt
+#11 CACHED
+
+#12 [6/8] RUN echo "9bc579acdba21c253c62a9bf866891355a63ffa3442b52c8a37d75b2ccb91848  /opt/models/bge-base-en-v1.5/onnx/model.onnx" | sha256sum -c -     && useradd --uid 10002 --create-home participant && chmod -R a+rX /opt/models
+#12 CACHED
+
+#13 [7/8] COPY algorithms/ algorithms/
+#13 DONE 0.1s
+
+#14 [8/8] RUN --network=none python - <<'PY'
+#14 DONE 1.4s
+
+#15 exporting to image
+#15 exporting layers 0.1s done
+#15 exporting manifest sha256:efe85a1a6fb59c2dee2f63b78ecbce71a711b9776175f8c4ca26749cafa0dd11 0.0s done
+#15 exporting config sha256:23fb9e54618fe958ecf901c471d1e3fe29b1ebd36abbf9131e3bfad710b5fb53 0.0s done
+#15 exporting attestation manifest sha256:06bb8c0973cf9d20a151aa2d5f77c0a318801967ed95c8692a60c8da2032ecc7 0.0s done
+#15 exporting manifest list sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd 0.0s done
+#15 naming to docker.io/library/loop-whisperer:v1.2 done
+#15 unpacking to docker.io/library/loop-whisperer:v1.2 0.1s done
+#15 DONE 0.3s
+{"tag": "loop-whisperer:v1.2", "image_id": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd", "platform": "linux/amd64", "bytes": 1447635129, "command": ["docker", "build", "--platform", "linux/amd64", "-f", "docker/Dockerfile.algorithm", "-t", "loop-whisperer:v1.2", "--network=host", "--build-arg", "HTTPS_PROXY", "--build-arg", "HTTP_PROXY", "--build-arg", "NO_PROXY", "."], "before_unchanged": true, "complete": true, "end": "2026-12-21T06:34:02+08:00"} {'alfworld': {'module': 'algorithms.methods.whisperer_v12', 'mode': 'hybrid', 'threshold': 0.24}, 'webshop': {'module': 'algorithms.methods.whisperer_v12', 'mode': 'hybrid', 'threshold': 0.55}, 'hotpotqa': {'module': 'algorithms.methods.whisperer_v12', 'mode': 'hybrid', 'threshold': 0.24}}

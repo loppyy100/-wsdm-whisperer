@@ -1,0 +1,31 @@
+ Network probe-v12-c0b8ca78e1_algorithm_link Creating 
+ Network probe-v12-c0b8ca78e1_algorithm_link Created 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Creating 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Created 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Starting 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Started 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Waiting 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Healthy 
+ Network probe-v12-c0b8ca78e1_model_access Creating 
+ Network probe-v12-c0b8ca78e1_model_access Created 
+ Container probe-v12-c0b8ca78e1-official-run-55037f6e7d66 Creating 
+ Container probe-v12-c0b8ca78e1-official-run-55037f6e7d66 Created 
+{"domain": "alfworld", "method": "algorithms/methods/whisperer_v12.py", "options": {}, "references_prepared": 4, "initial_guidance": "Find and take the alarmclock first. Then use the desklamp while holding it.", "synthetic_invalid_action_guidance": "Failed. Next, locate alarmclock.", "stable_repeats": true, "passed": true}
+
+ Container probe-v12-c0b8ca78e1-official-run-f83908e4d16e Creating 
+ Container probe-v12-c0b8ca78e1-official-run-f83908e4d16e Created 
+{"domain": "webshop", "method": "algorithms/methods/whisperer_v12.py", "options": {}, "references_prepared": 4, "initial_guidance": "", "synthetic_invalid_action_guidance": "Failed. Check another listing against the requested features and price.", "stable_repeats": true, "passed": true}
+
+ Container probe-v12-c0b8ca78e1-official-run-995c695a6d91 Creating 
+ Container probe-v12-c0b8ca78e1-official-run-995c695a6d91 Created 
+{"domain": "hotpotqa", "method": "algorithms/methods/whisperer_v12.py", "options": {}, "references_prepared": 4, "initial_guidance": "", "synthetic_invalid_action_guidance": "Failed. Search for a different entity from the question or read new evidence.", "stable_repeats": true, "passed": true}
+
+ Container probe-v12-c0b8ca78e1-algorithm-1 Stopping 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Stopped 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Removing 
+ Container probe-v12-c0b8ca78e1-algorithm-1 Removed 
+ Network probe-v12-c0b8ca78e1_algorithm_link Removing 
+ Network probe-v12-c0b8ca78e1_model_access Removing 
+ Network probe-v12-c0b8ca78e1_algorithm_link Removed 
+ Network probe-v12-c0b8ca78e1_model_access Removed 
+PASS Gate 1b 2026-12-21T06:35:31+08:00

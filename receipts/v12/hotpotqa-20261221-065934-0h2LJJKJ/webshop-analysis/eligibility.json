@@ -1,0 +1,15 @@
+{
+  "references": 1000,
+  "eligible": 0,
+  "domain": "webshop",
+  "task": "webshop/dev/beauty/00514",
+  "mode": "hybrid",
+  "options": {},
+  "fixed_threshold": 0.55,
+  "goal_index_only": true,
+  "qwen_calls": 0,
+  "source": "Frozen Memory.start and ShopMemory eligibility. No step rerank or threshold sweep.",
+  "image": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+  "corpus_sha256": "8323bae2e722ff4943112ad048e4bd8f40ca0fa3dac02c27c71ee87fb22f0ff2",
+  "trace_sha256": "c45aa85c8c3e54d6f2ea728c35a021360d2d6e20d3465bb5a115a10873289e74"
+}

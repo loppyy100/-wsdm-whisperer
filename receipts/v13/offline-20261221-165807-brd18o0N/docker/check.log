@@ -1,0 +1,31 @@
+ Container agentic-724cc1f9c8-algorithm-1 Creating 
+ Container agentic-724cc1f9c8-algorithm-1 Created 
+ Container agentic-724cc1f9c8-algorithm-1 Starting 
+ Container agentic-724cc1f9c8-algorithm-1 Started 
+ Container agentic-724cc1f9c8-algorithm-1 Waiting 
+ Container agentic-724cc1f9c8-algorithm-1 Healthy 
+ Container agentic-724cc1f9c8-official-run-c189e5fb5ee8 Creating 
+ Container agentic-724cc1f9c8-official-run-c189e5fb5ee8 Created 
+alfworld: 50 tasks; 1000 loaded references; checks passed. No model calls.
+ Container agentic-724cc1f9c8-official-run-15f1269a5047 Creating 
+ Container agentic-724cc1f9c8-official-run-15f1269a5047 Created 
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/usr/local/lib/python3.11/site-packages/thefuzz/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Loaded 12087 goals.
+webshop: 50 tasks; 1000 loaded references; checks passed. No model calls.
+ Container agentic-724cc1f9c8-official-run-9846399d0941 Creating 
+ Container agentic-724cc1f9c8-official-run-9846399d0941 Created 
+hotpotqa: 50 tasks; 1000 loaded references; checks passed. No model calls.
+Host results: /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v13/offline-20261221-165807-brd18o0N/docker/stage-iv9aojvl/results/check/containers_141c501c1a
+ Container agentic-724cc1f9c8-algorithm-1 Stopping 
+ Container agentic-724cc1f9c8-algorithm-1 Stopped 
+ Container agentic-724cc1f9c8-algorithm-1 Removing 
+ Container agentic-724cc1f9c8-algorithm-1 Removed 
+ Network agentic-724cc1f9c8_algorithm_link Removing 
+ Network agentic-724cc1f9c8_model_access Removing 
+ Network agentic-724cc1f9c8_algorithm_link Removed 
+ Network agentic-724cc1f9c8_model_access Removed 

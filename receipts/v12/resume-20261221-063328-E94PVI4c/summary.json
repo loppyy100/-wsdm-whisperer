@@ -1,0 +1,69 @@
+{
+  "build": {
+    "image_id": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "manifest": "build.json",
+    "tag": "loop-whisperer:v1.2",
+    "verified": true
+  },
+  "checks": {
+    "all_calls_reconciled": true,
+    "checkpoint_matches": 22,
+    "default_thresholds": {
+      "alfworld": 0.24,
+      "hotpotqa": 0.24,
+      "webshop": 0.55
+    },
+    "frozen_sources_and_config_unchanged": true,
+    "model_retained_and_reverified_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+    "no_threshold_changes": true,
+    "official_image_unchanged": true,
+    "paid_calls": 0,
+    "rankable": false,
+    "server_stopped": true,
+    "submissions": 0,
+    "v11_image_unchanged": true
+  },
+  "gate1b": {
+    "domains": [
+      "alfworld",
+      "hotpotqa",
+      "webshop"
+    ],
+    "model_calls": 0,
+    "passed": true,
+    "receipt": "gate1b/receipt.json"
+  },
+  "gate2": {
+    "hotpotqa": {
+      "calls": 0,
+      "cap": 20,
+      "reason": "WebShop did not pass",
+      "score": null,
+      "status": "held"
+    },
+    "passed": false,
+    "stopped_on": "WebShop completed with success=false. Stop at the first failed task.",
+    "webshop": {
+      "audit": "gate2/webshop/audit.json",
+      "call_table": "gate2/webshop/calls.md",
+      "calls": 11,
+      "cap": 20,
+      "guidance_nonempty": 2,
+      "guidance_tokens": 24,
+      "http_400": 0,
+      "invalid": 2,
+      "loop_period": 0,
+      "passed": false,
+      "result": "gate2/webshop/result.json",
+      "score": 0.3333333333333333,
+      "valid": 9
+    }
+  },
+  "images": {
+    "algorithm": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "method": "algorithms/methods/whisperer_v12.py",
+  "method_sha256": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+  "recorded": "2026-12-21T06:54:25+08:00"
+}

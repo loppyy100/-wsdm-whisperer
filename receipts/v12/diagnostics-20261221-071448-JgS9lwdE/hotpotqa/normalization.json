@@ -1,0 +1,131 @@
+{
+  "scope": "Offline exact match checks on one recorded development task. Gold went only to the official evaluator. No algorithm inputs or live interactions.",
+  "task_id": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+  "goal": "Of these two publication--Báiki and Sick--what type of publication is the one that was published most frequently? ",
+  "trace": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/gate2/hotpotqa/official/20261220_230001_hotpotqa_e6322225/traces.jsonl",
+  "trace_sha256": "193559e921506fed3cb16999bc99e3fcf8478155b8c9601803ab5d996d3babcc",
+  "config_sha256": "d1d23e0f4740540697890e6f5aefe73dbb282d5cae084956752530a248478578",
+  "public_task_file": "data/hotpotqa/tasks.jsonl",
+  "evaluation_task_file": "resources/hotpotqa/tasks.jsonl",
+  "game_sha256": "d53f6a0c8f341e35237846553192c4e8a9a1d35e59a16caff2c7c65bff030551",
+  "matches_recorded_game_fingerprint": true,
+  "public_row_has_answer": false,
+  "gold": "satirical-humor magazine",
+  "supporting_facts": {
+    "title": [
+      "Báiki",
+      "Sick (magazine)"
+    ],
+    "sent_id": [
+      0,
+      0
+    ]
+  },
+  "reads": [
+    {
+      "line": 13,
+      "action": "read[24f04908cfe83817f164a56c]",
+      "id": "24f04908cfe83817f164a56c",
+      "title": "Báiki",
+      "text": "Báiki: The International Sámi Journal (\"Báiki\" means place in Sami) is a biannual English-language publication that covers Sami culture, history, and current affairs. The coverage also includes the community affairs of the Sami in North America, estimated at some 30,000 people."
+    },
+    {
+      "line": 25,
+      "action": "read[6a9c2bca67c69a4a9f0d177e]",
+      "id": "6a9c2bca67c69a4a9f0d177e",
+      "title": "Sick (magazine)",
+      "text": "Sick was a satirical-humor magazine published from 1960 to 1980, lasting 134 issues."
+    }
+  ],
+  "finish": {
+    "line": 31,
+    "action": "finish[Magazine]",
+    "valid": true,
+    "score": 0.0,
+    "success": false
+  },
+  "prior_calls": 5,
+  "prior_nonempty_guidance": 0,
+  "gold_occurs_verbatim_in_read_lines": [
+    25
+  ],
+  "official_image": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63",
+  "evaluator_commit": "3635853403a8735609ee997664e1528f4480762a",
+  "matches_evaluator_lock": true,
+  "normalization_steps": [
+    "lowercase",
+    "delete ASCII string.punctuation",
+    "remove standalone articles a/an/the",
+    "collapse whitespace",
+    "compare normalized strings for equality"
+  ],
+  "scoring_probe": {
+    "path": "/app/third_party/hotpotqa/hotpot_evaluate_v1.py",
+    "sha256": "d35fc91a6db21d791dbdda11daf3856e9359f5701d54e3eefba20d88fecc02c0",
+    "adapter_sha256": "6b35dabfae36b2205c6057b19bb7e1c3be24d90fefa27881da492cc384fa3e0b",
+    "normalized_gold": "satiricalhumor magazine",
+    "cases": {
+      "recorded": {
+        "prediction": "Magazine",
+        "normalized": "magazine",
+        "exact_match": 0
+      },
+      "case_only": {
+        "prediction": "magazine",
+        "normalized": "magazine",
+        "exact_match": 0
+      },
+      "article_and_punctuation": {
+        "prediction": "a Magazine.",
+        "normalized": "magazine",
+        "exact_match": 0
+      },
+      "source_span": {
+        "prediction": "satirical-humor magazine",
+        "normalized": "satiricalhumor magazine",
+        "exact_match": 1
+      },
+      "case_whitespace_article_punctuation": {
+        "prediction": "  The   SATIRICAL-HUMOR MAGAZINE.  ",
+        "normalized": "satiricalhumor magazine",
+        "exact_match": 1
+      },
+      "hyphen_removed": {
+        "prediction": "satiricalhumor magazine",
+        "normalized": "satiricalhumor magazine",
+        "exact_match": 1
+      },
+      "hyphen_as_space": {
+        "prediction": "satirical humor magazine",
+        "normalized": "satirical humor magazine",
+        "exact_match": 0
+      },
+      "modifier_only": {
+        "prediction": "satirical-humor",
+        "normalized": "satiricalhumor",
+        "exact_match": 0
+      },
+      "gold_self_check": {
+        "prediction": "satirical-humor magazine",
+        "normalized": "satiricalhumor magazine",
+        "exact_match": 1
+      }
+    }
+  },
+  "qwen_generation_calls": 0,
+  "submissions": 0,
+  "evidence_in_final_request": {
+    "call": 5,
+    "trace_line": 28,
+    "role": "tool",
+    "messages_with_biannual": [
+      3,
+      5
+    ],
+    "messages_with_verbatim_answer_span": [
+      7,
+      9
+    ],
+    "message_indices": "zero-based within the request"
+  }
+}

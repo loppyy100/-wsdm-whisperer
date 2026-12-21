@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/review/whisperer-v12-20261222-051815-rOkh2Xbg/review.py", line 164, in <module>
+    {"stage":stage_sources, "rebuild":rebuild, "export":export}[sys.argv[1]]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/review/whisperer-v12-20261222-051815-rOkh2Xbg/review.py", line 124, in export
+    assert not any(re.search("(?i)key=|password=|token=|secret=", s) for s in cfg["config"]["Env"])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,144 @@
+{
+  "scope": "Unranked live CPU diagnostic. No HTTP transport, no Docker. Native llama.cpp with bundled Qwen template, BM25. Temporary PDDL interpreter plus original AlfworldAdapter.step. Official TextWorld and OpenJiuwen unavailable.",
+  "task_id": "json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-301/trial_T20190909_150719_492274",
+  "goal": "examine the bowl with the desklamp.",
+  "preflight": {
+    "previous_transitions_matched": 45,
+    "previous_prompt_counts_matched": 46,
+    "model_calls": 0,
+    "previous_trace_sha256": "dff2e1d6810f605465b974778e532c134f8200492c131ece8bf0b0c97b116d5f",
+    "initial_user_message_matched": true
+  },
+  "controls": {
+    "max_model_calls": 15,
+    "stop_on": "success, first adjacent repeated cycle, HTTP 400 or any error, context limit, 15 calls",
+    "max_actions": 50,
+    "context": 16384,
+    "temperature": 0,
+    "thinking": false,
+    "seed": 42,
+    "mode": "bm25",
+    "timeout_seconds": 900,
+    "episode_limit": 3600
+  },
+  "model": "Qwen3.5-9B-Q4_K_M.gguf",
+  "model_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "corpus_sha256": "bbf5c7832cbd869cc6a683c62d051064e647930d83b981965b11fae8a5a79e42",
+  "game_sha256": "b678fd904e5d413c2b195239ee467cd9c9a2a2fcb6cdac77c5cad591a73c6de3",
+  "method": "algorithms/methods/whisperer_v12.py",
+  "method_sha256": "f715a85f022f258d7057161cff7eab1c958cd37b90b4f49fba07c4acbe9307eb",
+  "adapter_sha256": "e5c651ab895829474aa97a23a9d031a766c00ebe679fc91c4290af21a16ab036",
+  "runtime_hashes": {
+    "llama-completion": "7119bef261611b26f326f7c4da4dc3fdeb7bb28e2faf1ec392bda7b21215ef52",
+    "llama-tokenize": "712076edf65a35a84188df933912d9e735758fa7bdffb9796287adfadf4263a3",
+    "template.jinja": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "world.py": "e35e4450a0bca066b04787f7b5ae47609d8a7a8aa481ef0353ca29c87fe1f9f6",
+    "prompts.py": "43ee27b5c320bce695aea9b0af3b174a9bd6e0017a09264696a4b362e86e0f95",
+    "live.py": "1a338eb7c93a0cf255a3221703097aff973b3ab13ad793c87458f80ce051a1f6"
+  },
+  "version": "llama.cpp b12000",
+  "argv": [
+    "/home/tobi/.local/opt/wsdm-llama-b12000-vulkan/llama-b12000/llama-completion",
+    "-m",
+    "/home/tobi/models/wsdm-qwen35-9b-q4km/Qwen3.5-9B-Q4_K_M.gguf",
+    "--offline",
+    "--device",
+    "none",
+    "-ngl",
+    "0",
+    "--threads",
+    "6",
+    "--threads-batch",
+    "6",
+    "-b",
+    "512",
+    "-ub",
+    "128",
+    "--ctx-size",
+    "16384",
+    "--no-context-shift",
+    "--temp",
+    "0",
+    "--seed",
+    "42",
+    "--predict",
+    "2048",
+    "--no-warmup",
+    "--no-escape",
+    "--no-conversation",
+    "--no-display-prompt",
+    "--reasoning",
+    "off",
+    "--special",
+    "--simple-io",
+    "--perf",
+    "--color",
+    "off",
+    "-p",
+    "<rendered prompt>"
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "alfworld_step",
+        "description": "Execute one available ALFWorld action.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "initial": {
+    "goal": "examine the bowl with the desklamp.",
+    "observation": "-= Welcome to TextWorld, ALFRED! =-\n\nYou are in the middle of a room. Looking quickly around you, you see a bed 1, a desk 1, a drawer 17, a drawer 16, a drawer 15, a drawer 14, a drawer 13, a drawer 12, a drawer 11, a drawer 10, a drawer 9, a drawer 8, a drawer 7, a drawer 6, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, and a shelf 1.\n\nYour task is to: examine the bowl with the desklamp.",
+    "available_actions": [
+      "go to bed 1",
+      "go to desk 1",
+      "go to drawer 1",
+      "go to drawer 10",
+      "go to drawer 11",
+      "go to drawer 12",
+      "go to drawer 13",
+      "go to drawer 14",
+      "go to drawer 15",
+      "go to drawer 16",
+      "go to drawer 17",
+      "go to drawer 2",
+      "go to drawer 3",
+      "go to drawer 4",
+      "go to drawer 5",
+      "go to drawer 6",
+      "go to drawer 7",
+      "go to drawer 8",
+      "go to drawer 9",
+      "go to dresser 1",
+      "go to garbagecan 1",
+      "go to shelf 1",
+      "go to shelf 2",
+      "go to shelf 3",
+      "go to shelf 4",
+      "go to shelf 5",
+      "go to shelf 6",
+      "help",
+      "inventory",
+      "look"
+    ],
+    "success": false,
+    "done": false,
+    "score": 0.0,
+    "action_attempts": 0,
+    "environment_steps": 0
+  },
+  "prepare_seconds": 0.109593,
+  "preflight_seconds": 5.162442
+}

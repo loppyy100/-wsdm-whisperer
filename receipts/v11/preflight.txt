@@ -1,0 +1,30 @@
+2026-12-20T06:49:42+08:00
+$ python3 -m tools.package build --host-proxy
+Packaging stopped. [Errno 2] No such file or directory: 'docker'
+$ python3 -m tools.measure --docker --require-dense
+Measurement stopped. [Errno 2] No such file or directory: 'docker'
+$ python3 -m tools.dev check
+No score reported. Docker Engine and Compose v2 are required by the official launcher.
+$ python3 -m tools.dev smoke --method bm25
+No score reported. Stopped before model access. Model calls can incur fees. Review cost and get Tobi's approval before using --allow-model-calls.
+$ python3 -m tools.dev run --method v11
+No score reported. Stopped before model access. Model calls can incur fees. Review cost and get Tobi's approval before using --allow-model-calls.
+$ python3 -m tools.dev
+Method               ALFWorld   WebShop  HotpotQA   Overall
+No Retrieval                —         —         —    0.1988
+Random                      —         —         —    0.3282
+BM25                        —         —         —    0.4141
+Dense Static                —         —         —    0.4278
+loop v1.1                   —         —         —         —
+Baselines are organizer-published validation means. A dash means unavailable.
+https://wsdm2027-cup.github.io/agenticsearch/#evaluation
+No model calls. Use check for free data validation or report --run-dir PATH for existing results.
+$ ~/pytorch-env/bin/python -m tools.measure --model-path downloads/bge-base-en-v1.5 --require-dense
+BGE UNAVAILABLE [alfworld] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+alfworld  whisperer_v11.py  bm25  0.14 → 50/50 starts, 50/50 calls | 0.24 → 50/50 starts, 50/50 calls | 0.34 → 50/50 starts, 50/50 calls
+BGE UNAVAILABLE [webshop] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+webshop  whisperer_v11.py  bm25  0.45 → 27/50 starts, 27/50 calls | 0.55 → 12/50 starts, 12/50 calls | 0.65 → 4/50 starts, 4/50 calls
+BGE UNAVAILABLE [hotpotqa] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+hotpotqa  whisperer_v11.py  bm25  0.14 → 42/50 starts, 42/50 calls | 0.24 → 19/50 starts, 19/50 calls | 0.34 → 5/50 starts, 5/50 calls
+Measurement stopped. BGE unavailable. Diagnostic recorded as fallback. No dense result.
+/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v11/fallback.json

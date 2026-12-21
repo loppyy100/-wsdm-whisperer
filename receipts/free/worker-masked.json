@@ -1,0 +1,151 @@
+{
+  "command": "/usr/bin/python3 -m tools.docker_checks --mask",
+  "complete": true,
+  "domains": {
+    "alfworld": {
+      "default": {
+        "container_memory_bytes": {
+          "current": 72134656,
+          "limit": 8589934592,
+          "peak": 72183808
+        },
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "3e36e347b988b329a5c12722eb67c63375a129fbb1c9e72cc120ca2a0db564e0",
+        "nonempty_starts": 50,
+        "prepare_with_ipc_s": 0.129,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.542,
+          "p50": 0.2214,
+          "p95": 0.3807
+        }
+      },
+      "explicit_bm25": {
+        "container_memory_bytes": {
+          "current": 72347648,
+          "limit": 8589934592,
+          "peak": 72347648
+        },
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "3e36e347b988b329a5c12722eb67c63375a129fbb1c9e72cc120ca2a0db564e0",
+        "nonempty_starts": 50,
+        "prepare_with_ipc_s": 0.12463,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.5128,
+          "p50": 0.2235,
+          "p95": 0.2593
+        }
+      },
+      "fallback_warning": "BGE UNAVAILABLE [alfworld] \u2014 FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json",
+      "matched": true,
+      "mode": "masked",
+      "source_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      }
+    },
+    "hotpotqa": {
+      "default": {
+        "container_memory_bytes": {
+          "current": 141684736,
+          "limit": 8589934592,
+          "peak": 150450176
+        },
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "40088c04f950f77db03ff9447148450bc052ffee7fadd5c558760a6c6c205040",
+        "nonempty_starts": 19,
+        "prepare_with_ipc_s": 0.36767,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.8156,
+          "p50": 0.2204,
+          "p95": 0.2999
+        }
+      },
+      "explicit_bm25": {
+        "container_memory_bytes": {
+          "current": 141942784,
+          "limit": 8589934592,
+          "peak": 152555520
+        },
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "40088c04f950f77db03ff9447148450bc052ffee7fadd5c558760a6c6c205040",
+        "nonempty_starts": 19,
+        "prepare_with_ipc_s": 0.36712,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.6162,
+          "p50": 0.2081,
+          "p95": 0.3501
+        }
+      },
+      "fallback_warning": "BGE UNAVAILABLE [hotpotqa] \u2014 FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json",
+      "matched": true,
+      "mode": "masked",
+      "source_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      }
+    },
+    "webshop": {
+      "default": {
+        "container_memory_bytes": {
+          "current": 150122496,
+          "limit": 8589934592,
+          "peak": 174284800
+        },
+        "demonstration_states": 6,
+        "dev_starts": 50,
+        "guidance_sha256": "cb81ddee8c278df8f11de883079e4aaeb4174aad601adf5a9509b4aedd48902e",
+        "nonempty_starts": 12,
+        "prepare_with_ipc_s": 0.58312,
+        "stable_duplicates": 56,
+        "start_guidance_with_ipc_ms": {
+          "max": 1.2862,
+          "p50": 0.4242,
+          "p95": 0.5124
+        }
+      },
+      "explicit_bm25": {
+        "container_memory_bytes": {
+          "current": 163545088,
+          "limit": 8589934592,
+          "peak": 174284800
+        },
+        "demonstration_states": 6,
+        "dev_starts": 50,
+        "guidance_sha256": "cb81ddee8c278df8f11de883079e4aaeb4174aad601adf5a9509b4aedd48902e",
+        "nonempty_starts": 12,
+        "prepare_with_ipc_s": 0.60243,
+        "stable_duplicates": 56,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.9159,
+          "p50": 0.4383,
+          "p95": 0.5881
+        }
+      },
+      "fallback_warning": "BGE UNAVAILABLE [webshop] \u2014 FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json",
+      "matched": true,
+      "mode": "masked",
+      "source_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      }
+    }
+  },
+  "image": {
+    "bytes": 1447620253,
+    "image_id": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "platform": "linux/amd64",
+    "tag": "loop-whisperer:v1.1"
+  },
+  "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+  "probe_sha256": "ddfff62a88b1c1e51966ce366b8024c7bc095ade0dae69b6a3e0f04818bd31c5",
+  "scope": "Starter JSON worker. First corpus episode and 50 starts per domain. ALFWorld goal only. Other initial templates reconstructed. No agent calls or scores.",
+  "script_sha256": "e3d9c6d330437b51f68384a80fa1dfe609216364b8f88b5c97e9bc339e18b345"
+}

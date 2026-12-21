@@ -1,0 +1,91 @@
+{
+  "alfworld_successful_path": [
+    {
+      "call": 1,
+      "file": "receipts/v12/live-cpu-20261220-1954/call-01.json",
+      "matches_text_and_ids": true,
+      "sha256": "adae317a5fb57fcf2bb1703d7857d3f65a224e2a2a5c0a79905c146f629c3a9a",
+      "trigger": "start"
+    },
+    {
+      "call": 2,
+      "file": "receipts/v12/live-cpu-20261220-1954/call-02.json",
+      "matches_text_and_ids": true,
+      "sha256": "a21291951471534b1127c5013ee31c6a15a04bc85977fe38723766540a3920ce",
+      "trigger": "subgoal"
+    },
+    {
+      "call": 3,
+      "file": "receipts/v12/live-cpu-20261220-1954/call-03.json",
+      "matches_text_and_ids": true,
+      "sha256": "58bdfab672c6c9de7a593fc87c18ab204cd0264f94f297d1630599525209ac8f",
+      "trigger": "subgoal"
+    },
+    {
+      "call": 4,
+      "file": "receipts/v12/live-cpu-20261220-1954/call-04.json",
+      "matches_text_and_ids": true,
+      "sha256": "5ea3a00bceb70a799600e573af6940427f5116051b29dd9b423b1d49de8ef8e1",
+      "trigger": "subgoal"
+    }
+  ],
+  "domains": {
+    "alfworld": {
+      "accepted": 1000,
+      "bound_violations": 0,
+      "corpus_sha256": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+      "guidance_sha256": "c351ac64f013aec196a47d6a13e532634eed4893517a10aa2975a40fdcddc7cc",
+      "matches_v12_digest": true,
+      "observed": {
+        "duplicate_checks": 5901,
+        "nonempty": 2729,
+        "transform_or_light_actions": 667
+      },
+      "peak_qwen_tokens": 24,
+      "states": 5901,
+      "threshold": 0.24,
+      "unique_nonempty": 264
+    },
+    "hotpotqa": {
+      "accepted": 1000,
+      "bound_violations": 0,
+      "corpus_sha256": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+      "guidance_sha256": "e1671fbe333cac4f9166a8e608ce6abcf20500d9919a67f1e381f3268b5a353c",
+      "matches_v12_digest": true,
+      "observed": {
+        "duplicate_checks": 3431,
+        "nonempty": 1675
+      },
+      "peak_qwen_tokens": 20,
+      "states": 3431,
+      "threshold": 0.24,
+      "unique_nonempty": 7
+    },
+    "webshop": {
+      "accepted": 1000,
+      "bound_violations": 0,
+      "corpus_sha256": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+      "guidance_sha256": "685b5aca47988e1d01c89ed116d2a3287c0cda06ac957c84aebb8645d08ac91d",
+      "matches_v12_digest": false,
+      "observed": {
+        "duplicate_checks": 9466,
+        "identical_page": 1414,
+        "nonempty": 2255,
+        "option_loop_or_repeat": 0,
+        "option_stall_warning": 0,
+        "post_option": 1414,
+        "tracked_option": 1414
+      },
+      "peak_qwen_tokens": 23,
+      "states": 9466,
+      "threshold": 0.55,
+      "unique_nonempty": 341,
+      "webshop_differences_from_v12": {
+        "search_clickability_unknown": 1626
+      }
+    }
+  },
+  "method_sha256": "b3f031b4293b2d98bd53d949a32cff5a20ab5fe5e3ee1b58fa4c83b4acbc74b7",
+  "model_calls": 0,
+  "scope": "BM25 public pre-action histories. ALFWorld and WebShop menus absent. HotpotQA menus reconstructed from seen search IDs. Separate four-call ALFWorld fixed-history comparison."
+}

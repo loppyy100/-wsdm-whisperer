@@ -1,0 +1,50 @@
+2026-12-20T06:26:25+08:00
+$ python3 -m tools.package build
+Packaging stopped. [Errno 2] No such file or directory: 'docker'
+docker CLI and local endpoints
+docker unavailable
+ls: cannot access '/var/run/docker.sock': No such file or directory
+ls: cannot access '/run/codex-docker/docker.sock': No such file or directory
+ls: cannot access '/run/user/1000/podman/podman.sock': No such file or directory
+$ podman info
+time="2026-12-20T06:26:25+08:00" level=warning msg="\"/\" is not a shared mount, this could cause issues or missing mounts with rootless containers"
+time="2026-12-20T06:26:25+08:00" level=error msg="running `/usr/bin/newuidmap 19 0 1000 1 1 524288 65536`: newuidmap: write to uid_map failed: Operation not permitted\n"
+Error: cannot set up namespace using "/usr/bin/newuidmap": exit status 1
+Isolated podman info status 125
+$ python3 -m tools.dev check
+No score reported. Docker Engine and Compose v2 are required by the official launcher.
+$ git ls-remote https://github.com/wsdm2027-cup/wsdm2027-cup.github.io.git HEAD
+fatal: unable to access 'https://github.com/wsdm2027-cup/wsdm2027-cup.github.io.git/': Failed to connect to github.com:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+Public model availability
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+000
+$ ~/pytorch-env/bin/python -m tools.audit_v1 hybrid
+Auditing alfworld
+Traceback (most recent call last):
+  File "<frozen runpy>", line 201, in _run_module_as_main
+  File "<frozen runpy>", line 87, in _run_code
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/profile_v1.py", line 155, in <module>
+    main()
+    ~~~~^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/profile_v1.py", line 142, in main
+    model.prepare(rows)
+    ~~~~~~~~~~~~~^^^^^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/algorithms/methods/whisperer.py", line 623, in prepare
+    self.encoder = BGE(self.model_path, self.batch, self.threads)
+                   ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/algorithms/methods/whisperer.py", line 40, in __init__
+    from tokenizers import Tokenizer
+ModuleNotFoundError: No module named 'tokenizers'. Did you mean: 'tokenize'?
+Traceback (most recent call last):
+  File "<frozen runpy>", line 201, in _run_module_as_main
+  File "<frozen runpy>", line 87, in _run_code
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/audit_v1.py", line 181, in <module>
+    run(args)
+    ~~~^^^^^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/audit_v1.py", line 163, in run
+    output = subprocess.run(argv, cwd=ROOT, env=env, input=json.dumps(payload), stdout=subprocess.PIPE,
+                            text=True, check=True)
+  File "/usr/lib64/python3.15/subprocess.py", line 722, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command ['/home/tobi/pytorch-env/bin/python', '-m', 'tools.profile_v1'] returned non-zero exit status 1.

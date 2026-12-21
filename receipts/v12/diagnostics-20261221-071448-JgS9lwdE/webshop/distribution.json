@@ -1,0 +1,241 @@
+{
+  "allowed": 1000,
+  "bins": [
+    {
+      "count": 941,
+      "eligible": 0,
+      "lower_inclusive": 0.0,
+      "upper_exclusive": 0.1
+    },
+    {
+      "count": 53,
+      "eligible": 0,
+      "lower_inclusive": 0.1,
+      "upper_exclusive": 0.2
+    },
+    {
+      "count": 6,
+      "eligible": 0,
+      "lower_inclusive": 0.2,
+      "upper_exclusive": 0.3
+    },
+    {
+      "count": 0,
+      "eligible": 0,
+      "lower_inclusive": 0.3,
+      "upper_exclusive": 0.4
+    },
+    {
+      "count": 0,
+      "eligible": 0,
+      "lower_inclusive": 0.4,
+      "upper_exclusive": 0.5
+    },
+    {
+      "count": 0,
+      "eligible": 0,
+      "lower_inclusive": 0.5,
+      "upper_exclusive": 0.55
+    },
+    {
+      "count": 0,
+      "eligible": 0,
+      "lower_inclusive": 0.55,
+      "upper_exclusive": 0.6
+    },
+    {
+      "count": 0,
+      "eligible": 0,
+      "lower_inclusive": 0.6,
+      "upper_exclusive": 0.7
+    },
+    {
+      "count": 0,
+      "eligible": 0,
+      "lower_inclusive": 0.7,
+      "upper_exclusive": 0.8
+    },
+    {
+      "count": 0,
+      "eligible": 0,
+      "lower_inclusive": 0.8,
+      "upper_exclusive": 0.9
+    },
+    {
+      "count": 0,
+      "eligible": 0,
+      "lower_inclusive": 0.9,
+      "upper_exclusive": 1.01
+    }
+  ],
+  "confidence": {
+    "max": 0.28292478833879736,
+    "mean": 0.011292080842055283,
+    "min": 0.0,
+    "n": 1000,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p90": 0.0,
+    "p95": 0.18181818181818182,
+    "p99": 0.18181818181818182
+  },
+  "confidence_with_required_overlap": {
+    "max": 0.28292478833879736,
+    "mean": 0.19139120071280144,
+    "min": 0.18181818181818182,
+    "n": 59,
+    "p25": 0.18181818181818182,
+    "p50": 0.18181818181818182,
+    "p75": 0.18181818181818182,
+    "p90": 0.2073248429731891,
+    "p95": 0.2727272727272727,
+    "p99": 0.27701022928411306
+  },
+  "corpus_sha256": "8323bae2e722ff4943112ad048e4bd8f40ca0fa3dac02c27c71ee87fb22f0ff2",
+  "cosine": {
+    "max": 0.7490236759185791,
+    "mean": 0.5527167568206787,
+    "min": 0.3464721739292145,
+    "n": 1000,
+    "p25": 0.5123094022274017,
+    "p50": 0.5499064922332764,
+    "p75": 0.5890155881643295,
+    "p90": 0.6247190058231354,
+    "p95": 0.6558113932609558,
+    "p99": 0.6991381216049194
+  },
+  "default_options": {},
+  "eligible": 0,
+  "enough_overlap": 59,
+  "fixed_threshold_only": true,
+  "goal": "i'm looking for a spa gift set that's good for dry skin and hasn't been tested on animals, and price lower than 60.00 dollars",
+  "goal_count": 50,
+  "goal_terms": [
+    "animals",
+    "been",
+    "dry",
+    "gift",
+    "good",
+    "hasn",
+    "lower",
+    "set",
+    "skin",
+    "spa",
+    "tested"
+  ],
+  "goals_with_eligible": 13,
+  "goals_without_eligible": 37,
+  "image": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+  "lexical": {
+    "max": 0.2727272727272727,
+    "mean": 0.09536363636363634,
+    "min": 0.0,
+    "n": 1000,
+    "p25": 0.09090909090909091,
+    "p50": 0.09090909090909091,
+    "p75": 0.09090909090909091,
+    "p90": 0.09090909090909091,
+    "p95": 0.18181818181818182,
+    "p99": 0.18181818181818182
+  },
+  "overlap_required": 2,
+  "passing_confidence": 0,
+  "positive_utility": 987,
+  "qwen_generation_calls": 0,
+  "raw_cosine_at_or_above_equivalent": 0,
+  "raw_cosine_equivalent": 0.8425,
+  "rescaled_semantic": {
+    "max": 0.28292478833879736,
+    "mean": 0.004694090911320273,
+    "min": 0.0,
+    "n": 1000,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0,
+    "p90": 0.0,
+    "p95": 0.01660398074558793,
+    "p99": 0.1403946331569126
+  },
+  "score_stage": "Goal eligibility only. The threshold is applied before step ranking. Scores are reconstructed offline, not recorded logits.",
+  "shortfall": 0.2670752116612027,
+  "task_id": "webshop/dev/beauty/00514",
+  "task_list_sha256": "2c2775d476afde66319e5c9148fdc8e10854a4e73363958cdb30dd9375ed46ad",
+  "threshold": 0.55,
+  "threshold_basis": "max(lexical coverage, max(0, (cosine - 0.65) / 0.35)), zero for insufficient overlap. Eligibility also requires positive utility.",
+  "threshold_sweeps": 0,
+  "top_five": [
+    {
+      "confidence": 0.28292478833879736,
+      "cosine": 0.7490236759185791,
+      "demo_id": "webshop/train/beauty/human_0594",
+      "eligible": false,
+      "goal_term_count": 11,
+      "lexical": 0.2727272727272727,
+      "margin_to_gate": -0.2670752116612027,
+      "overlap": 3,
+      "overlap_ok": true,
+      "passes_confidence": false,
+      "positive_utility": true,
+      "semantic": 0.28292478833879736
+    },
+    {
+      "confidence": 0.2727272727272727,
+      "cosine": 0.6993994116783142,
+      "demo_id": "webshop/train/beauty/human_0041",
+      "eligible": false,
+      "goal_term_count": 11,
+      "lexical": 0.2727272727272727,
+      "margin_to_gate": -0.27727272727272734,
+      "overlap": 3,
+      "overlap_ok": true,
+      "passes_confidence": false,
+      "positive_utility": true,
+      "semantic": 0.14114117622375483
+    },
+    {
+      "confidence": 0.2727272727272727,
+      "cosine": 0.6982724666595459,
+      "demo_id": "webshop/train/beauty/human_0834",
+      "eligible": false,
+      "goal_term_count": 11,
+      "lexical": 0.2727272727272727,
+      "margin_to_gate": -0.27727272727272734,
+      "overlap": 3,
+      "overlap_ok": true,
+      "passes_confidence": false,
+      "positive_utility": true,
+      "semantic": 0.13792133331298823
+    },
+    {
+      "confidence": 0.2727272727272727,
+      "cosine": 0.6971325874328613,
+      "demo_id": "webshop/train/beauty/human_0795",
+      "eligible": false,
+      "goal_term_count": 11,
+      "lexical": 0.2727272727272727,
+      "margin_to_gate": -0.27727272727272734,
+      "overlap": 3,
+      "overlap_ok": true,
+      "passes_confidence": false,
+      "positive_utility": true,
+      "semantic": 0.13466453552246088
+    },
+    {
+      "confidence": 0.2727272727272727,
+      "cosine": 0.6703144907951355,
+      "demo_id": "webshop/train/beauty/human_0325",
+      "eligible": false,
+      "goal_term_count": 11,
+      "lexical": 0.2727272727272727,
+      "margin_to_gate": -0.27727272727272734,
+      "overlap": 3,
+      "overlap_ok": true,
+      "passes_confidence": false,
+      "positive_utility": true,
+      "semantic": 0.05804140227181565
+    }
+  ],
+  "trace_sha256": "c45aa85c8c3e54d6f2ea728c35a021360d2d6e20d3465bb5a115a10873289e74",
+  "zero_confidence": 941
+}

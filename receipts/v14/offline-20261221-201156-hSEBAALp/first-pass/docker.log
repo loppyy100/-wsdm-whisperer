@@ -1,0 +1,66 @@
+Verified local image sha256:2b7db976a0f37f61781cf476ec04a6f839044c1833d03eea49ab3796fd8c69e8
+Disposable configuration label unconfined_u:object_r:container_file_t:s0
+ Container agentic-88dd2429d8-algorithm-1 Creating 
+ Container agentic-88dd2429d8-algorithm-1 Created 
+ Container agentic-88dd2429d8-algorithm-1 Starting 
+ Container agentic-88dd2429d8-algorithm-1 Started 
+ Container agentic-88dd2429d8-algorithm-1 Waiting 
+ Container agentic-88dd2429d8-algorithm-1 Healthy 
+Algorithm filesystem, identity, capability and egress probes passed.
+ Container agentic-88dd2429d8-official-run-332349376baf Creating 
+ Container agentic-88dd2429d8-official-run-332349376baf Created 
+PASS two-container protocol: no_retrieval
+PASS two-container protocol: random
+PASS two-container protocol: bm25
+PASS two-container protocol: dense_static
+ Container agentic-88dd2429d8-algorithm-1 Stopping 
+ Container agentic-88dd2429d8-algorithm-1 Stopped 
+ Container agentic-88dd2429d8-algorithm-1 Recreate 
+ Container agentic-88dd2429d8-algorithm-1 Recreated 
+ Container agentic-88dd2429d8-algorithm-1 Starting 
+ Container agentic-88dd2429d8-algorithm-1 Started 
+ Container agentic-88dd2429d8-algorithm-1 Waiting 
+ Container agentic-88dd2429d8-algorithm-1 Healthy 
+PASS trusted-host algorithm-container replacement and recovery
+This probe is not a container-escape security audit.
+ Container agentic-88dd2429d8-algorithm-1 Stopping 
+ Container agentic-88dd2429d8-algorithm-1 Stopped 
+ Container agentic-88dd2429d8-algorithm-1 Removing 
+ Container agentic-88dd2429d8-algorithm-1 Removed 
+ Network agentic-88dd2429d8_algorithm_link Removing 
+ Network agentic-88dd2429d8_model_access Removing 
+ Network agentic-88dd2429d8_algorithm_link Removed 
+ Network agentic-88dd2429d8_model_access Removed 
+
+ Container agentic-53a0a20b55-algorithm-1 Creating 
+ Container agentic-53a0a20b55-algorithm-1 Created 
+ Container agentic-53a0a20b55-algorithm-1 Starting 
+ Container agentic-53a0a20b55-algorithm-1 Started 
+ Container agentic-53a0a20b55-algorithm-1 Waiting 
+ Container agentic-53a0a20b55-algorithm-1 Healthy 
+ Container agentic-53a0a20b55-official-run-2eefd4a094f9 Creating 
+ Container agentic-53a0a20b55-official-run-2eefd4a094f9 Created 
+alfworld: 50 tasks; 1000 loaded references; checks passed. No model calls.
+ Container agentic-53a0a20b55-official-run-a21b116a3b51 Creating 
+ Container agentic-53a0a20b55-official-run-a21b116a3b51 Created 
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/usr/local/lib/python3.11/site-packages/thefuzz/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Loaded 12087 goals.
+webshop: 50 tasks; 1000 loaded references; checks passed. No model calls.
+ Container agentic-53a0a20b55-official-run-8cf36c8de882 Creating 
+ Container agentic-53a0a20b55-official-run-8cf36c8de882 Created 
+hotpotqa: 50 tasks; 1000 loaded references; checks passed. No model calls.
+Host results: /home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v14/offline-20261221-201156-hSEBAALp/docker/stage-91rqhzt8/results/check/containers_38ce0d3892
+ Container agentic-53a0a20b55-algorithm-1 Stopping 
+ Container agentic-53a0a20b55-algorithm-1 Stopped 
+ Container agentic-53a0a20b55-algorithm-1 Removing 
+ Container agentic-53a0a20b55-algorithm-1 Removed 
+ Network agentic-53a0a20b55_model_access Removing 
+ Network agentic-53a0a20b55_algorithm_link Removing 
+ Network agentic-53a0a20b55_model_access Removed 
+ Network agentic-53a0a20b55_algorithm_link Removed 
+

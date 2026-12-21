@@ -1,0 +1,8 @@
+BGE UNAVAILABLE [alfworld] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+alfworld  whisperer_v11.py  bm25  0.14 → 50/50 starts, 50/50 calls | 0.24 → 50/50 starts, 50/50 calls | 0.34 → 50/50 starts, 50/50 calls
+BGE UNAVAILABLE [webshop] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+webshop  whisperer_v11.py  bm25  0.45 → 27/50 starts, 27/50 calls | 0.55 → 12/50 starts, 12/50 calls | 0.65 → 4/50 starts, 4/50 calls
+BGE UNAVAILABLE [hotpotqa] — FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json
+hotpotqa  whisperer_v11.py  bm25  0.14 → 42/50 starts, 42/50 calls | 0.24 → 19/50 starts, 19/50 calls | 0.34 → 5/50 starts, 5/50 calls
+Measurement stopped. BGE unavailable. Diagnostic recorded as fallback. No dense result.
+/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/receipts/v11/fallback.json

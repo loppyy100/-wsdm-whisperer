@@ -1,0 +1,9 @@
+Method               ALFWorld   WebShop  HotpotQA   Overall
+No Retrieval                —         —         —    0.1988
+Random                      —         —         —    0.3282
+BM25                        —         —         —    0.4141
+Dense Static                —         —         —    0.4278
+loop v1                     —         —         —         —
+Baselines are organizer-published validation means. A dash means unavailable.
+https://wsdm2027-cup.github.io/agenticsearch/#evaluation
+No model calls. Use check for free data validation or report --run-dir PATH for existing results.

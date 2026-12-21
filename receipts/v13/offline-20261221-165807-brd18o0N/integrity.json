@@ -1,0 +1,43 @@
+{
+  "before_sha256": "e35262fb64934adf937a0c0ad80582033dd758e9fdfe457d37e3c0a0478ac751",
+  "image_matches_sources": true,
+  "images": {
+    "agentic-official:cpu": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63",
+    "loop-whisperer:v1.1": "sha256:41a5450c75a56763aedba454e79e40a14548375d44367b297978ec2ff704717c",
+    "loop-whisperer:v1.2": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd"
+  },
+  "llama_tokenize_matches_v12": "712076edf65a35a84188df933912d9e735758fa7bdffb9796287adfadf4263a3",
+  "local_gguf_matches_v12": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+  "old_implementations_unchanged": 13,
+  "prior_receipts_unchanged": 144,
+  "protected_files_changed": [],
+  "protected_files_verified": 208,
+  "source_hashes": {
+    "V13.md": "17554cad909f1f3aac584bc54e5aeb7faa7b43c04d43fa97e75c054248811b9e",
+    "algorithms/methods/shop_v13.py": "6f0822ae8b8dbbd25e8f6b18448f5498dbb8f757ddbd5aa890d9634502453b5d",
+    "algorithms/methods/whisperer_v13.py": "b3f031b4293b2d98bd53d949a32cff5a20ab5fe5e3ee1b58fa4c83b4acbc74b7",
+    "tests/test_v13.py": "30390eab0eaa8eada0933135983a8a3948613438d8afee5eb484dc6e9339ac46",
+    "tools/replay_v13.py": "a597bb0c5603ae9a67334a6d82d460bcc85998284f512816788279e26af8b403",
+    "tools/verify_v13.py": "d0852ff240281149745e4164e9f4810b2d7417de0a977d563419126e45473721"
+  },
+  "v13_image": "sha256:2336206a9c68f7e1ff35443610acaa5a43592181ae08c9e5533d0941acd5ca55",
+  "verified": "2026-12-21T19:16:36.959721+08:00",
+  "verified_v12_manifests": {
+    "receipts/v12/diagnostics-20261221-071448-JgS9lwdE/SHA256SUMS": {
+      "sha256": "fbb39c8a7f629d7ce0df74ad0323e64716e61aba54efa427aa8572973d2120ff",
+      "verified": 13
+    },
+    "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/SHA256SUMS": {
+      "sha256": "82b0b57b31ab899bc0cc11a32c26ff1f2c18e44f90996dd8e5ce85a33a4269c8",
+      "verified": 49
+    },
+    "receipts/v12/live-cpu-20261220-1954/SHA256SUMS": {
+      "sha256": "36984ac6581f6ef167c897c0d5f80ee7a407fb279770b36b54e2eb15462b4edb",
+      "verified": 15
+    },
+    "receipts/v12/resume-20261221-063328-E94PVI4c/SHA256SUMS": {
+      "sha256": "b91d3c1f999dc98be31a63081717d1d151f5b9bc8c284f50e51910313e6cd0f9",
+      "verified": 58
+    }
+  }
+}

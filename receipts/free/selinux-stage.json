@@ -1,0 +1,21 @@
+{
+  "commands": [
+    "verify",
+    "check"
+  ],
+  "copy_and_label_seconds": 2.362,
+  "files": 18459,
+  "independent_inodes_same_size": 18459,
+  "logical_bytes": 18090895874,
+  "original_labels": {
+    "user_home_t": 18459
+  },
+  "original_metadata_unchanged": true,
+  "public_task_and_corpus_files_verified": 6,
+  "scope": "Host-only Btrfs and SELinux stage check. No Docker connection or agent calls.",
+  "script_sha256": "aabad0646b59f5ada24fec9eaf04896112c1997d54e890991321559e78f033e7",
+  "staged_labels": {
+    "container_file_t": 18459
+  },
+  "staging_removed": true
+}

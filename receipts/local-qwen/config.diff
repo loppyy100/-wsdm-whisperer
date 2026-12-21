@@ -1,0 +1,39 @@
+--- config.yaml
++++ config.local.yaml
+@@ -1,26 +1,23 @@
+-# Local development settings. Organizers use their own configuration for evaluation.
+-# Changes take effect on the next launch; no image rebuild is needed.
+-# Fill in base_url and name before running tasks. OpenAI denotes the compatible
+-# Chat Completions protocol, not a required vendor. Keep credentials outside YAML.
++# LOCAL-QUANTIZED-DIRECTIONAL · development only · one task per domain
+ model:
+-  provider: OpenAI  # Compatible protocol for OpenRouter or Qwen/DashScope, not a vendor name.
+-  base_url: ""  # OpenRouter: https://openrouter.ai/api/v1; DashScope (Beijing): https://dashscope.aliyuncs.com/compatible-mode/v1
+-  name: ""  # OpenRouter: qwen/qwen3.5-9b; other providers: their exact Qwen3.5-9B model ID, if available.
++  provider: OpenAI
++  base_url: http://127.0.0.1:18081/v1
++  name: qwen3.5-9b-q4_k_m-local
+   temperature: 0.0
+   max_tokens: 2048
+-  request_timeout_seconds: 120
+-  api_key_env: MODEL_API_KEY
+-  extra_body: {}  # Optional service/model-specific parameters.
++  request_timeout_seconds: 900
++  api_key_env: WSDM_LOCAL_PLACEHOLDER
++  extra_body:
++    chat_template_kwargs:
++      enable_thinking: false
+ algorithm:
+   endpoint: http://algorithm:8765
+-  # Competition runs use these empty options. See algorithms/methods/whisperer_v11.py.
+-  # For an explicit lexical-only ablation, use {mode: bm25} in config.local.yaml.
+   options: {}
+ data:
+   seed: 42
+ limits:
+   max_actions: 50
+   max_model_calls: 50
+-  episode_timeout_seconds: 300
++  episode_timeout_seconds: 3600
+ output:
+   directory: results

@@ -1,0 +1,85 @@
+Disposable configuration label unconfined_u:object_r:container_file_t:s0
+llama.cpp devices Available devices:
+  Vulkan0: AMD Radeon 760M Graphics (RADV PHOENIX) (8142 MiB, 6226 MiB free)
+2026-12-21T06:59:58+08:00 Qwen ready on loopback, no generation preflight
+2026-12-21T07:00:00+08:00 hotpotqa --smoke 1 preparing 1000 references, max 20 local calls
+{"at": "2026-12-21T07:05:29+08:00", "domain": "hotpotqa", "event": "request", "call": 1, "sha256": "cdaa663c3c7ce7bd051329a6e137df57ea9817e8fe391d641a4bda1ce23f7638", "messages": 2, "guidance": "", "retrieved_ids": [], "previous_action": null}
+{"at": "2026-12-21T07:05:39+08:00", "domain": "hotpotqa", "event": "response", "call": 1, "http_status": 200, "seconds": 10.624, "usage": {"completion_tokens": 34, "prompt_tokens": 787, "total_tokens": 821, "prompt_tokens_details": {"cached_tokens": 0}}, "sha256": "999e1b368c851ce07d7063a1f74949885ddaf7215b0f3795b8e75b7b2f6fe45e", "halt": null}
+{"at": "2026-12-21T07:05:40+08:00", "domain": "hotpotqa", "event": "request", "call": 2, "sha256": "f0e2d2a7234e78e58f388d52d0eb141bf8ac82f578c9d2b5298b5e533af1c5be", "messages": 4, "guidance": "", "retrieved_ids": [], "previous_action": "search[Báiki publication]"}
+{"at": "2026-12-21T07:05:56+08:00", "domain": "hotpotqa", "event": "response", "call": 2, "http_status": 200, "seconds": 15.94, "usage": {"completion_tokens": 54, "prompt_tokens": 2148, "total_tokens": 2202, "prompt_tokens_details": {"cached_tokens": 820}}, "sha256": "baacd123a60f038147277959036fc7d13b9bcfe7e585b1b183a03f9c25dc4ceb", "halt": null}
+{"at": "2026-12-21T07:05:56+08:00", "domain": "hotpotqa", "event": "request", "call": 3, "sha256": "929dc80d4803ced49dd34926aff5f97d1bff7f90cbfad6070ffeaea98a278e2f", "messages": 6, "guidance": "", "retrieved_ids": [], "previous_action": "read[24f04908cfe83817f164a56c]"}
+{"at": "2026-12-21T07:06:05+08:00", "domain": "hotpotqa", "event": "response", "call": 3, "http_status": 200, "seconds": 8.429, "usage": {"completion_tokens": 33, "prompt_tokens": 2687, "total_tokens": 2720, "prompt_tokens_details": {"cached_tokens": 2201}}, "sha256": "db08a5fc0367732b69cc976a8fe6fe9c8a32a527b72f51f59cdf4f6fa7fa9795", "halt": null}
+{"at": "2026-12-21T07:06:05+08:00", "domain": "hotpotqa", "event": "request", "call": 4, "sha256": "d5bfe3a576801e67496a04f9eaa721143aa4673c9d6a20f8b30067505154c18d", "messages": 8, "guidance": "", "retrieved_ids": [], "previous_action": "search[Sick publication]"}
+{"at": "2026-12-21T07:06:23+08:00", "domain": "hotpotqa", "event": "response", "call": 4, "http_status": 200, "seconds": 17.882, "usage": {"completion_tokens": 54, "prompt_tokens": 4249, "total_tokens": 4303, "prompt_tokens_details": {"cached_tokens": 2719}}, "sha256": "2414c5ca662f9c6bd3e1a5303385996a628bb8534335b27ac6de68d4d535bff0", "halt": null}
+{"at": "2026-12-21T07:06:23+08:00", "domain": "hotpotqa", "event": "request", "call": 5, "sha256": "defd598f06508ac7034d89c9aa661880c04684039280ff9418e5e5ca52021167", "messages": 10, "guidance": "", "retrieved_ids": [], "previous_action": "read[6a9c2bca67c69a4a9f0d177e]"}
+{"at": "2026-12-21T07:06:33+08:00", "domain": "hotpotqa", "event": "response", "call": 5, "http_status": 200, "seconds": 10.134, "usage": {"completion_tokens": 33, "prompt_tokens": 4999, "total_tokens": 5032, "prompt_tokens_details": {"cached_tokens": 4302}}, "sha256": "fbf76b0af8fdb0969b6456d80934f790a092433314969bc15755f1dc0ecf620f", "halt": null}
+{
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "domain": "hotpotqa",
+  "started": "2026-12-21T06:59:51+08:00",
+  "method": "algorithms/methods/whisperer_v12.py",
+  "images": {
+    "algorithm": "sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "cap": 20,
+  "passed": false,
+  "calls": 5,
+  "paid_calls": 0,
+  "submissions": 0,
+  "rankable": false,
+  "prior_gate_sha256": "7e8a367ced73c173f6ae3f24429f7923d3ef80f0f9b5197fe3319266d6875e99",
+  "official_exit": 0,
+  "server_alive": true,
+  "task_id": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+  "success": false,
+  "status": "failed",
+  "score": 0.0,
+  "official_termination": "environment_finished",
+  "error": null,
+  "loop_period": 0,
+  "termination": "environment_finished",
+  "http_status": [
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "actions": [
+    "search[B\u00e1iki publication]",
+    "read[24f04908cfe83817f164a56c]",
+    "search[Sick publication]",
+    "read[6a9c2bca67c69a4a9f0d177e]",
+    "finish[Magazine]"
+  ],
+  "valid_actions": 5,
+  "fallback": false,
+  "invalid_actions": 0,
+  "input_tokens": 14870,
+  "output_tokens": 208,
+  "reasoning_tokens": 0,
+  "thinking_visible": false,
+  "guidance_nonempty": 0,
+  "guidance_rendered": 0,
+  "official_requests": 5,
+  "official_responses": 5,
+  "attempts": 1,
+  "controls_ok": true,
+  "preparation_seconds": 322.70417529999986,
+  "episode_seconds": 66.14923655400025,
+  "traces_sha256": "193559e921506fed3cb16999bc99e3fcf8478155b8c9601803ab5d996d3babcc",
+  "official_summary": {
+    "expected_tasks": 1,
+    "attempted_tasks": 1,
+    "complete": true,
+    "primary_metric": "score",
+    "score": 0.0,
+    "successful_tasks": 0,
+    "errors": 0,
+    "rankable": false
+  },
+  "guard_stop": null,
+  "blocked_before_qwen": 0,
+  "finished": "2026-12-21T07:06:38+08:00"
+}

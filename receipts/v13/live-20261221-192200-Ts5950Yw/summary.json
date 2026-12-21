@@ -1,0 +1,281 @@
+{
+  "cap_per_task": 20,
+  "domains": {
+    "hotpotqa": {
+      "diagnosis": "Both article reads matched v1.2. Qwen received the reminder and the exact phrase in the final request. Its finish action compared publication frequency in a sentence and omitted the hyphenated modifier. Exact match failed.",
+      "fixed": false,
+      "identical_server_settings": true,
+      "matched_metadata": [
+        "selected_tasks",
+        "tasks_sha256",
+        "corpus_sha256",
+        "games_sha256",
+        "runtime_versions",
+        "system_prompt",
+        "data_report"
+      ],
+      "matching_initial_actions": 4,
+      "threshold": 0.24,
+      "v12": {
+        "attempts": 1,
+        "audit": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/gate2/hotpotqa/audit.json",
+        "calls": 5,
+        "cap": 20,
+        "complete": true,
+        "context": 16384,
+        "domain": "hotpotqa",
+        "episode_score": 0.0,
+        "final_action": "finish[Magazine]",
+        "guard_block_reason": null,
+        "guard_http_errors": [],
+        "guidance_tokens": 0,
+        "hints": [],
+        "invalid_actions": 0,
+        "largest_prompt": 4999,
+        "largest_prompt_call": 5,
+        "loops": [],
+        "official_requests": 5,
+        "official_summary_score": 0.0,
+        "output_tokens": 208,
+        "percent_used_at_peak": 30.51,
+        "prompt_tokens": 14870,
+        "qwen_http_200": 5,
+        "qwen_http_errors": 0,
+        "rejected": [],
+        "remaining_at_peak": 11385,
+        "status": "failed",
+        "success": false,
+        "task_id": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+        "termination": "environment_finished",
+        "trace": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/gate2/hotpotqa/official/20261220_230001_hotpotqa_e6322225/traces.jsonl",
+        "trace_sha256": "193559e921506fed3cb16999bc99e3fcf8478155b8c9601803ab5d996d3babcc",
+        "valid_actions": 5
+      },
+      "v13": {
+        "attempts": 1,
+        "audit": "receipts/v13/live-20261221-192200-Ts5950Yw/gate2/hotpotqa/audit.json",
+        "calls": 5,
+        "cap": 20,
+        "complete": true,
+        "context": 16384,
+        "domain": "hotpotqa",
+        "episode_score": 0.0,
+        "expected_phrase": "satirical-humor magazine",
+        "final_action": "finish[Sick was a magazine published 134 times from 1960 to 1980, while B\u00e1iki is a biannual publication, so Sick was published more frequently.]",
+        "guard_block_reason": null,
+        "guard_http_errors": [],
+        "guidance_tokens": 17,
+        "hints": [
+          {
+            "call": 5,
+            "guidance": "Compare both first. In finish, copy the full evidence phrase with modifiers and punctuation.",
+            "guidance_tokens": 17,
+            "retrieved_ids": []
+          }
+        ],
+        "invalid_actions": 0,
+        "largest_prompt": 5017,
+        "largest_prompt_call": 5,
+        "loops": [],
+        "official_requests": 5,
+        "official_summary_score": 0.0,
+        "output_tokens": 244,
+        "percent_used_at_peak": 30.62,
+        "phrase_in_final_evidence": true,
+        "prompt_tokens": 14888,
+        "qwen_http_200": 5,
+        "qwen_http_errors": 0,
+        "rejected": [],
+        "remaining_at_peak": 11367,
+        "status": "failed",
+        "success": false,
+        "task_id": "hotpotqa/dev/comparison/5a8f5a185542992414482a71",
+        "termination": "environment_finished",
+        "trace": "receipts/v13/live-20261221-192200-Ts5950Yw/gate2/hotpotqa/official/20261221_114259_hotpotqa_ef0e909a/traces.jsonl",
+        "trace_sha256": "a273d264592ef599d266c410daac2d763c52c68dafa86b8d01a25c43a82cc296",
+        "valid_actions": 5
+      }
+    },
+    "webshop": {
+      "diagnosis": "Both navigation warnings reached Qwen. The same two unavailable controls were tried. A second invalid Buy Now click repeated the same action, page, menu and error. The guard stopped the next request. The agent never returned to product controls or selected an option. No checklist or purchase occurred.",
+      "fixed": false,
+      "identical_server_settings": true,
+      "matched_metadata": [
+        "selected_tasks",
+        "tasks_sha256",
+        "corpus_sha256",
+        "games_sha256",
+        "runtime_versions",
+        "system_prompt",
+        "data_report"
+      ],
+      "matching_initial_actions": 5,
+      "threshold": 0.55,
+      "v12": {
+        "attempts": 1,
+        "attribute_credit": 0,
+        "audit": "receipts/v12/resume-20261221-063328-E94PVI4c/gate2/webshop/audit.json",
+        "calls": 11,
+        "cap": 20,
+        "complete": true,
+        "context": 16384,
+        "domain": "webshop",
+        "episode_score": 0.3333333333333333,
+        "final_action": "click[buy now]",
+        "guard_block_reason": null,
+        "guard_http_errors": [],
+        "guidance_tokens": 24,
+        "hints": [
+          {
+            "call": 5,
+            "guidance": "Failed. Check another listing against the requested features and price.",
+            "guidance_tokens": 12,
+            "retrieved_ids": []
+          },
+          {
+            "call": 10,
+            "guidance": "Failed. Check another listing against the requested features and price.",
+            "guidance_tokens": 12,
+            "retrieved_ids": []
+          }
+        ],
+        "invalid_actions": 2,
+        "largest_prompt": 7578,
+        "largest_prompt_call": 11,
+        "loops": [],
+        "official_requests": 11,
+        "official_summary_score": 0.3333333333333333,
+        "output_tokens": 1964,
+        "percent_used_at_peak": 46.25,
+        "prompt_tokens": 45676,
+        "purchase_completed": true,
+        "purchase_usd": 30,
+        "qwen_http_200": 11,
+        "qwen_http_errors": 0,
+        "rejected": [
+          {
+            "action": "click[features]",
+            "call": 4,
+            "reason": "Click a visible label from available_actions"
+          },
+          {
+            "action": "click[buy now]",
+            "call": 9,
+            "reason": "Click a visible label from available_actions"
+          }
+        ],
+        "remaining_at_peak": 8806,
+        "score_source": "receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/webshop-analysis/score.json",
+        "status": "failed",
+        "success": false,
+        "task_id": "webshop/dev/beauty/00514",
+        "termination": "environment_finished",
+        "trace": "receipts/v12/resume-20261221-063328-E94PVI4c/gate2/webshop/official/20261220_223759_webshop_701adebe/traces.jsonl",
+        "trace_sha256": "c45aa85c8c3e54d6f2ea728c35a021360d2d6e20d3465bb5a115a10873289e74",
+        "valid_actions": 9
+      },
+      "v13": {
+        "attempts": 1,
+        "attribute_credit": null,
+        "audit": "receipts/v13/live-20261221-192200-Ts5950Yw/gate2/webshop/audit.json",
+        "calls": 10,
+        "cap": 20,
+        "checklist_hints": 0,
+        "complete": false,
+        "context": 16384,
+        "domain": "webshop",
+        "episode_score": 0.0,
+        "final_action": "click[buy now]",
+        "guard_block_reason": "ValueError loop period 1",
+        "guard_http_errors": [
+          {
+            "exception": "UnprocessableEntityError",
+            "http_status": 422,
+            "kind": "configuration",
+            "request": 11
+          }
+        ],
+        "guidance_tokens": 38,
+        "hints": [
+          {
+            "call": 4,
+            "guidance": "Only navigation. Use click[< prev] for product controls or click[back to search].",
+            "guidance_tokens": 19,
+            "retrieved_ids": []
+          },
+          {
+            "call": 9,
+            "guidance": "Only navigation. Use click[< prev] for product controls or click[back to search].",
+            "guidance_tokens": 19,
+            "retrieved_ids": []
+          }
+        ],
+        "invalid_actions": 3,
+        "largest_prompt": 7225,
+        "largest_prompt_call": 10,
+        "last_viewed_listing": "B07FNDXM8L",
+        "last_viewed_usd": 35.99,
+        "loops": [
+          {
+            "call": 10,
+            "period": 1
+          }
+        ],
+        "official_requests": 11,
+        "official_summary_score": null,
+        "output_tokens": 1780,
+        "percent_used_at_peak": 44.1,
+        "prompt_tokens": 39242,
+        "purchase_completed": false,
+        "qwen_http_200": 10,
+        "qwen_http_errors": 0,
+        "rejected": [
+          {
+            "action": "click[features]",
+            "call": 4,
+            "reason": "Click a visible label from available_actions"
+          },
+          {
+            "action": "click[buy now]",
+            "call": 9,
+            "reason": "Click a visible label from available_actions"
+          },
+          {
+            "action": "click[buy now]",
+            "call": 10,
+            "reason": "Click a visible label from available_actions"
+          }
+        ],
+        "remaining_at_peak": 9159,
+        "status": "error",
+        "success": false,
+        "task_id": "webshop/dev/beauty/00514",
+        "termination": "loop",
+        "trace": "receipts/v13/live-20261221-192200-Ts5950Yw/gate2/webshop/official/20261221_112534_webshop_794023a4/traces.jsonl",
+        "trace_sha256": "2d35c5471846d7387ce0246a0a3bcbc1fd9e4a3fa3de467005c56abc47e832a0",
+        "valid_actions": 7
+      }
+    }
+  },
+  "images": {
+    "algorithm": "sha256:2336206a9c68f7e1ff35443610acaa5a43592181ae08c9e5533d0941acd5ca55",
+    "official": "sha256:aecefc543a0a36ee1fe17f2614fd0a15183373bf72072c0a9e8042d23e441d63"
+  },
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "live_attempts": 2,
+  "local_only": true,
+  "method": "algorithms/methods/whisperer_v13.py",
+  "model": "Qwen3.5-9B Q4_K_M",
+  "model_deletions": 0,
+  "overall_fixed": false,
+  "paid_calls": 0,
+  "probe_completions": 0,
+  "rankable": false,
+  "seed": 42,
+  "stopped": true,
+  "submissions": 0,
+  "thinking": false,
+  "threshold_changes": 0,
+  "total_guard_blocks": 1,
+  "total_local_generations": 15
+}

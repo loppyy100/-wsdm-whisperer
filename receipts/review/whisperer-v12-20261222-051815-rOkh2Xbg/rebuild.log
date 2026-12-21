@@ -1,0 +1,60 @@
+Verifying the packaged sources under a separate local tag docker build --platform linux/amd64 -f docker/Dockerfile.algorithm -t loop-whisperer:v1.2-review-rokh2xbg --network=host --build-arg HTTPS_PROXY --build-arg HTTP_PROXY --build-arg NO_PROXY .
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.algorithm
+#1 transferring dockerfile: 1.88kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 4.1s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/python:3.11.13-slim-bookworm
+#4 DONE 2.1s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 859B done
+#5 DONE 0.0s
+
+#6 [1/8] FROM docker.io/library/python:3.11.13-slim-bookworm@sha256:86adf8dbadc3d6e82ee5dd2c74bec2e1c2467cdad47886280501df722372d2e1
+#6 resolve docker.io/library/python:3.11.13-slim-bookworm@sha256:86adf8dbadc3d6e82ee5dd2c74bec2e1c2467cdad47886280501df722372d2e1 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 104.99kB done
+#7 DONE 0.0s
+
+#8 [7/8] COPY algorithms/ algorithms/
+#8 CACHED
+
+#9 [2/8] WORKDIR /app
+#9 CACHED
+
+#10 [3/8] COPY docker/requirements.algorithm.txt /tmp/requirements.algorithm.txt
+#10 CACHED
+
+#11 [4/8] RUN python -m pip install --no-cache-dir -r /tmp/requirements.algorithm.txt && python -m pip check
+#11 CACHED
+
+#12 [6/8] RUN echo "9bc579acdba21c253c62a9bf866891355a63ffa3442b52c8a37d75b2ccb91848  /opt/models/bge-base-en-v1.5/onnx/model.onnx" | sha256sum -c -     && useradd --uid 10002 --create-home participant && chmod -R a+rX /opt/models
+#12 CACHED
+
+#13 [5/8] RUN HF_HUB_OFFLINE=0 HF_HUB_DISABLE_XET=1 python - <<'PY'
+#13 CACHED
+
+#14 [8/8] RUN --network=none python - <<'PY'
+#14 CACHED
+
+#15 exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:efe85a1a6fb59c2dee2f63b78ecbce71a711b9776175f8c4ca26749cafa0dd11 done
+#15 exporting config sha256:23fb9e54618fe958ecf901c471d1e3fe29b1ebd36abbf9131e3bfad710b5fb53 done
+#15 exporting attestation manifest sha256:5ad51e56828b8138e5726b7ca3063469175f2fc88fbedd642e8a7ceb4d233a62 0.0s done
+#15 exporting manifest list sha256:dc7e4a8d7f0d8388bca331c46116aad453eb21a1211274b1faea1c4b15760196 0.0s done
+#15 naming to docker.io/library/loop-whisperer:v1.2-review-rokh2xbg done
+#15 unpacking to docker.io/library/loop-whisperer:v1.2-review-rokh2xbg done
+#15 DONE 0.1s
+Image rebuild verified sha256:dc7e4a8d7f0d8388bca331c46116aad453eb21a1211274b1faea1c4b15760196 identical layer hashes True

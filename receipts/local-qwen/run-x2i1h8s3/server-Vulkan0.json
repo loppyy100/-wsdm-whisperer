@@ -1,0 +1,150 @@
+{
+  "argv": [
+    "/home/tobi/.local/opt/wsdm-llama-b12000-vulkan/llama-b12000/llama-server",
+    "-m",
+    "/home/tobi/models/wsdm-qwen35-9b-q4km/Qwen3.5-9B-Q4_K_M.gguf",
+    "--alias",
+    "qwen3.5-9b-q4_k_m-local",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18081",
+    "--ctx-size",
+    "16384",
+    "--parallel",
+    "1",
+    "--threads",
+    "6",
+    "--threads-batch",
+    "6",
+    "-b",
+    "512",
+    "-ub",
+    "128",
+    "--cache-ram",
+    "256",
+    "--device",
+    "Vulkan0",
+    "--gpu-layers",
+    "18",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--no-webui",
+    "--timeout",
+    "900"
+  ],
+  "base_url": "http://127.0.0.1:18081/v1",
+  "device": "Vulkan0",
+  "install": {
+    "exe": "eafb692bded91ff930c678c4479c9431f687f132fe7712882fc45877d56adb1a",
+    "sha256": "61147712f4001a5fa387078db1e6ede684d89a53477733c439caef63d34f1110",
+    "source": "https://github.com/ggml-org/llama.cpp/releases/download/b12000/llama-b12000-bin-ubuntu-vulkan-x64.tar.gz"
+  },
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "log_summary": {
+    "generation": {
+      "milliseconds": 262360.56,
+      "samples": 46,
+      "tokens_per_second": 5.603,
+      "tokens_processed": 1470
+    },
+    "offload": [],
+    "prompt": {
+      "milliseconds": 2692635.55,
+      "samples": 46,
+      "tokens_per_second": 141.417,
+      "tokens_processed": 380784
+    }
+  },
+  "preflight": {
+    "closed_empty_think_block": true,
+    "context": 16384,
+    "endpoint": "http://127.0.0.1:18081/v1/chat/completions",
+    "finish_reason": "tool_calls",
+    "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+    "name": "qwen3.5-9b-q4_k_m-local",
+    "process_mib": {
+      "RssAnon": 479.42,
+      "RssFile": 41.75,
+      "VmHWM": 541.64,
+      "VmRSS": 521.17,
+      "VmSwap": 21.73,
+      "system_available_mib": 986.95
+    },
+    "request": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "max_tokens": 128,
+      "messages": [
+        {
+          "content": "Call local_step exactly once with action \"look\". Use only the tool.",
+          "role": "user"
+        }
+      ],
+      "model": "qwen3.5-9b-q4_k_m-local",
+      "parallel_tool_calls": false,
+      "stream": false,
+      "temperature": 0.0,
+      "tools": [
+        {
+          "function": {
+            "description": "Execute a local test action",
+            "name": "local_step",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "action": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "action"
+              ],
+              "type": "object"
+            }
+          },
+          "type": "function"
+        }
+      ]
+    },
+    "seconds": 8.22,
+    "template_has_thinking_switch": true,
+    "template_sha256": "7f0e529032c25183bcd66c7f238da2d377f43be754a94e2725a58c4e16d2ed67",
+    "thinking_observed": false,
+    "timings": {
+      "cache_n": 0,
+      "predicted_ms": 4485.16,
+      "predicted_n": 27,
+      "predicted_per_second": 5.796894648128495,
+      "predicted_per_token_ms": 172.50615384615384,
+      "prompt_ms": 3729.099,
+      "prompt_n": 289,
+      "prompt_per_second": 77.49861293572523,
+      "prompt_per_token_ms": 12.903456747404844
+    },
+    "tool": {
+      "arguments": "{\"action\":\"look\"}",
+      "name": "local_step"
+    },
+    "usage": {
+      "completion_tokens": 27,
+      "prompt_tokens": 289,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 316
+    }
+  },
+  "process_mib": {
+    "RssAnon": 402.25,
+    "RssFile": 15.05,
+    "VmHWM": 648.78,
+    "VmRSS": 417.3,
+    "VmSwap": 364.76,
+    "system_available_mib": 1991.34
+  },
+  "ready": true,
+  "stopped": true
+}

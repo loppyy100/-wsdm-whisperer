@@ -1,0 +1,66 @@
+--- receipts/v13/live-20261221-192200-Ts5950Yw/build_v12.py
++++ receipts/v14/live-20261222-060025-KffB8JBF/build_v12.py
+@@ -3,8 +3,8 @@
+ import datetime as dt, json, os, shutil, subprocess as sp, tempfile, shlex
+ from tools.package import sources, inspect, ROOT, BUILD, digest, read, write
+ out=Path(__file__).resolve().parent
+-name="loop-whisperer:v1.3"
+-method="algorithms/methods/whisperer_v13.py"
++name="loop-whisperer:v1.4"
++method="algorithms/methods/whisperer_v14.py"
+ official="agentic-official:cpu"
+ def now(): return dt.datetime.now().astimezone().isoformat(timespec="seconds")
+ def image(tag):
+--- receipts/v13/live-20261221-192200-Ts5950Yw/gate2.py
++++ receipts/v14/live-20261222-060025-KffB8JBF/gate2.py
+@@ -9,7 +9,7 @@
+ gate=read(out/"gate1b/receipt.json")
+ images=gate["images"]
+ 
+-offline=ROOT/"receipts/v13/offline-20261221-165807-brd18o0N"
++offline=ROOT/"receipts/v14/offline-20261221-201156-hSEBAALp"
+ prior={"webshop": ROOT/"receipts/v12/resume-20261221-063328-E94PVI4c/gate2/webshop", "hotpotqa": ROOT/"receipts/v12/hotpotqa-20261221-065934-0h2LJJKJ/gate2/hotpotqa"}
+ tasks={"webshop": "webshop/dev/beauty/00514", "hotpotqa": "hotpotqa/dev/comparison/5a8f5a185542992414482a71"}
+ 
+@@ -22,7 +22,9 @@
+     build=read(offline/"docker/build.json")
+     assert verified["complete"] and verified["method"]==method
+     assert build["image_id"]==verified["image_id"]==images["algorithm"] and verified["image"]==name
+-    assert not verified["fixed_history_replay"][domain]["hybrid_fallback"]
++    assert not verified["domains"][domain]["hybrid_fallback"]
++    assert verified["domains"][domain]["task"]==tasks[domain]
++    assert verified["domains"][domain]["hybrid_verified"]==verified["domains"][domain]["inputs"]
+     for f,h in read(out/"before.json").items():
+         assert digest(ROOT/f)==h,f
+     assert images["official"]==read(prior[domain]/"result.json")["images"]["official"]
+@@ -41,7 +43,7 @@
+     assert server.CTX==16384 and server.KWARGS=={"enable_thinking":False}
+     assert read(local_fetch.OUT/"download.json")["verified"]
+     assert local_fetch.source()==old_server["model"]
+-    assert local_fetch.SHA==read(offline/"integrity.json")["local_gguf_matches_v12"]
++    assert local_fetch.SHA==read(offline/"integrity.json")["model_sha256"]
+     exe,=server.PREFIX.rglob("llama-server")
+     assert digest(exe)==old_server["install"]["exe"]
+     assert server.arguments(exe,old_server["device"])==old_server["argv"]
+--- receipts/v13/live-20261221-192200-Ts5950Yw/audit_calls.py
++++ receipts/v14/live-20261222-060025-KffB8JBF/audit_calls.py
+@@ -2,7 +2,7 @@
+ from gate2 import *
+ from tools.replay_v12 import TOKENIZER, MODEL, token_counts
+ from algorithms.base import PlanningInput
+-from algorithms.methods import whisperer_v12 as v12
++from algorithms.methods import whisperer_v12 as v12, whisperer_v14 as v14
+ import hashlib
+ 
+ def audit(domain):
+@@ -70,8 +70,8 @@
+         action=after[-1] if len(after)>len(before) else {}
+         records.append(dict(call=i+1,started=s["at"],finished=r.get("at"),seconds=r.get("seconds"),http=r.get("http_status"),
+               messages=len(msgs),prompt_tokens=usage.get("prompt_tokens"),output_tokens=usage.get("completion_tokens"),
+-              guidance=hint,guidance_tokens=token_map[hint],token_bound=v12.token_bound(hint),guidance_budget=budget,
+-              hint_within_budget=token_map[hint]<=v12.token_bound(hint)<=budget,system_matches=rendered==expected,
++              guidance=hint,guidance_tokens=token_map[hint],token_bound=v14.token_bound(hint),guidance_budget=budget,
++              hint_within_budget=token_map[hint]<=v14.token_bound(hint)<=budget,system_matches=rendered==expected,
+               retrieved_ids=s["retrieved_ids"],action=action.get("action"),valid=action.get("valid"),
+               score=action.get("score"),success=action.get("success"),cycle_period=period,
+               request_trace_sha256=req["request_sha256"],trace_lines=[left+1,right]))

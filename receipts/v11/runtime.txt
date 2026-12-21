@@ -1,0 +1,31 @@
+2026-12-20T06:37:03+08:00
+
+VERSION_ID=45
+PRETTY_NAME="Fedora Linux 45 (KDE Plasma Desktop Edition)"
+x86_64
+podman-6.2.1-1.fc45.x86_64
+package podman-docker is not installed
+package docker-ce is not installed
+package docker-cli is not installed
+package moby-engine is not installed
+package docker-compose is not installed
+package docker-buildx is not installed
+package docker-compose-plugin is not installed
+package docker-buildx-plugin is not installed
+package containerd.io is not installed
+package runc is not installed
+No Docker CLI
+ls: cannot access '/run/docker.sock': No such file or directory
+ls: cannot access '/run/user/1000/docker.sock': No such file or directory
+ls: cannot access '/run/user/1000/podman/podman.sock': No such file or directory
+ls: cannot access '/run/codex-docker/docker.sock': No such file or directory
+HTTPS_PROXY http 127.0.0.1 7890
+PermissionError [Errno 1] Operation not permitted
+Proxy GET tokenizer.json (pinned BGE base)
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+HTTP 000 received 0 bytes
+Proxy GET onnx/model.onnx (pinned BGE base)
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+curl: (7) Failed to connect to huggingface.co:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server
+HTTP 000 received 0 bytes

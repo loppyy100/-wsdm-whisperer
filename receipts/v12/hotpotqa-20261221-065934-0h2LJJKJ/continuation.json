@@ -1,0 +1,15 @@
+{
+  "prior_run": "resume-20261221-063328-E94PVI4c",
+  "sha256": {
+    "SHA256SUMS": "b91d3c1f999dc98be31a63081717d1d151f5b9bc8c284f50e51910313e6cd0f9",
+    "before.json": "19221980091a015dc485cced43951b8c150a5066215fd019f7447b4faffe5861",
+    "build.json": "8c45e02bd1c64b511ef15a2620b3d728b40197d455f198b11a80398f62cb9fc9",
+    "gate1b/receipt.json": "7e8a367ced73c173f6ae3f24429f7923d3ef80f0f9b5197fe3319266d6875e99",
+    "gate2/webshop/result.json": "60f5713a9bff055190ca5fd049d744062068fa2b231cea0774468b3d5f15b31f",
+    "summary.json": "9434fdaba3c55b0cac444fde15f8dba68f212e6be7a72b19987a7d16e00c18f4",
+    "gate2.py": "a87a38e22d3e3a88afcea9869735a14d6f0450a7ca49408e745975bff9b70484",
+    "call_guard.py": "63afcc23f7295c7cdad14e7bb72e1f741576e74b4f849878f6977c6fb9342ed1",
+    "audit_calls.py": "d8ee38a9d6a12af2a90dfb7b0384887be45d7aba0fbf99c56a0c13ecfb78656e"
+  },
+  "scope": "HotpotQA only, following explicit user continuation after WebShop partial reward. One public task, 20 local calls maximum. No WebShop rerun."
+}

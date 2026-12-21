@@ -1,0 +1,36 @@
+Auditing alfworld
+Traceback (most recent call last):
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/algorithms/baselines/dense_static.py", line 85, in __init__
+    import onnxruntime as ort
+ModuleNotFoundError: No module named 'onnxruntime'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 201, in _run_module_as_main
+  File "<frozen runpy>", line 87, in _run_code
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/profile_v1.py", line 155, in <module>
+    main()
+    ~~~~^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/profile_v1.py", line 142, in main
+    model.prepare(rows)
+    ~~~~~~~~~~~~~^^^^^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/algorithms/baselines/dense_static.py", line 166, in prepare
+    self.encoder = BGEEncoder(**self.encoder_options)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/algorithms/baselines/dense_static.py", line 89, in __init__
+    raise RuntimeError('Dense requires numpy, onnxruntime, tokenizers and huggingface_hub from requirements.txt') from error
+RuntimeError: Dense requires numpy, onnxruntime, tokenizers and huggingface_hub from requirements.txt
+Traceback (most recent call last):
+  File "<frozen runpy>", line 201, in _run_module_as_main
+  File "<frozen runpy>", line 87, in _run_code
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/audit_v1.py", line 181, in <module>
+    run(args)
+    ~~~^^^^^^
+  File "/home/tobi/workspace/wsdm-cup-2027/site/starter-kit/tools/audit_v1.py", line 163, in run
+    output = subprocess.run(argv, cwd=ROOT, env=env, input=json.dumps(payload), stdout=subprocess.PIPE,
+                            text=True, check=True)
+  File "/usr/lib64/python3.15/subprocess.py", line 722, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command ['/home/tobi/pytorch-env/bin/python', '-m', 'tools.profile_v1'] returned non-zero exit status 1.

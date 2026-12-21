@@ -1,0 +1,24 @@
+{
+  "domains": {
+    "alfworld": {
+      "guidance_stream_sha256": "02f55f892797ae42f30fe4ee077c084e11b01aba7dbd7d5150e8ca3177021777",
+      "identical_ids_and_text": true,
+      "n": 5901,
+      "same_sensitivity": true
+    },
+    "hotpotqa": {
+      "guidance_stream_sha256": "9f0db20755de62b63b3a9b8dbb301d0d1f61e81ab4ff542f545aca23a01a2492",
+      "identical_ids_and_text": true,
+      "n": 3431,
+      "same_sensitivity": true
+    },
+    "webshop": {
+      "guidance_stream_sha256": "f8e0cd0a9fce8a56cce05d07004a7cecb99cef24ace8ebd5e15a9101f27cc095",
+      "identical_ids_and_text": true,
+      "n": 9466,
+      "same_sensitivity": true
+    }
+  },
+  "fallback": "7f26099d58ba31a1df437775624fbfe69365aa8fbfb3886fe1e8ca2b2b1afcde",
+  "lexical": "fbd33192d3feb41e704045c018e0b8842c15e6681f74040fbc4be3347e4ac690"
+}

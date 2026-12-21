@@ -1,0 +1,17 @@
+{
+  "devices": "Available devices:\n  Vulkan0: AMD Radeon 760M Graphics (RADV PHOENIX) (8142 MiB, 6226 MiB free)\n",
+  "help_sha256": "649ca487aced48d55b6ce3f4dca02923380887c262a65d5c939171b30dd6a61f",
+  "label": "LOCAL-QUANTIZED-DIRECTIONAL",
+  "selected": "Vulkan0",
+  "version": "version: 0.8.0-dev (build 12000, commit 68d20b884)\nbuilt with GNU 11.4.0 for Linux x86_64\n",
+  "vulkan": [
+    "deviceType         = PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU",
+    "deviceName         = AMD Radeon 760M Graphics (RADV PHOENIX)",
+    "driverName         = radv",
+    "driverInfo         = Mesa 26.3.2",
+    "deviceType         = PHYSICAL_DEVICE_TYPE_CPU",
+    "deviceName         = llvmpipe (LLVM 23.1.6, 256 bits)",
+    "driverName         = llvmpipe",
+    "driverInfo         = Mesa 26.3.2 (LLVM 23.1.6)"
+  ]
+}

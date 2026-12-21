@@ -1,0 +1,33 @@
+test_isolated_comparison_and_reject_changed_model (test_tools.DistillTests.test_isolated_comparison_and_reject_changed_model) ... ok
+test_operation_only_distillation_and_rule_control (test_tools.DistillTests.test_operation_only_distillation_and_rule_control) ... ok
+test_algorithm_build_metadata_and_inline_python (test_tools.FileTests.test_algorithm_build_metadata_and_inline_python) ... ok
+test_archive_allowlist_hashes_and_image_manifest (test_tools.FileTests.test_archive_allowlist_hashes_and_image_manifest) ... ok
+test_data_integrity_and_existing_directories (test_tools.FileTests.test_data_integrity_and_existing_directories) ... ok
+test_no_modification_of_the_interfaces_or_runner (test_tools.FileTests.test_no_modification_of_the_interfaces_or_runner) ... ok
+test_explicit_model_gate (test_tools.ReceiptTests.test_explicit_model_gate) ... ok
+test_official_baselines_paired_by_episode_with_controls (test_tools.ReceiptTests.test_official_baselines_paired_by_episode_with_controls) ... ok
+test_recompute_official_summary_and_aggregate (test_tools.ReceiptTests.test_recompute_official_summary_and_aggregate) ... ok
+test_reject_partial_smoke_duplicate_and_different_config (test_tools.ReceiptTests.test_reject_partial_smoke_duplicate_and_different_config) ... ok
+test_alfworld_steps_and_ids (test_whisperer.DomainTests.test_alfworld_steps_and_ids) ... ok
+test_hotpot_visible_read_only_and_no_historical_labels (test_whisperer.DomainTests.test_hotpot_visible_read_only_and_no_historical_labels) ... ok
+test_previously_failed_action_at_same_observation (test_whisperer.DomainTests.test_previously_failed_action_at_same_observation) ... ok
+test_successive_option_targets_and_budget (test_whisperer.DomainTests.test_successive_option_targets_and_budget) ... ok
+test_two_objects (test_whisperer.DomainTests.test_two_objects) ... ok
+test_webshop_abstain_unrelated_with_generic_overlap (test_whisperer.DomainTests.test_webshop_abstain_unrelated_with_generic_overlap) ... ok
+test_webshop_results_options_and_price (test_whisperer.DomainTests.test_webshop_results_options_and_price) ... ok
+test_default_factory_lightweight_and_empty_options (test_whisperer.ProtocolTests.test_default_factory_lightweight_and_empty_options) ... ok
+test_duplicate_calls_new_steps_and_steady_retrieval (test_whisperer.ProtocolTests.test_duplicate_calls_new_steps_and_steady_retrieval) ... ok
+test_frozen_source_and_protocol_roundtrip (test_whisperer.ProtocolTests.test_frozen_source_and_protocol_roundtrip) ... ok
+test_invalid_options_and_corrupt_corpus (test_whisperer.ProtocolTests.test_invalid_options_and_corrupt_corpus) ... ok
+test_self_exclusion_low_confidence_and_minimal_warning (test_whisperer.ProtocolTests.test_self_exclusion_low_confidence_and_minimal_warning) ... ok
+test_skipped_history_rewind_and_reset (test_whisperer.ProtocolTests.test_skipped_history_rewind_and_reset) ... ok
+test_steady_reuses_exact_source_even_when_retrieval_changes (test_whisperer.ProtocolTests.test_steady_reuses_exact_source_even_when_retrieval_changes) ... ok
+test_context_index_does_not_peek_at_the_next_return (test_whisperer.RetrievalTests.test_context_index_does_not_peek_at_the_next_return) ... ok
+test_mock_onnx_pooling_batching_and_finite_guard (test_whisperer.RetrievalTests.test_mock_onnx_pooling_batching_and_finite_guard) ... ok
+test_retrieval_uses_live_step_when_goals_tie (test_whisperer.RetrievalTests.test_retrieval_uses_live_step_when_goals_tie) ... ok
+test_sparse_dense_rank_fusion_and_ties (test_whisperer.RetrievalTests.test_sparse_dense_rank_fusion_and_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.088s
+
+OK

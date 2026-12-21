@@ -1,0 +1,116 @@
+{
+  "command": "/home/tobi/pytorch-env/bin/python -m tools.docker_checks --host-missing",
+  "complete": true,
+  "domains": {
+    "alfworld": {
+      "default": {
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "3e36e347b988b329a5c12722eb67c63375a129fbb1c9e72cc120ca2a0db564e0",
+        "nonempty_starts": 50,
+        "prepare_with_ipc_s": 0.1294,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 1.0636,
+          "p50": 0.2054,
+          "p95": 0.4295
+        }
+      },
+      "explicit_bm25": {
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "3e36e347b988b329a5c12722eb67c63375a129fbb1c9e72cc120ca2a0db564e0",
+        "nonempty_starts": 50,
+        "prepare_with_ipc_s": 0.1276,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.5556,
+          "p50": 0.1928,
+          "p95": 0.3
+        }
+      },
+      "fallback_warning": "BGE UNAVAILABLE [alfworld] \u2014 FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json",
+      "matched": true,
+      "mode": "host_missing",
+      "source_sha256": {
+        "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+        "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+      }
+    },
+    "hotpotqa": {
+      "default": {
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "40088c04f950f77db03ff9447148450bc052ffee7fadd5c558760a6c6c205040",
+        "nonempty_starts": 19,
+        "prepare_with_ipc_s": 0.34036,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.5812,
+          "p50": 0.2152,
+          "p95": 0.3254
+        }
+      },
+      "explicit_bm25": {
+        "demonstration_states": 3,
+        "dev_starts": 50,
+        "guidance_sha256": "40088c04f950f77db03ff9447148450bc052ffee7fadd5c558760a6c6c205040",
+        "nonempty_starts": 19,
+        "prepare_with_ipc_s": 0.34013,
+        "stable_duplicates": 53,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.6773,
+          "p50": 0.2564,
+          "p95": 0.431
+        }
+      },
+      "fallback_warning": "BGE UNAVAILABLE [hotpotqa] \u2014 FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json",
+      "matched": true,
+      "mode": "host_missing",
+      "source_sha256": {
+        "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+        "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+      }
+    },
+    "webshop": {
+      "default": {
+        "demonstration_states": 6,
+        "dev_starts": 50,
+        "guidance_sha256": "cb81ddee8c278df8f11de883079e4aaeb4174aad601adf5a9509b4aedd48902e",
+        "nonempty_starts": 12,
+        "prepare_with_ipc_s": 0.53165,
+        "stable_duplicates": 56,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.9565,
+          "p50": 0.4283,
+          "p95": 0.5924
+        }
+      },
+      "explicit_bm25": {
+        "demonstration_states": 6,
+        "dev_starts": 50,
+        "guidance_sha256": "cb81ddee8c278df8f11de883079e4aaeb4174aad601adf5a9509b4aedd48902e",
+        "nonempty_starts": 12,
+        "prepare_with_ipc_s": 0.54693,
+        "stable_duplicates": 56,
+        "start_guidance_with_ipc_ms": {
+          "max": 0.942,
+          "p50": 0.4438,
+          "p95": 0.6106
+        }
+      },
+      "fallback_warning": "BGE UNAVAILABLE [webshop] \u2014 FALLING BACK TO BM25 ONLY. FileNotFoundError Missing BGE asset tokenizer.json",
+      "matched": true,
+      "mode": "host_missing",
+      "source_sha256": {
+        "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+        "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+      }
+    }
+  },
+  "image": null,
+  "method_sha256": "8a0a928d82419d489042290672b90267ec3ab456a0afec94d43c012fc37a8776",
+  "probe_sha256": "ddfff62a88b1c1e51966ce366b8024c7bc095ade0dae69b6a3e0f04818bd31c5",
+  "scope": "Starter JSON worker. First corpus episode and 50 starts per domain. ALFWorld goal only. Other initial templates reconstructed. No agent calls or scores.",
+  "script_sha256": "e3d9c6d330437b51f68384a80fa1dfe609216364b8f88b5c97e9bc339e18b345"
+}

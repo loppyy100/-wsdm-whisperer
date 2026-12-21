@@ -1,0 +1,111 @@
+{
+  "alfworld": {
+    "data_sha256": {
+      "library": "e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb",
+      "tasks": "3ead992c5ed1cdbac449659292cd972796969ea79fb7555e320d1577f17722fd"
+    },
+    "dev_start_gates": {
+      "0.14": {
+        "example_requires_holding_before_pickup": 6,
+        "n": 50,
+        "nonempty": 50
+      },
+      "0.24": {
+        "example_requires_holding_before_pickup": 6,
+        "n": 50,
+        "nonempty": 50
+      },
+      "0.34": {
+        "example_requires_holding_before_pickup": 6,
+        "n": 50,
+        "nonempty": 50
+      }
+    },
+    "synthetic_parser_only_heat_stages": {
+      "confirmed": "deliver tomato 2 to fridge",
+      "explicit_invalid": "heat tomato 2",
+      "recognized_failure": "heat tomato 2",
+      "unchanged_without_confirmation": "deliver tomato 2 to fridge",
+      "unrecognized_negative": "deliver tomato 2 to fridge"
+    }
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 ~/pytorch-env/bin/python -m tools.audit_cases",
+  "hotpotqa": {
+    "data_sha256": {
+      "library": "00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb",
+      "tasks": "5fc5d7864d7571be2e4e50a1a8d4cd17c6ec2bd692b577e3ff0a85c76eb54747"
+    },
+    "dev_start_gates": {
+      "0.14": {
+        "n": 50,
+        "nonempty": 42,
+        "source_without_read": 28
+      },
+      "0.24": {
+        "n": 50,
+        "nonempty": 19,
+        "source_without_read": 12
+      },
+      "0.34": {
+        "n": 50,
+        "nonempty": 5,
+        "source_without_read": 3
+      }
+    },
+    "finish_calls": 0,
+    "live_kit_adapter": {
+      "exact_read_hint": 19,
+      "exact_search_hint": 19,
+      "real_resets": 50,
+      "returned_at_least_one_hit": 19,
+      "valid_read": 19,
+      "valid_search": 19
+    },
+    "scope": "One suggested search and at most one listed read per task. No answer or accuracy check."
+  },
+  "method_sha256": "38d981ba64c638249110ca71510ed223ccf8f89dd61f823803ad9694b511e872",
+  "options": {
+    "mode": "bm25"
+  },
+  "probe_sha256": "4db3242c72fda97f5bf0dc483fbbc3554f110ac1cfb250736f6d6deabf46726b",
+  "scope": "Diagnostics only. No inference, scores or tuning.",
+  "webshop": {
+    "counts": {
+      "corpus_goals_containing_lower": 984,
+      "dev_goals_containing_lower": 50,
+      "nonempty_start_with_numeric_attribute_but_digit_free_query": 6,
+      "repeat_prev_clicks": 1515,
+      "repeat_prev_text_changed": 1515
+    },
+    "data_sha256": {
+      "library": "c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f",
+      "tasks": "13eee62e5281c14ba5dd113e69deeea78cd5e760b1e168d46ff7a548fee16946"
+    },
+    "dev_start_gates": {
+      "0.45": {
+        "n": 50,
+        "nonempty": 27
+      },
+      "0.55": {
+        "n": 50,
+        "nonempty": 12
+      },
+      "0.65": {
+        "n": 50,
+        "nonempty": 4
+      }
+    },
+    "same_text_clicks_classified_as_product": {
+      "click[chandelier]": 1,
+      "click[customized]": 1,
+      "click[nightstand]": 1,
+      "click[peppermint]": 1,
+      "click[strawberry]": 1
+    },
+    "synthetic_parser_only_selected_commands": {
+      "budget_first": "",
+      "negated_color": "click[red]",
+      "substring_size": "click[8]"
+    }
+  }
+}

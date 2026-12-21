@@ -1,0 +1,11 @@
+Free host checks. Saving receipts/free/fedora-20261220-121238.log
+2026-12-20T12:12:38+08:00
+Client:
+ Version:           29.10.1
+ API version:       1.57
+ Go version:        go1.27.4-X:nodwarf5
+ Git commit:        1.fc45
+ Built:             Wed Nov 25 00:00:00 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
