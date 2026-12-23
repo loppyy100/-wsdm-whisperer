@@ -1,47 +1,123 @@
-# Team loop · Whisperer v1.1
+# Team loop · Whisperer v1.2
 
 WSDM Cup 2027 · Agentic Search over Instruction Trajectories
 
 | Setting | Value |
 | --- | --- |
-| Image tag | `loop-whisperer:v1.1` |
-| Method path | `algorithms/methods/whisperer_v11.py` |
-| Frozen v1 comparison | `algorithms/methods/whisperer.py` |
-| Runtime | `linux/amd64`, CPU, non-root, read-only application, offline |
-| Algorithm options | `{}` for all three domains |
+| Image | `loop-whisperer:v1.2-indexed4-xv03natl` |
+| Method | `algorithms/methods/whisperer_v12.py` |
+| Algorithm options | `{}` for ALFWorld, WebShop and HotpotQA |
+| Platform | `linux/amd64`, CPU, user `10002:10002` |
+| Service | `python -m algorithms.service` |
 
-Build from the directory containing this file with Docker BuildKit and network access to public dependencies and models.
+## Load or rebuild
+
+From the unpacked archive root, load the supplied image with `docker load -i algorithm-image.tar`. Use the starter kit's official launcher with `--algorithm-image loop-whisperer:v1.2-indexed4-xv03natl --method algorithms/methods/whisperer_v12.py`.
+
+The packaged image was built offline on the team's frozen v1.2 image `sha256:a07e6beb32df0d2d28cd60f38ec6532f61be811b0aea66a45c3bf18e6609e7dd` with the following command in this directory.
 
 ```bash
-docker build --platform linux/amd64 -f docker/Dockerfile.algorithm -t loop-whisperer:v1.1 .
+docker build --platform=linux/amd64 --network=none --pull=false --progress=plain -t loop-whisperer:v1.2-indexed4-xv03natl -f - . <<'EOF'
+FROM loop-whisperer:v1.2
+COPY algorithms/ algorithms/
+EOF
 ```
 
-In the [official starter kit](https://github.com/wsdm2027-cup/wsdm2027-cup.github.io/tree/main/starter-kit), use `--algorithm-image loop-whisperer:v1.1 --method algorithms/methods/whisperer_v11.py`. The service contract, request protocol, agent and scoring code are unchanged. [The organizers specify empty method options](https://github.com/wsdm2027-cup/wsdm2027-cup.github.io/issues/8).
+To rebuild independently, use the complete supplied Dockerfile below. It requires access to the public base image, Python package index and model files at build time. Proxy arguments take their values from the builder's environment when configured.
 
-## What the method does
+```bash
+docker build --platform linux/amd64 -f docker/Dockerfile.algorithm -t loop-whisperer:v1.2-indexed4-xv03natl --network=host --build-arg HTTPS_PROXY --build-arg HTTP_PROXY --build-arg NO_PROXY .
+```
 
-1. Each worker prepares an episode index over goals and a step index over the goal, prior operation and observation visible **before** each historical action. Both use BM25 and cosine similarity of normalized CLS embeddings. Reciprocal rank fusion combines the top 64 hits per channel with rank constant 60. A trajectory gets credit for its best matching step once.
-2. Reset clears the task history and ranks goals. On each new state the method queries the step index and combines it with the goal ranking. It excludes the same identifier and incompatible task families. It never decodes a task ID. Identical calls reuse the response.
-3. Confidence uses goal term coverage and scaled dense similarity. The starting thresholds are 0.24 for ALFWorld and HotpotQA and 0.55 for WebShop, which also requires overlap on two content terms when available. These are design settings awaiting development validation. A weak match yields silence or a short local warning.
-4. The method turns a selected sequence of operation types into advice about the current objects, product constraints or evidence. Historical arguments, IDs and answers never fill in those slots. It checks changes in subgoal, new product results, invalid or repeated commands and repeated action–observation pairs. Between triggers the same text and the same public source ID stay together.
-5. WebShop multiplies the combined retrieval score by the historical episode reward when present. Zero-reward demonstrations are excluded and an unknown reward leaves the rank unchanged. The reward never enters the indexed text or advice. The planner tracks option clicks by product and group even when the rendered page stays identical. It checks whole labels, exclusions and decimal price bounds. A purchase hint requires affirmative evidence from this item's title, price, listed actions and explicit option history. Ambiguous constraints can lead to abstention.
-6. ALFWorld checks each heat, clean, cool and lamp operation against the observation, including object and device numbers. Lamp examples put pickup before any instruction that presupposes holding the object. HotpotQA retains v1 behavior.
+The application runs offline. The starter kit supplies the evaluator, environment, public trajectories and task observations at evaluation time. The container uses the supplied algorithm service and protocol.
 
-No cross-encoder, online learning, external model service, GPU, training corpus, task-answer database or private data is needed. The algorithm uses only the organizer-supplied [public trajectory library](https://huggingface.co/datasets/agentic-search-review-team/agentic-search) at evaluation. The local development tools can mine optional operation-only rules from this same library. The base configuration ships without any mined rules. If present, `algorithms/methods/loop_rules.json` contains only a domain, rule type and short sequences from a fixed vocabulary. Unverified terminal answers and purchases do not count as positive training labels.
+## Method
 
-## Model provenance
+Whisperer prepares goal and step indexes over the [organizer's public trajectories](https://huggingface.co/datasets/agentic-search-review-team/agentic-search). It combines BM25 with cosine similarity on normalized embeddings by reciprocal rank fusion. Each trajectory contributes its strongest matching step. The method excludes self-retrieval and incompatible task families. The default confidence thresholds are 0.24 for ALFWorld and HotpotQA and 0.55 for WebShop. WebShop also weights matches by demonstrated purchase reward when available.
 
-Both retrieval models come from BAAI. The Docker build downloads only the tokenizer and ONNX graph from each pinned revision. The build checks the base graph checksum and runs a CPU encoding probe with networking disabled. The algorithm reads local files in `/opt/models/bge-base-en-v1.5` and makes no download requests.
+Version 1.2 uses short guidance at task starts, subgoal changes, shopping page or option changes, invalid actions and repeated cycles. Routine calls can return empty guidance. Repeated requests for the same state reuse the response. The method estimates a guidance budget of 72, 48 or 30 tokens from the visible history. The fixed agent decides what action to take. Earlier method files in this archive implement the shared retrieval and planning logic imported by v1.2.
 
-If a BGE asset or encoder dependency is missing at initialization, v1.1 logs a warning and builds both indexes using BM25. The frozen v1 retains its original behavior. Malformed public inputs and incompatible embedding shapes still fail validation. A fallback run provides no dense performance evidence.
+## Models and data
 
-- [BGE-base-en-v1.5](https://huggingface.co/BAAI/bge-base-en-v1.5/tree/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a) supplies the method's 768-dimensional embeddings. The query instruction is applied only to queries.
-- [BGE-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) supports the starter kit's Dense Static baseline and its verification command.
+The Dockerfile fetches the tokenizer and ONNX graph for each pinned BAAI model. The algorithm uses the local [BGE-base-en-v1.5](https://huggingface.co/BAAI/bge-base-en-v1.5/tree/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a) revision `a5beb1e3e68b9ab74eb54cfd186867f64f240e1a` in `/opt/models/bge-base-en-v1.5`. The Dockerfile checks its graph SHA-256 and runs a CPU encoding probe. If the encoder dependency or assets are unavailable, the method logs a warning and falls back to BM25.
 
-## Credits and AI assistance
+The starter kit's Dense Static baseline uses [BGE-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a) revision `5c38ec7c405ec4b44b94cc5a9bb96e735b38267a`. The package includes no external training corpus, task data, answer labels, distilled rules, agent model or credentials.
 
-This design draws on [AdaMEM's conditional refresh](https://github.com/yunx-z/AdaMEM/blob/main/examples/prompt_agent/gpt4o_webshop.py#L816-L938) (Apache-2.0). The original agent can ask to refresh a strategy. Here the fixed agent stays untouched and task events drive refresh. [ExpeL's comparisons](https://github.com/LeapLabTHU/ExpeL/blob/main/agent/expel.py#L269-L369) inspired separate trial checks. [MemP's workflow construction](https://github.com/zjunlp/MemP/blob/main/ProcedureMem/memory.py#L190-L246) and [Agent Workflow Memory](https://arxiv.org/abs/2409.07429) informed the short procedure format. [ReasoningBank](https://arxiv.org/abs/2509.25140) inspired failure reminders. We independently wrote the method and imported no code or trajectories from these projects.
+The six FP32 NumPy matrices under `algorithms/methods/v12_index/` contain normalized goal and step vectors for the public trajectory collection linked above. They were generated in the frozen image by BGE-base using batches of 16, two intra-op threads and the existing 128-token limit. Each filename is the SHA-256 of the compact UTF-8 JSON array of distinct texts in original length-sorted order. The manifest checks each matrix. Missing or mismatched tables trigger local encoding of the supplied corpus. Both BM25 indexes and dense row mappings are built from the evaluator's corpus. Runtime ONNX uses 4 intra-op threads and one inter-op thread with intra-op spinning enabled.
 
-The historical library has no structured step outcome fields. WebShop embeds a numeric reward in terminal text. This is evidence about a whole historical purchase. It cannot label an individual click as a success or failure. No distilled rule is active.
+## Credits
 
-We thank the organizers for the [starter kit and data](https://wsdm2027-cup.github.io/agenticsearch/), and the authors of [ALFWorld](https://github.com/alfworld/alfworld), [WebShop](https://github.com/princeton-nlp/WebShop) and [HotpotQA](https://hotpotqa.github.io/). Team loop specified the method. OpenAI Codex assisted with implementation, tests, packaging and documentation. Team loop retains responsibility for review and submission.
+We thank the [organizers](https://wsdm2027-cup.github.io/agenticsearch/) and the authors of [ALFWorld](https://github.com/alfworld/alfworld), [WebShop](https://github.com/princeton-nlp/WebShop) and [HotpotQA](https://hotpotqa.github.io/). [AdaMEM](https://github.com/yunx-z/AdaMEM), [ExpeL](https://github.com/LeapLabTHU/ExpeL), [MemP](https://github.com/zjunlp/MemP), [Agent Workflow Memory](https://arxiv.org/abs/2409.07429) and [ReasoningBank](https://arxiv.org/abs/2509.25140) informed the design. We imported no code or trajectories from these projects. Team loop specified the method and retains responsibility for review and submission. OpenAI Codex assisted with implementation, testing, documentation and packaging.
+
+## Rebuild public matrices
+
+After loading the image, run `python3 regenerate.py new_index` from the starter kit. Hashes cover trajectories.jsonl.
+
+```python
+"""Run with Python 3.11+ from the starter-kit root after loading algorithm-image.tar."""
+from pathlib import Path
+import base64
+import hashlib
+import json
+import subprocess
+import sys
+
+sys.path.insert(0, str(Path.cwd()))
+from environments import load_trajectories
+
+IMAGE = 'loop-whisperer:v1.2-indexed4-xv03natl'
+INPUTS = {
+    'webshop': 'c982eec7e6add4759c817545d48be6d86e1f7cb9e0c3d6ba875211c87f3c1f9f',
+    'hotpotqa': '00da6060fdc2cb152fda7bec3b17e840306006651dd542f230b170164d974dbb',
+    'alfworld': 'e3a8e7310475a1e76c454a99c1647603fc3e7d1bd791d0ce60505944fe097abb'
+}
+PROBE = """
+import json, io, base64, hashlib, sys
+from algorithms import create_algorithm
+from algorithms.methods import whisperer as w
+from pathlib import Path
+import numpy as np
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+manifest = json.loads(Path(w.__file__).with_name('v12_index').joinpath('sha256.json').read_text())
+read_table = w.corpus_vectors
+def generate(encoder, texts):
+    key = sha(json.dumps(texts, ensure_ascii=False, separators=(',', ':')).encode())
+    array = read_table(encoder, texts) if sys.argv[2] == 'verify' else encoder.encode(texts)
+    f = io.BytesIO()
+    np.save(f, array, allow_pickle=False)
+    data = f.getvalue()
+    assert sha(data) == manifest[key]
+    print(key, manifest[key], base64.b64encode(data).decode(), flush=True)
+    return array
+
+w.corpus_vectors = generate
+agent = create_algorithm('algorithms/methods/whisperer_v12.py', domain=sys.argv[1], options={'threads': 2})
+agent.prepare(json.load(sys.stdin))
+assert agent.mode == 'hybrid'
+"""
+if __name__ == '__main__':
+    dest = Path(sys.argv[1])
+    mode = 'verify' if sys.argv[2:] == ['--verify'] else 'regenerate'
+    dest.mkdir(parents=True, exist_ok=False)
+    manifest = {}
+    for domain, expected in INPUTS.items():
+        corpus, meta = load_trajectories(Path('data') / domain)
+        assert meta['corpus_sha256'] == expected and len(corpus) == 1000
+        cmd = ['docker', 'run', '--rm', '-i', '--pull=never', '--network=none',
+               '--cpus=4', '--memory=8g', '--memory-swap=8g', '--read-only',
+               IMAGE, 'python', '-B', '-c', PROBE, domain, mode]
+        result = subprocess.check_output(cmd, input=json.dumps(corpus).encode())
+        assert len(result.splitlines()) == 2
+        for line in result.decode().splitlines():
+            key, checksum, encoded = line.split()
+            data = base64.b64decode(encoded, validate=True)
+            assert hashlib.sha256(data).hexdigest() == checksum
+            (dest / (key + '.npy')).write_bytes(data)
+            manifest[key] = checksum
+        print(domain, mode, 'verified', flush=True)
+    assert len(manifest) == 6
+    (dest / 'sha256.json').write_text(json.dumps(manifest, indent=2) + chr(10))
+```

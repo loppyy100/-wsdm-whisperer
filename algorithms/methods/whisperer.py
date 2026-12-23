@@ -1,6 +1,8 @@
 """Team loop. Offline retrieval, deterministic task tracking and short procedural advice."""
 from collections import Counter, defaultdict
 from dataclasses import dataclass
+from hashlib import sha256
+from io import BytesIO
 import json
 import math
 from pathlib import Path
@@ -41,6 +43,7 @@ class BGE:
         import onnxruntime as ort
 
         root = Path(path)
+        self.bundled = root == MODEL_DIR and batch == 16
         tok = Tokenizer.from_file(str(root / "tokenizer.json"))
         tok.enable_truncation(max_length=128)
         tok.enable_padding(pad_id=tok.token_to_id("[PAD]"), pad_token="[PAD]")
@@ -48,7 +51,7 @@ class BGE:
         opts = ort.SessionOptions()
         opts.intra_op_num_threads = threads
         opts.inter_op_num_threads = 1
-        opts.add_session_config_entry("session.intra_op.allow_spinning", "0")
+        opts.add_session_config_entry("session.intra_op.allow_spinning", "1")
         self.session = ort.InferenceSession(str(root / "onnx/model.onnx"), sess_options=opts,
                                             providers=["CPUExecutionProvider"])
         self.inputs = {i.name for i in self.session.get_inputs()}
@@ -73,6 +76,24 @@ class BGE:
                 raise ValueError("Invalid BGE-base embeddings")
             vectors[start:start + len(batch)] = cls / norm
         return vectors
+
+
+def corpus_vectors(encoder, texts):
+    """Only reuse the pinned encoder's FP32 output for these exact ordered inputs."""
+    folder = Path(__file__).with_name("v12_index")
+    manifest = folder / "sha256.json"
+    if getattr(encoder, "bundled", False) and manifest.is_file():
+        key = sha256(json.dumps(texts, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+        try:
+            expected = json.loads(manifest.read_text())[key]
+            raw = (folder / (key + ".npy")).read_bytes()
+            if sha256(raw).hexdigest() == expected:
+                matrix = np.load(BytesIO(raw), allow_pickle=False)
+                if matrix.dtype == np.float32 and matrix.shape == (len(texts), 768):
+                    return matrix
+        except (OSError, KeyError, ValueError, TypeError, EOFError):
+            pass
+    return encoder.encode(texts)
 
 
 class HybridIndex:
@@ -100,7 +121,7 @@ class HybridIndex:
             # Duplicate contexts cost one BGE pass. Bucket by length to reduce padding.
             distinct = sorted(dict.fromkeys(texts), key=len)
             lookup = {text: i for i, text in enumerate(distinct)}
-            self.vectors = encoder.encode(distinct)[[lookup[t] for t in texts]]
+            self.vectors = corpus_vectors(encoder, distinct)[[lookup[t] for t in texts]]
 
     def rank(self, query, vector, eligible):
         sparse = np.zeros(self.size, dtype=np.float32)
@@ -605,7 +626,7 @@ class Whisperer(PlanningAlgorithm):
         self.domain = domain
         self.mode = options.get("mode", "hybrid")
         self.threshold = options.get("threshold", THRESHOLDS[domain])
-        self.batch, self.threads = options.get("batch_size", 16), options.get("threads", 2)
+        self.batch, self.threads = options.get("batch_size", 16), options.get("threads", 4)
         self.model_path = options.get("model_path", MODEL_DIR)
         if self.mode not in {"hybrid", "bm25"} or not 0 <= self.threshold <= 1:
             raise ValueError("Invalid retrieval settings")
